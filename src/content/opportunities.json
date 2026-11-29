@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:23:35.276Z",
+  "generatedAt": "2026-11-29T05:44:05.652Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,97 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9vbGl2ZXIvc3RyYXRlZ3ktZGlyZWN0b3ItY3JlYXRpdmUtc3RyYXRlZ3ktZmluYW5jaWFsLXNlcnZpY2VzLWxvbmRvbi0zMDI0ODJ8c3RyYXRlZ3kgZGlyZWN0b3IgLSBjcmVhdGl2ZSBzdHJhdGVneSwgZmluYW5jaWFsIHNlcnZpY2VzfG9saXZlcg",
+      "title": "Strategy Director - Creative Strategy, Financial Services",
+      "company": "oliver",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T03:55:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oliver/strategy-director-creative-strategy-financial-services-london-302482"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aWRlL3Nlbmlvci10cmVhc3VyeS1hbmFseXN0LTIxNzg0MXxzZW5pb3IgdHJlYXN1cnkgYW5hbHlzdHx0aWRl",
+      "title": "Senior Treasury Analyst",
+      "company": "tide",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T00:55:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/senior-treasury-analyst-217841"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aWRlL3Nlbmlvci1wYWlkLXNvY2lhbC1tYW5hZ2VyLTI1MjQ0NHxzZW5pb3IgcGFpZCBzb2NpYWwgbWFuYWdlcnx0aWRl",
+      "title": "Senior Paid Social Manager",
+      "company": "tide",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T00:55:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/senior-paid-social-manager-252444"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aWRlL2VuZ2luZWVyaW5nLW1hbmFnZXItcGF5cm9sbC03Mjc0fGVuZ2luZWVyaW5nIG1hbmFnZXIgLSBwYXlyb2xsfHRpZGU",
+      "title": "Engineering Manager - Payroll",
+      "company": "tide",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T00:55:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/engineering-manager-payroll-7274"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zdHJlZXQtZ3JvdXAvaGVhZC1vZi1icmFuZC1tYXJrZXRpbmctbWFuY2hlc3Rlci0yNzg1NzF8aGVhZCBvZiBicmFuZCBtYXJrZXRpbmd8c3RyZWV0IGdyb3Vw",
+      "title": "Head of Brand Marketing",
+      "company": "Street Group",
+      "location": "Manchester",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T00:40:12.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/head-of-brand-marketing-manchester-278571"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zdHJlZXQtZ3JvdXAvcHJvZHVjdC1tYXJrZXRpbmctbWFuYWdlci1tYW5jaGVzdGVyLTI2MjAzN3xwcm9kdWN0IG1hcmtldGluZyBtYW5hZ2VyfHN0cmVldCBncm91cA",
+      "title": "Product Marketing Manager",
+      "company": "Street Group",
+      "location": "Manchester",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T00:40:12.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/product-marketing-manager-manchester-262037"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zdHJlZXQtZ3JvdXAvZGlnaXRhbC1tYXJrZXRpbmctbWFuYWdlci1tYW5jaGVzdGVyLTMwOTE2fGRpZ2l0YWwgbWFya2V0aW5nIG1hbmFnZXJ8c3RyZWV0IGdyb3Vw",
+      "title": "Digital Marketing Manager",
+      "company": "Street Group",
+      "location": "Manchester",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T00:40:12.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/digital-marketing-manager-manchester-30916"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9ubWNhcmVlcnMvc2VuaW9yLXVhLW1hbmFnZXItdW5hbm5vdW5jZWQtcHJvamVjdC1sb25kb24tNTcwMjV8c2VuaW9yIHVhIG1hbmFnZXIgLSB1bmFubm91bmNlZCBwcm9qZWN0fG5tY2FyZWVycw",
       "title": "Senior UA Manager - Unannounced Project",
