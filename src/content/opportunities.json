@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:05:49.513Z",
+  "generatedAt": "2026-11-29T23:43:21.481Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -8,43 +8,290 @@
   ],
   "items": [
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2tkc2UvdGFjdGljYWwtZGF0YS1saW5rLWV4cGVydC1hbGwtZ2VuZGVycy1tdW5pY2gtYmF2YXJpYS0yMzg4NjV8dGFjdGljYWwgZGF0YSBsaW5rIGV4cGVydCAoYWxsIGdlbmRlcnMpfHNrZHNl",
-      "title": "Tactical Data Link Expert (All Genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcHJvbWV0aGlvbi1pbmR1c3RyaWVzL3Nlbmlvci1ldmVudC1iYXNlZC1yb2JvdGljcy1yZXNlYXJjaC1lbmdpbmVlci12aW8tbW90aW9uLWVzdGltYXRpb24tYmVybGluLTE0NTg3OXxzZW5pb3IgZXZlbnQtYmFzZWQgcm9ib3RpY3MgcmVzZWFyY2ggZW5naW5lZXIg4oCUIHZpbyAmIG1vdGlvbiBlc3RpbWF0aW9ufHByb21ldGhpb24gaW5kdXN0cmllcw",
+      "title": "Senior Event-Based Robotics Research Engineer — VIO & Motion Estimation",
+      "company": "Promethion Industries",
+      "location": "Berlin",
       "workModel": "On-site",
-      "opportunityType": "Unspecified",
+      "opportunityType": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-29T12:55:21.000Z",
+      "postedDate": "2026-11-29T22:30:40.000Z",
       "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/tactical-data-link-expert-all-genders-munich-bavaria-238865"
+      "url": "https://www.arbeitnow.com/jobs/companies/promethion-industries/senior-event-based-robotics-research-engineer-vio-motion-estimation-berlin-145879"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2tkc2Uvc29mdHdhcmUtZW5naW5lZXItZW1iZWRkZWQtc3lzdGVtcy1hbGwtZ2VuZGVycy1tdW5pY2gtYmF2YXJpYS0xNzE5MTl8c29mdHdhcmUgZW5naW5lZXIg4oCTIGVtYmVkZGVkIHN5c3RlbXMgKGFsbCBnZW5kZXJzKXxza2RzZQ",
-      "title": "Software Engineer – Embedded Systems (All genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcHJvbWV0aGlvbi1pbmR1c3RyaWVzL3Nlbmlvci1uZXVyb21vcnBoaWMtcGVyY2VwdGlvbi1yZXNlYXJjaC1lbmdpbmVlci1iZXJsaW4tMTc1MTUyfHNlbmlvciBuZXVyb21vcnBoaWMgcGVyY2VwdGlvbiByZXNlYXJjaCBlbmdpbmVlcnxwcm9tZXRoaW9uIGluZHVzdHJpZXM",
+      "title": "Senior Neuromorphic Perception Research Engineer",
+      "company": "Promethion Industries",
+      "location": "Berlin",
       "workModel": "On-site",
-      "opportunityType": "Unspecified",
+      "opportunityType": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-29T12:55:21.000Z",
+      "postedDate": "2026-11-29T22:00:51.000Z",
       "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-engineer-embedded-systems-all-genders-munich-bavaria-171919"
+      "url": "https://www.arbeitnow.com/jobs/companies/promethion-industries/senior-neuromorphic-perception-research-engineer-berlin-175152"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaXNhcmFlcm9zcGFjZS9zZW5pb3ItZ25jLWVuZ2luZWVyLW5hdmlnYXRpb24tZmxpZ2h0LXNvZnR3YXJlLXBhcnNkb3JmLWJhdmFyaWEtMjAxNzE0fChzZW5pb3IpIGduYyBlbmdpbmVlciAtIG5hdmlnYXRpb24sIGZsaWdodCBzb2Z0d2FyZSAobS9mL2QpfGlzYXJhZXJvc3BhY2U",
-      "title": "(Senior) GNC Engineer - Navigation, Flight Software (m/f/d)",
-      "company": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaXRtLXBvd2VyL3Nlbmlvci1lbGVjdHJpY2FsLWRlc2lnbi1lbmdpbmVlci1iZXJsaW4tMTIyMDEyfHNlbmlvciBlbGVjdHJpY2FsIGRlc2lnbiBlbmdpbmVlciAobS93L2QpfGl0bSBwb3dlcg",
+      "title": "Senior Electrical Design Engineer (m/w/d)",
+      "company": "ITM Power",
+      "location": "Berlin",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T22:00:47.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/itm-power/senior-electrical-design-engineer-berlin-122012"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcHJvbWV0aGlvbi1pbmR1c3RyaWVzL3Nlbmlvci1hZXJpYWwtcm9ib3RpY3MtY29udHJvbC1lbmdpbmVlci11YXMtbGVhcm5lZC1jb250cm9sLWJlcmxpbi00NzUxNTZ8c2VuaW9yIGFlcmlhbCByb2JvdGljcyAmIGNvbnRyb2wgZW5naW5lZXIgLSB1YXMgLyBsZWFybmVkIGNvbnRyb2x8cHJvbWV0aGlvbiBpbmR1c3RyaWVz",
+      "title": "Senior Aerial Robotics & Control Engineer - UAS / Learned Control",
+      "company": "Promethion Industries",
+      "location": "Berlin",
+      "workModel": "On-site",
+      "opportunityType": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T22:00:42.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/promethion-industries/senior-aerial-robotics-control-engineer-uas-learned-control-berlin-475156"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy96eW5nYWNhcmVlcnMvc2VuaW9yLXRlY2huaWNhbC1hbmltYXRvci11bmFubm91bmNlZC1wcm9qZWN0LWxvbmRvbi02MDE5M3xzZW5pb3IgdGVjaG5pY2FsIGFuaW1hdG9yIC0gdW5hbm5vdW5jZWQgcHJvamVjdHx6eW5nYWNhcmVlcnM",
+      "title": "Senior Technical Animator - Unannounced Project",
+      "company": "Zyngacareers",
+      "location": "London",
       "workModel": "On-site",
       "opportunityType": "Unspecified",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-29T12:55:21.000Z",
+      "postedDate": "2026-11-29T21:55:26.000Z",
       "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-gnc-engineer-navigation-flight-software-parsdorf-bavaria-201714"
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/senior-technical-animator-unannounced-project-london-60193"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcml2ZXJzdGF0ZS1wcmVtaXVtLXJlY3J1aXRpbmcvcHJvamVrdGxlaXRlci1iYXUta2xpbWFkZWNrZW5zeXN0ZW1lLXN0dXR0Z2FydC0yNzU2NzB8cHJvamVrdGxlaXRlciBiYXUgLyBrbGltYWRlY2tlbnN5c3RlbWUgKG0vdy9kKXxyaXZlcnN0YXRlIHByZW1pdW0gcmVjcnVpdGluZw",
+      "title": "Projektleiter Bau / Klimadeckensysteme (m/w/d)",
+      "company": "Riverstate Premium Recruiting",
+      "location": "Stuttgart",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T21:00:42.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/riverstate-premium-recruiting/projektleiter-bau-klimadeckensysteme-stuttgart-275670"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvMWtvbW1hNTAvd2Vya3N0dWRlbnRpbi1jZW8tb2ZmaWNlLWhhbWJ1cmctMjgxMzM1fHdlcmtzdHVkZW50OmluIGNlbyBvZmZpY2UgKG0vdy9kKXwxa29tbWE1y5o",
+      "title": "Werkstudent:in CEO Office (m/w/d)",
+      "company": "1KOMMA5˚",
+      "location": "Hamburg",
+      "workModel": "On-site",
+      "opportunityType": "Internship",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T21:00:39.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/werkstudentin-ceo-office-hamburg-281335"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb2duaXRpdmUtY3JlZGl0L2NsaWVudC1zdWNjZXNzLWluZm9ybWF0aW9uLWFuYWx5c3QtbG9uZG9uLTEwMjgwfGNsaWVudCBzdWNjZXNzIGluZm9ybWF0aW9uIGFuYWx5c3R8Y29nbml0aXZlIGNyZWRpdA",
+      "title": "Client Success Information Analyst",
+      "company": "Cognitive Credit",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Contract",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T20:30:46.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognitive-credit/client-success-information-analyst-london-10280"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvMWtvbW1hNTAvaHItZ2VuZXJhbGlzdC0xa29tbWE1LXJoZWlubGFuZC1kdXNzZWxkb3JmLTEwMTg2NXxoci1nZW5lcmFsaXN0IChtL3cvZCkgLSAxa29tbWE1wrAgcmhlaW5sYW5kfDFrb21tYTXLmg",
+      "title": "HR-Generalist (m/w/d) - 1KOMMA5° Rheinland",
+      "company": "1KOMMA5˚",
+      "location": "Düsseldorf",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T20:00:55.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/hr-generalist-1komma5-rheinland-dusseldorf-101865"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb2duaXRpdmUtY3JlZGl0L21hcmtldC1kYXRhLWFuYWx5c3QtbG9uZG9uLTE0NDM4NHxtYXJrZXQgZGF0YSBhbmFseXN0fGNvZ25pdGl2ZSBjcmVkaXQ",
+      "title": "Market Data Analyst",
+      "company": "Cognitive Credit",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Contract",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:31:01.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognitive-credit/market-data-analyst-london-144384"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMva29rZW5zY2htaWR0LWdtYmgvcHJvamVrdGFzc2lzdGVuei11bXdlbHQtZWVnLWFyYmVpdHNzY2h1dHotdGVpbHplaXQtdm9sbHplaXQtbWVwcGVuLTM2NzE1NXxwcm9qZWt0YXNzaXN0ZW56IHVtd2VsdCwgZWVnICYgYXJiZWl0c3NjaHV0eiAobS93L2QpIHRlaWx6ZWl0IC8gdm9sbHplaXQgfCBtZXBwZW58a29rZW5zY2htaWR0IGdtYmg",
+      "title": "Projektassistenz Umwelt, EEG & Arbeitsschutz (m/w/d) Teilzeit / Vollzeit | Meppen",
+      "company": "Kokenschmidt GmbH",
+      "location": "Meppen",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:31:01.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/kokenschmidt-gmbh/projektassistenz-umwelt-eeg-arbeitsschutz-teilzeit-vollzeit-meppen-367155"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvbmlvbG9naWMvd2Vya3N0dWRlbnRpbi13aXJ0c2NoYWZ0c2luZ2VuaWV1cndlc2VuLWltLXByb2pla3RtYW5hZ2VtZW50LWtpLWJlcmF0dW5nLWh1cnRoLTIyODA4MXx3ZXJrc3R1ZGVudDppbiB3aXJ0c2NoYWZ0c2luZ2VuaWV1cndlc2VuIGltIHByb2pla3RtYW5hZ2VtZW50IGtpLWJlcmF0dW5nfG5pb2xvZ2lj",
+      "title": "Werkstudent:in Wirtschaftsingenieurwesen im Projektmanagement KI-Beratung",
+      "company": "niologic",
+      "location": "Hürth",
+      "workModel": "On-site",
+      "opportunityType": "Werkstudent, working student",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:31:01.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/niologic/werkstudentin-wirtschaftsingenieurwesen-im-projektmanagement-ki-beratung-hurth-228081"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvb2Vrb2JpdC1nbWJoL2NvbnN1bHRhbnQtYmlvZ2FzLXdpcnRzY2hhZnRsaWNoa2VpdC11bmQtYW5sYWdlbm9wdGltaWVydW5nLWZvaHJlbi02ODU0NHxjb25zdWx0YW50IGJpb2dhcyAtIHdpcnRzY2hhZnRsaWNoa2VpdCB1bmQgYW5sYWdlbm9wdGltaWVydW5nIChtL3cvZCl8b2Vrb2JpdCBnbWJo",
+      "title": "Consultant Biogas - Wirtschaftlichkeit und Anlagenoptimierung (m/w/d)",
+      "company": "OEKOBIT GmbH",
+      "location": "Föhren",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:30:57.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/oekobit-gmbh/consultant-biogas-wirtschaftlichkeit-und-anlagenoptimierung-fohren-68544"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc29ub3N5cy11bHRyYXNjaGFsbHN5c3RlbWUtZ21iaC9xdWFsaXRhdHMtdW5kLW5vcm1lbmJlYXVmdHJhZ3Rlci1uZXVlbmJ1cmctNDg0MjYyfHF1YWxpdMOkdHMtIHVuZCBub3JtZW5iZWF1ZnRyYWd0ZXIgKG0vdy9kKXxzb25vc3lzIHVsdHJhc2NoYWxsc3lzdGVtZSBnbWJo",
+      "title": "Qualitäts- und Normenbeauftragter (m/w/d)",
+      "company": "SONOSYS Ultraschallsysteme GmbH",
+      "location": "Neuenbürg",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:30:55.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/sonosys-ultraschallsysteme-gmbh/qualitats-und-normenbeauftragter-neuenburg-484262"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvbXZzdC91eC11aS1wcm9kdWN0LWRlc2lnbmVyLW11bmljaC04NTUwNHx1eC91aSBwcm9kdWN0IGRlc2lnbmVyIChtL2YvZCl8bXZzdA",
+      "title": "UX/UI Product Designer (m/f/d)",
+      "company": "MVST",
+      "location": "Munich",
+      "workModel": "On-site",
+      "opportunityType": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:30:51.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/mvst/ux-ui-product-designer-munich-85504"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvZW5zaGlmdC1hZy9sZWFkLWVuZXJneS1hbmFseXRpY3Mtc29sdXRpb25zLWR1c3NlbGRvcmYtOTYyN3xsZWFkIGVuZXJneSBhbmFseXRpY3MgJiBzb2x1dGlvbnN8ZW5zaGlmdCBhZw",
+      "title": "Lead Energy Analytics & Solutions",
+      "company": "enshift AG",
+      "location": "Düsseldorf",
+      "workModel": "On-site",
+      "opportunityType": "Permanent employment (unbefristeter arbeitsvertrag), manager",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:00:55.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/enshift-ag/lead-energy-analytics-solutions-dusseldorf-9627"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9sZWVncm91cC1nbWJoL3Byb2R1a3RlbnR3aWNrbGVyLWluLTEwMC1yb3RoZW5idXJnLTIwMzkwOXxwcm9kdWt0ZW50d2lja2xlci9pbiAxMDAlfGxlZWdyb3VwIGdtYmg",
+      "title": "Produktentwickler/in 100%",
+      "company": "LeeGroup GmbH",
+      "location": "Rothenburg",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:00:51.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/leegroup-gmbh/produktentwickler-in-100-rothenburg-203909"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcm9ib21pbmRzLWdtYmgva2F1Zm1hbm5pc2NoZS1sZWl0dW5nLWNmby1tdW5pY2gtMTgwNTk4fGthdWZtw6RubmlzY2hlIGxlaXR1bmcgLyBjZm8gKG0vdy9kKXxyb2JvbWluZHMgZ21iaA",
+      "title": "Kaufmännische Leitung / CFO (m/w/d)",
+      "company": "robominds GmbH",
+      "location": "Munich",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T19:00:49.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/kaufmannische-leitung-cfo-munich-180598"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb2duaXRpdmUtY3JlZGl0L2ZpbmFuY2lhbC1jcmVkaXQtYW5hbHlzdC1sb25kb24tMTQyNzczfGZpbmFuY2lhbCBjcmVkaXQgYW5hbHlzdHxjb2duaXRpdmUgY3JlZGl0",
+      "title": "Financial Credit Analyst",
+      "company": "Cognitive Credit",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Contract",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T18:00:49.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognitive-credit/financial-credit-analyst-london-142773"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9uaWVob2ZmLWF2LWRpc3RyaWJ1dGlvbi1zdXBwb3J0L3NhbGVzLWVuZ2luZWVyLWRlbmVrYW1wLTM4MDUwMHxzYWxlcyBlbmdpbmVlcnxuaWVob2ZmIGF2IGRpc3RyaWJ1dGlvbiAmIHN1cHBvcnQ",
+      "title": "Sales engineer",
+      "company": "Niehoff AV distribution & support",
+      "location": "Denekamp",
+      "workModel": "On-site",
+      "opportunityType": "Vast dienstverband (onbepaalde tijd)",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T17:30:44.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/niehoff-av-distribution-support/sales-engineer-denekamp-380500"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvcmVzZWFyY2gtZW5naW5lZXItZXZhbC1wbGF0Zm9ybS1wYXJpcy0xNzQ5OTN8cmVzZWFyY2ggZW5naW5lZXIgLSBldmFsIHBsYXRmb3JtfG1pc3RyYWwuYWk",
+      "title": "Research Engineer - Eval Platform",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T15:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-eval-platform-paris-174993"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvYXBwbGllZC1haS10ZWNobmljYWwtbGVhZC1mb3J3YXJkLWRlcGxveWVkLWFpLWVuZ2luZWVyLWxvbmRvbi00OTg5Mjh8YXBwbGllZCBhaSwgdGVjaG5pY2FsIGxlYWQsIGZvcndhcmQgZGVwbG95ZWQgYWkgZW5naW5lZXIgLSBsb25kb258bWlzdHJhbC5haQ",
+      "title": "Applied AI, Technical Lead, Forward Deployed AI Engineer - London",
+      "company": "Mistral.ai",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-29T15:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/applied-ai-technical-lead-forward-deployed-ai-engineer-london-498928"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9oYXJtYXR0YW4tYWkvc3lzdGVtLWVuZ2luZWVyLWxhdXNhbm5lLTMwODQ1OXxzeXN0ZW0gZW5naW5lZXJ8aGFybWF0dGFuIGFp",
@@ -97,19 +344,6 @@
       "postedDate": "2026-11-29T06:40:26.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/creative-strategist-producer-meta-ads-london-49522"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYmxhY2stc2VtaWNvbmR1Y3Rvci1nbWJoL3Bob3RvbmljLWRlc2lnbi1lbmdpbmVlci1hYWNoZW4tNDc4NTc4fHBob3RvbmljIGRlc2lnbiBlbmdpbmVlciAoZi9tL2QpfGJsYWNrIHNlbWljb25kdWN0b3IgZ21iaA",
-      "title": "Photonic Design Engineer (f/m/d)",
-      "company": "Black Semiconductor GmbH",
-      "location": "Aachen, Germany",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-29T06:40:23.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/photonic-design-engineer-aachen-478578"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9vbGl2ZXIvc3RyYXRlZ3ktZGlyZWN0b3ItY3JlYXRpdmUtc3RyYXRlZ3ktZmluYW5jaWFsLXNlcnZpY2VzLWxvbmRvbi0zMDI0ODJ8c3RyYXRlZ3kgZGlyZWN0b3IgLSBjcmVhdGl2ZSBzdHJhdGVneSwgZmluYW5jaWFsIHNlcnZpY2VzfG9saXZlcg",
@@ -255,32 +489,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-365398"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvZm9jdXNlZC9wcmluY2lwYWwtY29udHJvbC1zeXN0ZW1zLWVuZ2luZWVyLWRhcm1zdGFkdC0yNDAwOTh8cHJpbmNpcGFsIGNvbnRyb2wgc3lzdGVtcyBlbmdpbmVlciAoZi9tL2QpfGZvY3VzZWQ",
-      "title": "Principal Control Systems Engineer (f/m/d)",
-      "company": "Focused",
-      "location": "Darmstadt, DE",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T21:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/principal-control-systems-engineer-darmstadt-240098"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdHJhd2EvY3VzdG9tZXItc3VjY2Vzcy1tYW5hZ2VyLXJlbmV3YWJsZS1zdXBwbHktYmVybGluLTEzODQ0NXxjdXN0b21lciBzdWNjZXNzIG1hbmFnZXIgLSByZW5ld2FibGUgc3VwcGx5fHRyYXdh",
-      "title": "Customer Success Manager - Renewable Supply",
-      "company": "trawa",
-      "location": "Berlin HQ",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T21:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/trawa/customer-success-manager-renewable-supply-berlin-138445"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbGdvMS9ncmFkdWF0ZS1tYWNoaW5lLWxlYXJuaW5nLWVuZ2luZWVyLWxvbmRvbi0yMDYwMDF8Z3JhZHVhdGUgbWFjaGluZSBsZWFybmluZyBlbmdpbmVlcnxhbGdvMQ",
       "title": "Graduate Machine Learning Engineer",
       "company": "Algo1",
@@ -346,19 +554,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/senior-data-scientist-london-473749"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvd2Vtb2xvL2VuZ2luZWVyaW5nLW1hbmFnZXItYWxsLWdlbmRlcnMtbXVuY2hlbi00NzM5MzZ8ZW5naW5lZXJpbmcgbWFuYWdlciAoYWxsIGdlbmRlcnMpfHdlbW9sbw",
-      "title": "Engineering Manager (all genders)",
-      "company": "Wemolo",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T15:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/wemolo/engineering-manager-all-genders-munchen-473936"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zZWNjbC9vcGVyYXRpb25zLWRlbGl2ZXJ5LWxlYWQtcGVuc2lvbi1iYXRoLTM5OTIzfG9wZXJhdGlvbnMgZGVsaXZlcnkgbGVhZCAtIHBlbnNpb258c2VjY2w",
       "title": "Operations delivery lead - Pension",
       "company": "Seccl",
@@ -383,19 +578,6 @@
       "postedDate": "2026-11-28T15:40:12.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/senior-creative-social-london-440012"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY29ydGVhLWFpL3Nlbmlvci1zdGFmZi1haS1lbmdpbmVlci1xdWFsaXR5LWV2YWxzLWJlcmxpbi03MzIwMnxzZW5pb3Ivc3RhZmYgYWkgZW5naW5lZXIsIHF1YWxpdHkgJiBldmFscyAobS9mL3gpfGNvcnRlYSBhaQ",
-      "title": "Senior/Staff AI Engineer, Quality & Evals (m/f/x)",
-      "company": "Cortea AI",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T15:40:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-ai-engineer-quality-evals-berlin-73202"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9zZW5pb3ItYmFja2VuZC1lbmdpbmVlci1jYXJkaWZmLTI1MTg4MXxzZW5pb3IgYmFja2VuZCBlbmdpbmVlcnxtb256bw",
@@ -437,19 +619,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/wearebeyondsports/technical-delivery-lead-machine-learning-london-481887"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcHJveGltYS1mdXNpb24tZ21iaC9zY2llbnRpc3QtbW9kZWwtdmFsaWRhdGlvbi1hbmQtZXhwZXJpbWVudGFsLWRhdGEtYW5hbHlzaXMtbXVuaWNoLTQ1MjIzOXxzY2llbnRpc3QsIG1vZGVsIHZhbGlkYXRpb24gYW5kIGV4cGVyaW1lbnRhbCBkYXRhIGFuYWx5c2lzfHByb3hpbWEgZnVzaW9uIGdtYmg",
-      "title": "Scientist, Model Validation and Experimental Data Analysis",
-      "company": "Proxima Fusion GmbH",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T12:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/scientist-model-validation-and-experimental-data-analysis-munich-452239"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9vZGluL2ZvdW5kaW5nLXByb2R1Y3QtYnVpbGRlci1vcGVyYXRpb25zLWxvbmRvbi0yMzEwNjh8Zm91bmRpbmcgcHJvZHVjdCBidWlsZGVyLCBvcGVyYXRpb25zfG9kaW4",
       "title": "Founding Product Builder, Operations",
       "company": "Odin",
@@ -489,19 +658,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/platform-devops-engineer-paris-290124"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wcm9ncmVzcy1wYXJ0bmVycy9jb250ZW50LXByb2R1Y3Rpb24tbWFuYWdlci11bml0ZWQta2luZ2RvbS00MTE4NDd8Y29udGVudCBwcm9kdWN0aW9uIG1hbmFnZXJ8cHJvZ3Jlc3MgcGFydG5lcnM",
-      "title": "Content Production Manager",
-      "company": "Progress Partners",
-      "location": "United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T06:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/progress-partners/content-production-manager-united-kingdom-411847"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy91aXBhdGgvc2VuaW9yLWZvcndhcmQtZGVwbG95ZWQtZW5naW5lZXItcGFyaXMtMTUyNTEwfHNlbmlvciBmb3J3YXJkIGRlcGxveWVkIGVuZ2luZWVyfHVpcGF0aA",
       "title": "Senior Forward Deployed Engineer",
       "company": "UiPath",
@@ -515,45 +671,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/uipath/senior-forward-deployed-engineer-paris-152510"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9sdW1hYWkvcmVzZWFyY2gtc2NpZW50aXN0LWVuZ2luZWVyLXRyYWluaW5nLWluZnJhc3RydWN0dXJlLWxvbmRvbi0yOTYzMDN8cmVzZWFyY2ggc2NpZW50aXN0IC8gZW5naW5lZXIg4oCTIHRyYWluaW5nIGluZnJhc3RydWN0dXJlfGx1bWFhaQ",
-      "title": "Research Scientist / Engineer – Training Infrastructure",
-      "company": "Lumaai",
-      "location": "London, UK",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T06:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumaai/research-scientist-engineer-training-infrastructure-london-296303"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9lbGxpcHRpYy9kYXRhLXNjaWVuY2UtbGVhZC1sb25kb24tdW5pdGVkLWtpbmdkb20tMjA5MTU2fGRhdGEgc2NpZW5jZSBsZWFkfGVsbGlwdGlj",
-      "title": "Data Science Lead",
-      "company": "Elliptic",
-      "location": "London, United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T06:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elliptic/data-science-lead-london-united-kingdom-209156"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9lbGxpcHRpYy9zZW5pb3ItY3J5cHRvLXRocmVhdC1hbmFseXN0LXRlcnJvcmlzbS1sb25kb24tdW5pdGVkLWtpbmdkb20tNDk2NDkzfHNlbmlvciBjcnlwdG8gdGhyZWF0IGFuYWx5c3QgLSB0ZXJyb3Jpc218ZWxsaXB0aWM",
-      "title": "Senior Crypto Threat Analyst - Terrorism",
-      "company": "Elliptic",
-      "location": "London, United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T06:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elliptic/senior-crypto-threat-analyst-terrorism-london-united-kingdom-496493"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9xb250by9zZW5pb3ItYWktZW5naW5lZXItcGFyaXMtMjE1MzcyfHNlbmlvciBhaSBlbmdpbmVlcnxxb250bw",
       "title": "Senior AI Engineer",
       "company": "Qonto",
@@ -565,45 +682,6 @@
       "postedDate": "2026-11-28T06:40:11.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/qonto/senior-ai-engineer-paris-215372"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9ncmFwaGNvcmUvc3RhZmYtcmVzZWFyY2gtZW5naW5lZXItYnJpc3RvbC1jYW1icmlkZ2UtbG9uZG9uLTgxMjZ8c3RhZmYgcmVzZWFyY2ggZW5naW5lZXJ8Z3JhcGhjb3Jl",
-      "title": "Staff Research Engineer",
-      "company": "Graphcore",
-      "location": "Bristol; Cambridge; London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T03:55:20.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/staff-research-engineer-bristol-cambridge-london-8126"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy96eW5nYWNhcmVlcnMvc2VuaW9yLXVhLW1hbmFnZXItbmF0dXJhbG1vdGlvbi1nYW1lcy1sb25kb24tMzM5ODA5fHNlbmlvciB1YSBtYW5hZ2VyIC0gbmF0dXJhbG1vdGlvbiBnYW1lc3x6eW5nYWNhcmVlcnM",
-      "title": "Senior UA Manager - NaturalMotion Games",
-      "company": "Zyngacareers",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T00:55:23.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/senior-ua-manager-naturalmotion-games-london-339809"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93dW5kZXJtYW50aG9tcHNvbi9zZW5pb3ItY29uc3VsdGFudC1jb21tZXJjZS1sb25kb24tMzU1MjM3fHNlbmlvciBjb25zdWx0YW50IChjb21tZXJjZSl8d3VuZGVybWFudGhvbXBzb24",
-      "title": "Senior Consultant (Commerce)",
-      "company": "Wundermanthompson",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T00:55:22.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/senior-consultant-commerce-london-355237"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy90aGUtZXhwbG9yYXRpb24tY29tcGFueS90ZXN0LWRldmVsb3BtZW50LWVuZ2luZWVyLWJvcmRlYXV4LTQ1MjM3M3x0ZXN0IGRldmVsb3BtZW50IGVuZ2luZWVyfHRoZSBleHBsb3JhdGlvbiBjb21wYW55",
@@ -658,19 +736,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/talent-acquisition-science-emea-paris-21172"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcm9vbXByaWNlZ2VuaWUvcmVtb3RlLXNyLXByb2R1Y3QtbWFuYWdlci00MzcxMHxyZW1vdGUgc3IuIHByb2R1Y3QgbWFuYWdlciAobS9mL2QpfHJvb21wcmljZWdlbmll",
-      "title": "Remote Sr. Product Manager (m/f/d)",
-      "company": "Roompricegenie",
-      "location": "Remote Germany",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T21:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/roompricegenie/remote-sr-product-manager-43710"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9zaWduYWwtcHJvY2Vzc2luZy1lbmdpbmVlci1yZi1wcm9jZXNzaW5nLWFuYWx5dGljcy9nbmMtZW5naW5lZXItcmVpbmZvcmNlbWVudC1sZWFybmluZy1wYXJpcy00ODEzMDZ8Z25jIGVuZ2luZWVyIC0gcmVpbmZvcmNlbWVudCBsZWFybmluZ3xzaWduYWwgcHJvY2Vzc2luZyBlbmdpbmVlciAocmYgcHJvY2Vzc2luZyAmIGFuYWx5dGljcyk",
       "title": "GNC Engineer - Reinforcement Learning",
       "company": "Signal Processing Engineer (RF Processing & Analytics)",
@@ -682,6 +747,19 @@
       "postedDate": "2026-11-27T18:40:14.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/gnc-engineer-reinforcement-learning-paris-481306"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9zaWduYWwtcHJvY2Vzc2luZy1lbmdpbmVlci1yZi1wcm9jZXNzaW5nLWFuYWx5dGljcy9yYWRhci1hbGdvcml0aG0tZW5naW5lZXItZGF0YS1mdXNpb24tcGFyaXMtMjc1Nzl8cmFkYXIgYWxnb3JpdGhtIGVuZ2luZWVyIOKAkyBkYXRhIGZ1c2lvbnxzaWduYWwgcHJvY2Vzc2luZyBlbmdpbmVlciAocmYgcHJvY2Vzc2luZyAmIGFuYWx5dGljcyk",
+      "title": "Radar Algorithm Engineer – Data Fusion",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-27T18:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/radar-algorithm-engineer-data-fusion-paris-27579"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9oYXJtYXR0YW4tYWkvbXVsdGktYWdlbnRzLW1pc3Npb24tcGxhbm5pbmctZW5naW5lZXItenVyaWNoLTQ3NTE1OHxtdWx0aS1hZ2VudHMgbWlzc2lvbiBwbGFubmluZyBlbmdpbmVlcnxoYXJtYXR0YW4gYWk",
@@ -749,19 +827,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/aerodynamics-methodology-and-software-engineer-lausanne-418375"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9zaWduYWwtcHJvY2Vzc2luZy1lbmdpbmVlci1yZi1wcm9jZXNzaW5nLWFuYWx5dGljcy9yYWRhci1hbGdvcml0aG0tZW5naW5lZXItZGF0YS1mdXNpb24tcGFyaXMtMjc1Nzl8cmFkYXIgYWxnb3JpdGhtIGVuZ2luZWVyIOKAkyBkYXRhIGZ1c2lvbnxzaWduYWwgcHJvY2Vzc2luZyBlbmdpbmVlciAocmYgcHJvY2Vzc2luZyAmIGFuYWx5dGljcyk",
-      "title": "Radar Algorithm Engineer – Data Fusion",
-      "company": "Signal Processing Engineer (RF Processing & Analytics)",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/radar-algorithm-engineer-data-fusion-paris-27579"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9maWR1Y2lhbC9pbnRlcm5zaGlwLTNkLXZpc2lvbi1mb3Itcm9ib3RpY3MtZGVsZnQtNDI2NjI1fGludGVybnNoaXAgLSAzZCB2aXNpb24gZm9yIHJvYm90aWNzfGZpZHVjaWFs",
       "title": "Internship - 3D Vision for Robotics",
       "company": "Fiducial",
@@ -812,32 +877,6 @@
       "postedDate": "2026-11-27T18:31:17.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/responsable-adjointe-pole-doctorat-cdi-de-droit-public-nantes-376464"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvemVpdGdlaXN0LWxhYnMvZnVsbC1zdGFjay1zb2Z0d2FyZS1lbmdpbmVlci1iZXJsaW4tMTIxOTUwfGZ1bGwtc3RhY2sgc29mdHdhcmUgZW5naW5lZXJ8emVpdGdlaXN0IGxhYnM",
-      "title": "Full-Stack Software Engineer",
-      "company": "Zeitgeist Labs",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T16:31:06.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/zeitgeist-labs/full-stack-software-engineer-berlin-121950"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2tkc2Uvc29mdHdhcmUtZW5naW5lZXItYXJjaGl0ZWN0LWFsbC1nZW5kZXJzLW11bmljaC1iYXZhcmlhLTc4NDM5fHNvZnR3YXJlIGVuZ2luZWVyICYgYXJjaGl0ZWN0IChhbGwgZ2VuZGVycyl8c2tkc2U",
-      "title": "Software Engineer & Architect (All Genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T15:55:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-engineer-architect-all-genders-munich-bavaria-78439"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy95dWJvL2dyb3d0aC1tYW5hZ2VyLXBhcmlzLTYzMTE0fGdyb3d0aCBtYW5hZ2VyfHl1Ym8",
@@ -892,19 +931,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/end-of-line-robotics-engineer-zurich-384157"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvN254dC1nbWJoL3Nlbmlvci1kYXRhLWVuZ2luZWVyLWRhdGEtYWktcGxhdGZvcm0tYmVybGluLTEyNzQ2N3xzZW5pb3IgZGF0YSBlbmdpbmVlci0gZGF0YSAmIGFpIHBsYXRmb3JtIChmL20vZCl8N254dCBnbWJo",
-      "title": "Senior Data Engineer- Data & AI Platform (f/m/d)",
-      "company": "7NXT GmbH",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T15:00:59.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/7nxt-gmbh/senior-data-engineer-data-ai-platform-berlin-127467"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9pbnNwaXJlLWFnL2FpLXJvYm90aWNzLWVuZ2luZWVyLWx1Z2Fuby0xOTIzNDd8YWkgcm9ib3RpY3MgZW5naW5lZXJ8aW5zcGlyZSBhZw",
       "title": "AI Robotics Engineer",
       "company": "inspire AG",
@@ -916,19 +942,6 @@
       "postedDate": "2026-11-27T14:01:21.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/inspire-ag/ai-robotics-engineer-lugano-192347"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9nbG9vcmxhbmctYWcvc2NpZW50aXN0LW1zdC1waGFybWEtc3RlcmlsZS1tYW51ZmFjdHVyaW5nLWRydWctcHJvZHVjdC1uZXVjaGF0ZWwtMjIxMDYyfHNjaWVudGlzdCBtcyZ0IOKAkyBwaGFybWEgc3RlcmlsZSBtYW51ZmFjdHVyaW5nIGRydWcgcHJvZHVjdHxnbG9vciZsYW5nIGFn",
-      "title": "Scientist MS&T – Pharma Sterile Manufacturing Drug Product",
-      "company": "gloor&lang AG",
-      "location": "Neuchâtel",
-      "workModel": "On-site",
-      "opportunityType": "Contract",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T13:31:37.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/scientist-mst-pharma-sterile-manufacturing-drug-product-neuchatel-221062"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9idWZhYi1mbG9zLWJ2L2hiby1iYWNoZWxvci1ocm0tc3RhZ2UtZWluZGhvdmVuLTE4NTAyOHxoYm8vYmFjaGVsb3IgaHJtIHN0YWdlfGJ1ZmFiIGZsb3MgYi52Lg",
@@ -957,19 +970,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/senior-software-engineer-account-paris-78367"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcm9ib3NlcnZpY2UtZ21iaC93b3JraW5nLXN0dWRlbnQtcm9ib3QtbGVhcm5pbmctYmVybGluLTQ3NDcxN3x3b3JraW5nIHN0dWRlbnQgLSByb2JvdCBsZWFybmluZ3xyb2Jvc2VydmljZSBnbWJo",
-      "title": "Working Student - Robot Learning",
-      "company": "RoboService GmbH",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Working student (werkstudent), working student, no experience required / student",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T11:30:57.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/roboservice-gmbh/working-student-robot-learning-berlin-474717"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy96c2NhbGVyL3N0YWZmLWRldm9wcy1lbmdpbmVlci1haS1zZWN1cml0eS0xMDU0Njh8c3RhZmYgZGV2b3BzIGVuZ2luZWVyLCBhaSBzZWN1cml0eXx6c2NhbGVy",
       "title": "Staff DevOps Engineer, AI Security",
       "company": "zscaler",
@@ -981,45 +981,6 @@
       "postedDate": "2026-11-27T09:55:23.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/zscaler/staff-devops-engineer-ai-security-105468"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvb21lZ2dhL2J1c2luZXNzLW9wZXJhdGlvbnMtaW50ZXJuLW5ldy1ocS1wcm9qZWN0LWxlYWQtbXVuaWNoLTY1NzU3fGJ1c2luZXNzIG9wZXJhdGlvbnMgaW50ZXJuIOKAkyBuZXcgaHEgcHJvamVjdCBsZWFkIChtL2YvZCl8b21lZ2dh",
-      "title": "Business Operations Intern – New HQ Project Lead (m/f/d)",
-      "company": "Omegga",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T09:40:19.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/omegga/business-operations-intern-new-hq-project-lead-munich-65757"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy90aGUtcm9ib3RpY3MtY29tcGFueS9lbmdpbmVlcmluZy1pbnRlcm4tenVyaWNoLTkxMzQxfGVuZ2luZWVyaW5nIGludGVybnx0aGUgcm9ib3RpY3MgY29tcGFueQ",
-      "title": "Engineering Intern",
-      "company": "The Robotics Company",
-      "location": "Zurich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T06:40:23.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/the-robotics-company/engineering-intern-zurich-91341"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy90aGUtcm9ib3RpY3MtY29tcGFueS9nZW5lcmFsLWludGVyZXN0LWRvbnQtc2VlLWEtcm9sZS16dXJpY2gtNTQ4NDJ8Z2VuZXJhbCBpbnRlcmVzdCAtIGRvbid0IHNlZSBhIHJvbGV8dGhlIHJvYm90aWNzIGNvbXBhbnk",
-      "title": "General Interest - Don't See a Role",
-      "company": "The Robotics Company",
-      "location": "Zurich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T06:40:23.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/the-robotics-company/general-interest-dont-see-a-role-zurich-54842"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy8zNjBsZWFybmluZy9yZW1vdGUtc2VuaW9yLWRldnNlY29wcy1lbmdpbmVlci0zNDk0MzR8c2VuaW9yIGRldnNlY29wcyBlbmdpbmVlcnwzNjBsZWFybmluZw",
@@ -1035,19 +996,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-senior-devsecops-engineer-349434"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9zd2lzc3BlYWstcGFydG5lcnMtZ21iaC9pb3QtZW1iZWRkZWQtc3lzdGVtcy1lbmdpbmVlci1iZXJuLTEyMDUzM3xpb3QgZW1iZWRkZWQgc3lzdGVtcyBlbmdpbmVlcnxzd2lzc3BlYWsgcGFydG5lcnMgZ21iaA",
-      "title": "IoT Embedded Systems Engineer",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Bern, Berne, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T00:31:33.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-120533"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9sZWZlYnZyZS1zZHUvc2VuaW9yLWRldm9wcy1lbmdpbmVlci1kZW4taGFhZy0yMTIyNjZ8c2VuaW9yIGRldm9wcyBlbmdpbmVlcnxsZWZlYnZyZSBzZHU",
       "title": "Senior DevOps Engineer",
       "company": "Lefebvre Sdu",
@@ -1059,45 +1007,6 @@
       "postedDate": "2026-11-27T00:31:33.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/lefebvre-sdu/senior-devops-engineer-den-haag-212266"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdXB2ZXN0L2V4cGFuc2lvbi1zdHJhdGVneS1sZWFkLWJlcmxpbi0xMTgxOTB8ZXhwYW5zaW9uIHN0cmF0ZWd5IGxlYWQgKGYvbS9kKXx1cHZlc3Q",
-      "title": "Expansion Strategy Lead (f/m/d)",
-      "company": "Upvest",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-26T21:40:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/upvest/expansion-strategy-lead-berlin-118190"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdXB2ZXN0L2xhdW5jaC1pbnRlcm4tYmVybGluLTI2OTAyM3xsYXVuY2ggaW50ZXJuIChmL20vZCl8dXB2ZXN0",
-      "title": "Launch Intern (f/m/d)",
-      "company": "Upvest",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-26T21:40:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/upvest/launch-intern-berlin-269023"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvd2Vtb2xvL3Nlbmlvci1wcm9jZXNzLW1hbmFnZXItYWxsLWdlbmRlcnMtbXVuY2hlbi01NTQxM3woc2VuaW9yKSBwcm9jZXNzIG1hbmFnZXIgKGFsbCBnZW5kZXJzKXx3ZW1vbG8",
-      "title": "(Senior) Process Manager (all genders)",
-      "company": "Wemolo",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-26T21:40:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/wemolo/senior-process-manager-all-genders-munchen-55413"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9ub2xkdXMvc3RhZ2VvcGRyYWNodC12aWRlby1jb250ZW50LWNyZWF0b3Itd2FnZW5pbmdlbi01MzQxMHxzdGFnZW9wZHJhY2h0IHZpZGVvIGNvbnRlbnQgY3JlYXRvcnxub2xkdXM",
@@ -1113,58 +1022,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/noldus/stageopdracht-video-content-creator-wageningen-53410"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9wcm94aW1hLWZ1c2lvbi1nbWJoL2h0cy10ZXN0aW5nLWVuZ2luZWVyLXp1cmljaC04MTYwM3xodHMgdGVzdGluZyBlbmdpbmVlcnxwcm94aW1hIGZ1c2lvbiBnbWJo",
-      "title": "HTS Testing Engineer",
-      "company": "Proxima Fusion GmbH",
-      "location": "Zurich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-26T15:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/proxima-fusion-gmbh/hts-testing-engineer-zurich-81603"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy93ZS1hcmUtc29jaWFsLTEvY2RpLXNlbmlvci1jb3B5d3JpdGVyLXBhcmlzLTI2MTE4OHxjZGkgLSBzZW5pb3IgY29weXdyaXRlcnx3ZSBhcmUgc29jaWFsIDE",
-      "title": "CDI - Senior Copywriter",
-      "company": "We Are Social 1",
-      "location": "Paris, France",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-26T14:20:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/we-are-social-1/cdi-senior-copywriter-paris-261188"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy91aXBhdGgvc2VuaW9yLXNvbHV0aW9uLWVuZ2luZWVyLXBhcmlzLTEzODE3fHNlbmlvciBzb2x1dGlvbiBlbmdpbmVlcnx1aXBhdGg",
-      "title": "Senior Solution Engineer",
-      "company": "UiPath",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-26T12:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/uipath/senior-solution-engineer-paris-13817"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9zd2lzc2Jsb2NrL3Nlbmlvci1xdWFudGl0YXRpdmUtcmlzay1tYW5hZ2VyLWJhYXItemctMzU3NjU4fHNlbmlvciBxdWFudGl0YXRpdmUgcmlzayBtYW5hZ2VyfHN3aXNzYmxvY2s",
-      "title": "Senior Quantitative Risk Manager",
-      "company": "Swissblock",
-      "location": "Baar ZG",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-26T12:07:37.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/swissblock/senior-quantitative-risk-manager-baar-zg-357658"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9iZW5jaG1hcmsvaHItc3RhZ2lhaXJlLWFsbWVsby0xMTExMDR8aHItc3RhZ2lhaXIoZSl8YmVuY2htYXJr",
       "title": "HR-Stagiair(e)",
       "company": "Benchmark",
@@ -1176,32 +1033,6 @@
       "postedDate": "2026-11-26T06:31:24.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/hr-stagiaire-almelo-111104"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9lbGVjdHJhYWVyby9zdGFmZi1lbGVjdHJpY2FsLWVuZ2luZWVyLW9sdGVuLTM0MzQwMnxzdGFmZiBlbGVjdHJpY2FsIGVuZ2luZWVyfGVsZWN0cmFhZXJv",
-      "title": "Staff Electrical Engineer",
-      "company": "Electraaero",
-      "location": "Olten",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-25T21:55:36.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/electraaero/staff-electrical-engineer-olten-343402"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9oYXJtYXR0YW4tYWkvcHJvZHVjdC1tYW5hZ2VyLWlzci1zdHJpa2UtbGF1c2FubmUtMzAyNjg1fHByb2R1Y3QgbWFuYWdlciBpc3IgJiBzdHJpa2V8aGFybWF0dGFuIGFp",
-      "title": "Product Manager ISR & Strike",
-      "company": "Harmattan Ai",
-      "location": "Lausanne",
-      "workModel": "On-site",
-      "opportunityType": "Contract",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-25T21:40:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/product-manager-isr-strike-lausanne-302685"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9naWdhLXN0b3JhZ2Uvc29mdHdhcmUtZW5naW5lZXItcHl0aG9uLWNsb3VkLWFtc3RlcmRhbS0xODUxMzl8c29mdHdhcmUgZW5naW5lZXIgKHB5dGhvbiAmIGNsb3VkKXxnaWdhIHN0b3JhZ2U",
@@ -1295,32 +1126,6 @@
       "url": "https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9pbnRyaW5zaWNyb2JvdGljcy9zZW5pb3ItcmVzZWFyY2gtc2NpZW50aXN0LTNkLXJlY29uc3RydWN0aW9uLXNwYXRpYWwtYWktenVyaWNoLTE0MzExOXxzZW5pb3IgcmVzZWFyY2ggc2NpZW50aXN0IDNkIHJlY29uc3RydWN0aW9uICYgc3BhdGlhbCBhaXxpbnRyaW5zaWNyb2JvdGljcw",
-      "title": "Senior Research Scientist 3D Reconstruction & Spatial AI",
-      "company": "intrinsicrobotics",
-      "location": "Zurich",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-24T21:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/intrinsicrobotics/senior-research-scientist-3d-reconstruction-spatial-ai-zurich-143119"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9leGNlbGxlbnQtZ280L3Byb2pla3RsZWl0ZXJpbi13YXJtZXByb2pla3RlLWVudHdpY2tsdW5nLXZlcnRyaWViLTgwLTEwMC1tdy1iYXNlbC0xNTkzMzd8cHJvamVrdGxlaXRlcjppbiB3w6RybWVwcm9qZWt0ZSDigJMgZW50d2lja2x1bmcgJiB2ZXJ0cmllYiAoODDigJMxMDAgJSkgKG13KXxleGNlbGxlbnQgZ280",
-      "title": "Projektleiter:in Wärmeprojekte – Entwicklung & Vertrieb (80–100 %) (MW)",
-      "company": "Excellent Go4",
-      "location": "Basel",
-      "workModel": "On-site",
-      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-24T15:30:49.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/projektleiterin-warmeprojekte-entwicklung-vertrieb-80-100-mw-basel-159337"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9jZW50cmljL3Nlbmlvci1jdXN0b21lci1zZXJ2aWNlLWxlYWRlci1nb3VkYS0zMzY0NjN8c2VuaW9yIGN1c3RvbWVyIHNlcnZpY2UgbGVhZGVyfGNlbnRyaWM",
       "title": "Senior Customer Service Leader",
       "company": "Centric",
@@ -1371,45 +1176,6 @@
       "postedDate": "2026-11-23T15:55:25.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/zscaler/sales-account-executive-enterprise-107552"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9sYWVsYXBzL3NvZnR3YXJlLWVuZ2luZWVyLXNpbXVsYXRpb24tZGlnaXRhbC10d2lucy16dXJpY2gtNDE1Mzk4fHNvZnR3YXJlIGVuZ2luZWVyLCBzaW11bGF0aW9uIChkaWdpdGFsIHR3aW5zKXxsYWVsYXBz",
-      "title": "Software Engineer, Simulation (Digital Twins)",
-      "company": "Laelaps",
-      "location": "Zürich, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-22T21:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/laelaps/software-engineer-simulation-digital-twins-zurich-415398"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9sYWVsYXBzL3Jlc2VhcmNoLXNjaWVudGlzdC1mb3VuZGF0aW9uLW1vZGVsLXdvcmxkLW1vZGVsLXNpdGUtbWVtb3J5LXp1cmljaC00NDgwOTd8cmVzZWFyY2ggc2NpZW50aXN0LCBmb3VuZGF0aW9uIG1vZGVsICh3b3JsZCBtb2RlbCAmIHNpdGUgbWVtb3J5KXxsYWVsYXBz",
-      "title": "Research Scientist, Foundation Model (World Model & Site Memory)",
-      "company": "Laelaps",
-      "location": "Zürich, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-22T21:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/laelaps/research-scientist-foundation-model-world-model-site-memory-zurich-448097"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9sYWVsYXBzL3NvZnR3YXJlLWVuZ2luZWVyLXJvYm90LWF1dG9ub215LXJlbGlhYmlsaXR5LXRlc3QtaW5mcmFzdHJ1Y3R1cmUtenVyaWNoLTM5MDYzN3xzb2Z0d2FyZSBlbmdpbmVlciwgcm9ib3QgYXV0b25vbXkgKHJlbGlhYmlsaXR5ICYgdGVzdCBpbmZyYXN0cnVjdHVyZSl8bGFlbGFwcw",
-      "title": "Software Engineer, Robot Autonomy (Reliability & Test Infrastructure)",
-      "company": "Laelaps",
-      "location": "Zürich, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-22T21:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/laelaps/software-engineer-robot-autonomy-reliability-test-infrastructure-zurich-390637"
     },
     {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjExMDk3MDAzP2doX2ppZD04MjExMDk3MDAzfHN0dWR5IGRpcmVjdG9yfG5ldXJhbGluaw",
