@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:43:21.481Z",
+  "generatedAt": "2026-11-30T06:19:31.450Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,58 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tYXAvc2VuaW9yLXRlY2huaWNhbC1wcm9qZWN0LW1hbmFnZXItbWFydGVjaC1sb25kb24tMTkyNDk2fHNlbmlvciB0ZWNobmljYWwgcHJvamVjdCBtYW5hZ2VyIC0gbWFydGVjaHxtYXA",
+      "title": "Senior Technical Project Manager - Martech",
+      "company": "Map",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-30T03:55:21.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-technical-project-manager-martech-london-192496"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tYXAvc2VuaW9yLWRhdGEtaW5zaWdodHMtY29uc3VsdGFudC1sb25kb24tODUwNzl8c2VuaW9yIGRhdGEgaW5zaWdodHMgY29uc3VsdGFudHxtYXA",
+      "title": "Senior Data Insights Consultant",
+      "company": "Map",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-30T03:55:21.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-data-insights-consultant-london-85079"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tYXAvc2VuaW9yLWFwcGxpY2F0aW9uLWNvbnN1bHRhbnQtc2ZtYy1sb25kb24tNDA0MDM0fHNlbmlvciBhcHBsaWNhdGlvbiBjb25zdWx0YW50IC0gc2ZtY3xtYXA",
+      "title": "Senior Application Consultant - SFMC",
+      "company": "Map",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-30T03:55:21.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-application-consultant-sfmc-london-404034"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9sdW1hYWkvcmVzZWFyY2gtc2NpZW50aXN0LWVuZ2luZWVyLXJlaW5mb3JjZW1lbnQtbGVhcm5pbmctaW5mcmFzdHJ1Y3R1cmUtbG9uZG9uLTE1MDM2NHxyZXNlYXJjaCBzY2llbnRpc3QgLyBlbmdpbmVlciDigJMgcmVpbmZvcmNlbWVudCBsZWFybmluZyBpbmZyYXN0cnVjdHVyZXxsdW1hYWk",
+      "title": "Research Scientist / Engineer – Reinforcement Learning Infrastructure",
+      "company": "Lumaai",
+      "location": "London, UK",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-11-30T00:40:12.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumaai/research-scientist-engineer-reinforcement-learning-infrastructure-london-150364"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcHJvbWV0aGlvbi1pbmR1c3RyaWVzL3Nlbmlvci1ldmVudC1iYXNlZC1yb2JvdGljcy1yZXNlYXJjaC1lbmdpbmVlci12aW8tbW90aW9uLWVzdGltYXRpb24tYmVybGluLTE0NTg3OXxzZW5pb3IgZXZlbnQtYmFzZWQgcm9ib3RpY3MgcmVzZWFyY2ggZW5naW5lZXIg4oCUIHZpbyAmIG1vdGlvbiBlc3RpbWF0aW9ufHByb21ldGhpb24gaW5kdXN0cmllcw",
       "title": "Senior Event-Based Robotics Research Engineer — VIO & Motion Estimation",
@@ -606,45 +658,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/arago/silicon-operations-manager-paris-213846"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93ZWFyZWJleW9uZHNwb3J0cy90ZWNobmljYWwtZGVsaXZlcnktbGVhZC1tYWNoaW5lLWxlYXJuaW5nLWxvbmRvbi00ODE4ODd8dGVjaG5pY2FsIGRlbGl2ZXJ5IGxlYWQgLSBtYWNoaW5lIGxlYXJuaW5nfHdlYXJlYmV5b25kc3BvcnRz",
-      "title": "Technical Delivery Lead - Machine Learning",
-      "company": "Wearebeyondsports",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T12:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wearebeyondsports/technical-delivery-lead-machine-learning-london-481887"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9vZGluL2ZvdW5kaW5nLXByb2R1Y3QtYnVpbGRlci1vcGVyYXRpb25zLWxvbmRvbi0yMzEwNjh8Zm91bmRpbmcgcHJvZHVjdCBidWlsZGVyLCBvcGVyYXRpb25zfG9kaW4",
-      "title": "Founding Product Builder, Operations",
-      "company": "Odin",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T09:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/odin/founding-product-builder-operations-london-231068"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9vZGluL2ZvdW5kaW5nLXNvZnR3YXJlLWVuZ2luZWVyLWxvbmRvbi0zOTk5NTl8Zm91bmRpbmcgc29mdHdhcmUgZW5naW5lZXJ8b2Rpbg",
-      "title": "Founding Software Engineer",
-      "company": "Odin",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-28T09:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/odin/founding-software-engineer-london-399959"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9sZW1vbndheS9wbGF0Zm9ybS1kZXZvcHMtZW5naW5lZXItcGFyaXMtMjkwMTI0fHBsYXRmb3JtIC8gZGV2b3BzIGVuZ2luZWVyfGxlbW9ud2F5",
       "title": "Platform / DevOps Engineer",
       "company": "Lemonway",
@@ -929,19 +942,6 @@
       "postedDate": "2026-11-27T15:00:59.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/end-of-line-robotics-engineer-zurich-384157"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9pbnNwaXJlLWFnL2FpLXJvYm90aWNzLWVuZ2luZWVyLWx1Z2Fuby0xOTIzNDd8YWkgcm9ib3RpY3MgZW5naW5lZXJ8aW5zcGlyZSBhZw",
-      "title": "AI Robotics Engineer",
-      "company": "inspire AG",
-      "location": "Lugano",
-      "workModel": "On-site",
-      "opportunityType": "Contract",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-11-27T14:01:21.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/inspire-ag/ai-robotics-engineer-lugano-192347"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9idWZhYi1mbG9zLWJ2L2hiby1iYWNoZWxvci1ocm0tc3RhZ2UtZWluZGhvdmVuLTE4NTAyOHxoYm8vYmFjaGVsb3IgaHJtIHN0YWdlfGJ1ZmFiIGZsb3MgYi52Lg",
