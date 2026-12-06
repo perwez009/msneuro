@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:55:00.973Z",
+  "generatedAt": "2026-12-06T15:16:51.139Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,84 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvbm9yZHJhbi10ZWNobm9sb2dpZXMvdnAtYXBwbGllZC1zY2llbmNlLWludGVsbGlnZW5jZS1iZXJsaW4tMjMzMTA1fHZwIGFwcGxpZWQgc2NpZW5jZSAmIGludGVsbGlnZW5jZXxub3JkcmFuIHRlY2hub2xvZ2llcw",
+      "title": "VP Applied Science & Intelligence",
+      "company": "Nordran Technologies",
+      "location": "Berlin",
+      "workModel": "On-site",
+      "opportunityType": "Permanent employment (unbefristeter arbeitsvertrag), executive",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-06T13:01:01.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/nordran-technologies/vp-applied-science-intelligence-berlin-233105"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9ubWNhcmVlcnMvc2VuaW9yLXByb2R1Y3QtbWFuYWdlci11bmFubm91bmNlZC1wcm9qZWN0LWxvbmRvbi02ODA3NHxzZW5pb3IgcHJvZHVjdCBtYW5hZ2VyIC0gdW5hbm5vdW5jZWQgcHJvamVjdHxubWNhcmVlcnM",
+      "title": "Senior Product Manager - Unannounced Project",
+      "company": "Nmcareers",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-06T12:55:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nmcareers/senior-product-manager-unannounced-project-london-68074"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9ubWNhcmVlcnMvc2VuaW9yLXByb2R1Y2VyLXVuYW5ub3VuY2VkLXByb2plY3QtbG9uZG9uLTIwMTEyOXxzZW5pb3IgcHJvZHVjZXIgLSB1bmFubm91bmNlZCBwcm9qZWN0fG5tY2FyZWVycw",
+      "title": "Senior Producer - Unannounced Project",
+      "company": "Nmcareers",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-06T12:55:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nmcareers/senior-producer-unannounced-project-london-201129"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9zb255bXVzaWNlbnRlcnRhaW5tZW50L2Fzc2lzdGFudGUtY29tbXVuaWNhdGlvbi1kaWdpdGFsZS1ldC1jcmVhdGlvbi1kZS1jb250ZW51cy1iLXN0YWdlLWFyYWNobmVlLWV1cm9wZS1wYXJpcy00MTE5OTJ8YXNzaXN0YW50LmUgY29tbXVuaWNhdGlvbiBkaWdpdGFsZSBldCBjcsOpYXRpb24gZGUgY29udGVudXMgaC9mL25iIC0gc3RhZ2UgLSBhcmFjaG7DqWV8c29ueW11c2ljZW50ZXJ0YWlubWVudA",
+      "title": "Assistant.e communication digitale et création de contenus H/F/NB - stage - Arachnée",
+      "company": "sonymusicentertainment",
+      "location": "Europe, Paris",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-06T09:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/sonymusicentertainment/assistante-communication-digitale-et-creation-de-contenus-b-stage-arachnee-europe-paris-411992"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uaWNlL2xlYWQtZGV2b3BzLWVuZ2luZWVyLTgzNDg0fGxlYWQgZGV2b3BzIGVuZ2luZWVyfG5pY2U",
+      "title": "Lead DevOps Engineer",
+      "company": "nice",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-06T09:55:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-devops-engineer-83484"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWxhdGlvbnJ4L3Nlbmlvci1tYWNoaW5lLWxlYXJuaW5nLXNjaWVudGlzdC1yZWFzb25pbmctc3lzdGVtcy1kcnVnLWRpc2NvdmVyeS1sb25kb24tMTgxMDM0fHNlbmlvciBtYWNoaW5lIGxlYXJuaW5nIHNjaWVudGlzdCwgcmVhc29uaW5nIHN5c3RlbXMgKGRydWcgZGlzY292ZXJ5KXxyZWxhdGlvbnJ4",
+      "title": "Senior Machine Learning Scientist, Reasoning Systems (Drug Discovery)",
+      "company": "Relationrx",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-06T09:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/relationrx/senior-machine-learning-scientist-reasoning-systems-drug-discovery-london-181034"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYmVudXRhLWdtYmgvYWktZmlyc3QtYWRvcHRpb24tbGVhZC1raS1laW5mdWhydW5nLXVuZC1wcm96ZXNzYXV0b21hdGlzaWVydW5nLWJvbm4tMjAyNDI2fGFpLWZpcnN0IGFkb3B0aW9uIGxlYWQgKG0vdy9kKSBraS0gZWluZsO8aHJ1bmcgdW5kIHByb3plc3NhdXRvbWF0aXNpZXJ1bmd8YmVudXRhIGdtYmg",
       "title": "AI-First Adoption Lead (m/w/d) KI- Einführung und Prozessautomatisierung",
@@ -450,19 +528,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/mapbox/head-of-sales-emea-mapbox-uk-405880"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tZWdhcG9ydC9zZW5pb3Itc2l0ZS1yZWxpYWJpbGl0eS1lbmdpbmVlci11bml0ZWQta2luZ2RvbS0zNDcwMDl8c2VuaW9yIHNpdGUgcmVsaWFiaWxpdHkgZW5naW5lZXJ8bWVnYXBvcnQ",
-      "title": "Senior Site Reliability Engineer",
-      "company": "Megaport",
-      "location": "United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-05T03:07:28.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/megaport/senior-site-reliability-engineer-united-kingdom-347009"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9iaW9jYXRjaC1qb2JzL3Nlbmlvci1zYWxlcy1tYW5hZ2VyLWJlbmVsdXgtbmV0aGVybGFuZHMtMzkxNjEwfHNlbmlvciBzYWxlcyBtYW5hZ2VyLCBiZW5lbHV4fGJpb2NhdGNoIGpvYnM",
       "title": "Senior Sales Manager, Benelux",
       "company": "BioCatch jobs",
@@ -489,45 +554,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/zscaler/account-executive-enterprise-142887"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvZGF0YS1jZW50ZXItZWxlY3RyaWNhbC1lbmdpbmVlci1sb25kb24tMTAwNTE1fGRhdGEgY2VudGVyIGVsZWN0cmljYWwgZW5naW5lZXJ8YW50aHJvcGlj",
-      "title": "Data Center Electrical Engineer",
-      "company": "anthropic",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-05T00:55:19.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/data-center-electrical-engineer-london-100515"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvYXBwbGllZC1haS1hcmNoaXRlY3QtaW5kdXN0cmllcy1sb25kb24tNDc4MTd8YXBwbGllZCBhaSBhcmNoaXRlY3QsIGluZHVzdHJpZXN8YW50aHJvcGlj",
-      "title": "Applied AI Architect, Industries",
-      "company": "anthropic",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-05T00:55:19.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/applied-ai-architect-industries-london-47817"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvYWNjb3VudC1leGVjdXRpdmUtYmVuZWZpY2lhbC1kZXBsb3ltZW50cy1sb25kb24tNDAyOTYwfGFjY291bnQgZXhlY3V0aXZlLCBiZW5lZmljaWFsIGRlcGxveW1lbnRzfGFudGhyb3BpYw",
-      "title": "Account Executive, Beneficial Deployments",
-      "company": "anthropic",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-05T00:55:19.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/account-executive-beneficial-deployments-london-402960"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9oYXJtYXR0YW4tYWkvY29tcHV0ZXItdmlzaW9uLWVuZ2luZWVyLXZpby1sYXVzYW5uZS0zMjQ1OTh8Y29tcHV0ZXIgdmlzaW9uIGVuZ2luZWVyICh2aW8pfGhhcm1hdHRhbiBhaQ",
       "title": "Computer Vision Engineer (VIO)",
       "company": "Harmattan Ai",
@@ -552,19 +578,6 @@
       "postedDate": "2026-12-05T00:40:20.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/computer-vision-engineer-vio-zurich-395427"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jbGVhcmJhbmsvZmluYW5jaWFsLWNvbnRyb2wtYXNzb2NpYXRlLWFjY291bnRhbnQtMTItbW9udGgtZnRjLWxvbmRvbi1oeWJyaWQtMjUyNDMyfGZpbmFuY2lhbCBjb250cm9sLCBhc3NvY2lhdGUgYWNjb3VudGFudCAtIDEyIG1vbnRoIGZ0Y3xjbGVhcmJhbms",
-      "title": "Financial Control, Associate Accountant - 12 Month FTC",
-      "company": "Clearbank",
-      "location": "London Office - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-05T00:40:20.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/clearbank/financial-control-associate-accountant-12-month-ftc-london-hybrid-252432"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYmVvLWVuZXJneS9kYXRhLW1sLWVuZ2luZWVyLW11bmljaC0xMTQ2Nzl8ZGF0YSAmIG1sIGVuZ2luZWVyfGJlbyBlbmVyZ3k",
@@ -838,19 +851,6 @@
       "postedDate": "2026-12-04T12:31:26.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/lefebvre-sdu/lead-backend-engineer-engineering-manager-den-haag-1381"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvMWtvbW1hNTAvcHJha3Rpa2FudGluLWJ1c2luZXNzLWRldmVsb3BtZW50LWNlby1vZmZpY2UtYmVybGluLTE3MTk4NXxwcmFrdGlrYW50OmluIGJ1c2luZXNzIGRldmVsb3BtZW50IChtL3cvZCkgLSBjZW8gb2ZmaWNlfDFrb21tYTXLmg",
-      "title": "Praktikant:in Business Development (m/w/d) - CEO Office",
-      "company": "1KOMMA5˚",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-04T10:31:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-business-development-ceo-office-berlin-171985"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9pZ2gvc2VuaW9yLWNvbnN1bHRhbnQtcmVsZXgtdXRyZWNodC00MTgwODZ8c2VuaW9yIGNvbnN1bHRhbnQgcmVsZXh8aWcmaA",
@@ -1243,45 +1243,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/inceptive/computational-design-of-biological-experiments-for-model-development-berlin-germany-or-palo-alto-ca-or-zurich-247376"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9wcm9zdXMvbWFjaGluZS1sZWFybmluZy1lbmdpbmVlci1sbG1zLWFtc3RlcmRhbS0yNTc1Mjd8bWFjaGluZSBsZWFybmluZyBlbmdpbmVlciAtIGxsbXN8cHJvc3Vz",
-      "title": "Machine Learning Engineer - LLMs",
-      "company": "Prosus",
-      "location": "Amsterdam",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-03T18:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/prosus/machine-learning-engineer-llms-amsterdam-257527"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9wcm9zdXMvbXNjLXBoZC1haS1yZXNlYXJjaC1pbnRlcm4tbGxtcy1jYXVzYWwtaW5mZXJlbmNlLWRlY2lzaW9uLW1ha2luZy1hbXN0ZXJkYW0tMzUwOTl8KG1zYy9waGQpIGFpIHJlc2VhcmNoIGludGVybiAtIGxsbXMsIGNhdXNhbCBpbmZlcmVuY2UgJiBkZWNpc2lvbiBtYWtpbmd8cHJvc3Vz",
-      "title": "(MSc/PhD) AI Research Intern - LLMs, Causal Inference & Decision Making",
-      "company": "Prosus",
-      "location": "Amsterdam",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-03T18:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/prosus/msc-phd-ai-research-intern-llms-causal-inference-decision-making-amsterdam-35099"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9wcm9zdXMvc2VuaW9yLW1hY2hpbmUtbGVhcm5pbmctZW5naW5lZXItbGxtcy1hbXN0ZXJkYW0tMzk0MzQ4fHNlbmlvciBtYWNoaW5lIGxlYXJuaW5nIGVuZ2luZWVyIOKAkyBsbG1zfHByb3N1cw",
-      "title": "Senior Machine Learning Engineer – LLMs",
-      "company": "Prosus",
-      "location": "Amsterdam",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-03T18:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/prosus/senior-machine-learning-engineer-llms-amsterdam-394348"
-    },
-    {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjIzMzA5MDAzP2doX2ppZD04MjIzMzA5MDAzfGh2YWMgdGVjaG5pY2lhbiwgZmFjaWxpdGllc3xuZXVyYWxpbms",
       "title": "HVAC Technician, Facilities",
       "company": "Neuralink",
@@ -1345,19 +1306,6 @@
       "postedDate": "2026-12-03T09:40:18.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/sereact-gmbh/member-of-technical-staff-zurich-434072"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kYXRhaWt1L2FuYWx5dGljcy1lbmdpbmVlci1wYXJpcy00MzQ0Mzl8YW5hbHl0aWNzIGVuZ2luZWVyfGRhdGFpa3U",
-      "title": "Analytics Engineer",
-      "company": "dataiku",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-03T06:55:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/analytics-engineer-paris-434439"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9ncmFwZS1oZWFsdGgvcHJvZHVjdC1kZXNpZ25lci16dXJpY2gtNzA3NDZ8cHJvZHVjdCBkZXNpZ25lcnxncmFwZSBoZWFsdGg",
