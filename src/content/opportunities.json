@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:31:19.779Z",
+  "generatedAt": "2026-12-19T16:33:04.517Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,45 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9iZW5jaGxpbmcvaGVhZC1vZi1zb2x1dGlvbi1jb25zdWx0aW5nLXJkLWZpZWxkLWNzby16dXJpY2gtMjQ0NDgwfGhlYWQgb2Ygc29sdXRpb24gY29uc3VsdGluZyByJmQgLyBmaWVsZCBjc298YmVuY2hsaW5n",
+      "title": "Head of Solution Consulting R&D / Field CSO",
+      "company": "Benchling",
+      "location": "Zurich, Switzerland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T12:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/benchling/head-of-solution-consulting-rd-field-cso-zurich-244480"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy91aXBhdGgvc2VuaW9yLW1hbmFnZXItYWJtLWxvbmRvbi0yMjUxMTh8c2VuaW9yIG1hbmFnZXIgYWJtfHVpcGF0aA",
+      "title": "Senior Manager ABM",
+      "company": "UiPath",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T12:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/uipath/senior-manager-abm-london-225118"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9leGEvcmVzZWFyY2gtZW5naW5lZXItY29udGVudC11bmRlcnN0YW5kaW5nLXp1cmljaC0zNjE1MTB8cmVzZWFyY2ggZW5naW5lZXIsIGNvbnRlbnQgdW5kZXJzdGFuZGluZ3xleGE",
+      "title": "Research Engineer, Content Understanding",
+      "company": "Exa",
+      "location": "Zurich",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T12:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/exa/research-engineer-content-understanding-zurich-361510"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaW5nZW5pZXVyYnVyby1mb2t1cy12ZXJzb3JndW5nLWdtYmgvdHJhaW5lZS1wbGFudW5nc2luZ2VuaWV1cmluLWZlcm53YXJtZS1uZXVzdGFkdC1hbS1ydWJlbmJlcmdlLTIzMjUxOHx0cmFpbmVlIC0gcGxhbnVuZ3NpbmdlbmlldXI6aW4gZmVybnfDpHJtZXxpbmdlbmlldXJiw7xybyBmb2t1cyB2ZXJzb3JndW5nIGdtYmg",
       "title": "Trainee - Planungsingenieur:in Fernwärme",
@@ -151,6 +190,19 @@
       "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501"
     },
     {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wYXl3YXJkL2FpLWNvbXB1dGUtaW5mcmFzdHJ1Y3R1cmUtZW5naW5lZXItaWktbG9uZG9uLTI4MDU3MnxhaSBjb21wdXRlIGluZnJhc3RydWN0dXJlIGVuZ2luZWVyIGlpfHBheXdhcmQ",
+      "title": "AI Compute Infrastructure Engineer II",
+      "company": "Payward",
+      "location": "United Kingdom",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T00:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/ai-compute-infrastructure-engineer-ii-london-280572"
+    },
+    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvYWktc2NpZW50aXN0LXJzaS1wYXJpcy0xNTYxMTd8YWkgc2NpZW50aXN0LCByc2l8bWlzdHJhbC5haQ",
       "title": "AI Scientist, RSI",
       "company": "Mistral.ai",
@@ -188,19 +240,6 @@
       "postedDate": "2026-12-19T00:40:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-205790"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wYXl3YXJkL2FpLWNvbXB1dGUtaW5mcmFzdHJ1Y3R1cmUtZW5naW5lZXItaWktbG9uZG9uLTI4MDU3MnxhaSBjb21wdXRlIGluZnJhc3RydWN0dXJlIGVuZ2luZWVyIGlpfHBheXdhcmQ",
-      "title": "AI Compute Infrastructure Engineer II",
-      "company": "Payward",
-      "location": "United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T00:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/ai-compute-infrastructure-engineer-ii-london-280572"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hZGlrdGVldi9mcmVlbGFuY2UtY3JlYXRpdmUtZGVzaWduZXItcGFyaXMtMTE4NTg1fGZyZWVsYW5jZSBjcmVhdGl2ZSBkZXNpZ25lcnxhZGlrdGVldg",
@@ -723,32 +762,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/werkstudent-online-marketing-newsletter-social-media-und-ads-regensburg-443964"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy92bWxlbnRlcnByaXNlc29sdXRpb25zL3Nlbmlvci1jb3B5d3JpdGVyLWxvbmRvbi00OTM0ODV8c2VuaW9yIGNvcHl3cml0ZXJ8dm1sZW50ZXJwcmlzZXNvbHV0aW9ucw",
-      "title": "Senior Copywriter",
-      "company": "Vmlenterprisesolutions",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T09:55:20.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/vmlenterprisesolutions/senior-copywriter-london-493485"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9kZWxpdmVyb28vZW5naW5lZXJpbmctbWFuYWdlci11bmlmaWVkLXBsYXRmb3JtLWxvbmRvbi0yODAzNnxlbmdpbmVlcmluZyBtYW5hZ2VyIC0gdW5pZmllZCBwbGF0Zm9ybXxkZWxpdmVyb28g",
-      "title": "Engineering Manager - Unified Platform",
-      "company": "Deliveroo ",
-      "location": "London, England, United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T08:45:26.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/engineering-manager-unified-platform-london-28036"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvMWtvbW1hNTAvcHJha3Rpa2FudGluLXN0cmF0ZWdpYy1maW5hbmNlLWZwYS1oYW1idXJnLTExNDQyOXxwcmFrdGlrYW50OmluIHN0cmF0ZWdpYyBmaW5hbmNlIC8gZnAmYSAobS93L2QpfDFrb21tYTXLmg",
       "title": "Praktikant:in Strategic Finance / FP&A (m/w/d)",
       "company": "1KOMMA5˚",
@@ -773,19 +786,6 @@
       "postedDate": "2026-12-18T06:55:29.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/paris-enterprise-account-executive-public-sector-258842"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvaGVhZC1vZi1pbnRlcm5hdGlvbmFsLXB1YmxpYy1zZWN0b3ItbG9uZG9uLTMxNDI5M3xoZWFkIG9mIGludGVybmF0aW9uYWwgcHVibGljIHNlY3RvcnxhbnRocm9waWM",
-      "title": "Head of International Public Sector",
-      "company": "anthropic",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T06:55:29.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/head-of-international-public-sector-london-314293"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9oc29ncm91cGJ2L3NvbHV0aW9uLWFyY2hpdGVjdC1jdXN0b21lci1lbmdhZ2VtZW50LWQzNjUtdmVlbmVuZGFhbC0zNTgzMDN8c29sdXRpb24gYXJjaGl0ZWN0IGN1c3RvbWVyIGVuZ2FnZW1lbnQgZDM2NXxoc29ncm91cGJ2",
