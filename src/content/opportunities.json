@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:33:04.517Z",
+  "generatedAt": "2026-12-19T20:54:03.386Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,149 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9haXNpL3NvZnR3YXJlLWVuZ2luZWVyaW5nLW1hbmFnZXItY29yZS10ZWNobm9sb2d5LWxvbmRvbi00MDExNDR8c29mdHdhcmUgZW5naW5lZXJpbmcgbWFuYWdlciAtIGNvcmUgdGVjaG5vbG9neXxhaXNp",
+      "title": "Software Engineering Manager - Core Technology",
+      "company": "Aisi",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T18:55:24.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/aisi/software-engineering-manager-core-technology-london-401144"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9wb2tpL3Nlbmlvci1wZW9wbGUtb3BlcmF0aW9ucy1zcGVjaWFsaXN0LWFtc3RlcmRhbS0yNjMxOHxzZW5pb3IgcGVvcGxlIG9wZXJhdGlvbnMgc3BlY2lhbGlzdHxwb2tp",
+      "title": "Senior People Operations Specialist",
+      "company": "Poki",
+      "location": "Amsterdam",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T18:40:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/poki/senior-people-operations-specialist-amsterdam-26318"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdXB2ZXN0L2xlYWQtaGVhZC1vZi1zYWxlcy1ldXJvcGUtYmVybGluLTE0NjEzMnxsZWFkLyBoZWFkIG9mIHNhbGVzIGV1cm9wZSAoZi9tL2QpfHVwdmVzdA",
+      "title": "Lead/ Head of Sales Europe (f/m/d)",
+      "company": "Upvest",
+      "location": "Berlin",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T18:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/upvest/lead-head-of-sales-europe-berlin-146132"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdXB2ZXN0L2hlYWQtb2YtYWNjb3VudC1tYW5hZ2VtZW50LWJlcmxpbi01MjM5N3xoZWFkIG9mIGFjY291bnQgbWFuYWdlbWVudCAoZi9tL2QpfHVwdmVzdA",
+      "title": "Head of Account Management (f/m/d)",
+      "company": "Upvest",
+      "location": "Berlin",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T18:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/upvest/head-of-account-management-berlin-52397"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zZWNjbC9zZW5pb3ItcHJvZHVjdC1tYW5hZ2VyLWxvbmRvbi0yMjI0MTV8c2VuaW9yIHByb2R1Y3QgbWFuYWdlcnxzZWNjbA",
+      "title": "Senior product manager",
+      "company": "Seccl",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T18:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/senior-product-manager-london-222415"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWN1cnNpb25waGFybWFjZXV0aWNhbHMvc2VuaW9yLXNjaWVudGlmaWMtc29mdHdhcmUtZW5naW5lZXItbWlsdG9uLXBhcmstMjAzOTYxfHNlbmlvciBzY2llbnRpZmljIHNvZnR3YXJlIGVuZ2luZWVyfHJlY3Vyc2lvbnBoYXJtYWNldXRpY2Fscw",
+      "title": "Senior Scientific Software Engineer",
+      "company": "Recursionpharmaceuticals",
+      "location": "Milton Park",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T15:55:27.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/recursionpharmaceuticals/senior-scientific-software-engineer-milton-park-203961"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWN1cnNpb25waGFybWFjZXV0aWNhbHMvc2VuaW9yLXNjaWVudGlmaWMtc29mdHdhcmUtZW5naW5lZXItbWlsdG9uLXBhcmstMzY4MzI5fHNlbmlvciBzY2llbnRpZmljIHNvZnR3YXJlIGVuZ2luZWVyfHJlY3Vyc2lvbnBoYXJtYWNldXRpY2Fscw",
+      "title": "Senior Scientific Software Engineer",
+      "company": "Recursionpharmaceuticals",
+      "location": "Milton Park",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T15:55:27.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/recursionpharmaceuticals/senior-scientific-software-engineer-milton-park-368329"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWFsY2hlbWlzdHJ5L3Nlbmlvci1hY2NvdW50LWRpcmVjdG9yLXByLWNvbW1zLTMzMjk0OHxzZW5pb3IgYWNjb3VudCBkaXJlY3RvciAocHIgJiBjb21tcyl8cmVhbGNoZW1pc3RyeQ",
+      "title": "Senior Account Director (PR & Comms)",
+      "company": "Realchemistry",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T15:55:24.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/senior-account-director-pr-comms-332948"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWFsY2hlbWlzdHJ5L3ByLWFzc29jaWF0ZS1kaXJlY3Rvci1zY2llbnRpZmljLWNvbW1zLTMwODI1N3xwciBhc3NvY2lhdGUgZGlyZWN0b3IgKHNjaWVudGlmaWMgY29tbXMpfHJlYWxjaGVtaXN0cnk",
+      "title": "PR Associate Director (Scientific Comms)",
+      "company": "Realchemistry",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T15:55:24.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/pr-associate-director-scientific-comms-308257"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWFsY2hlbWlzdHJ5L2Fzc29jaWF0ZS1hY2NvdW50LWRpcmVjdG9yLXByLWNvbW1zLTQzNzk4fGFzc29jaWF0ZSBhY2NvdW50IGRpcmVjdG9yIChwci9jb21tcyl8cmVhbGNoZW1pc3RyeQ",
+      "title": "Associate Account Director (PR/Comms)",
+      "company": "Realchemistry",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T15:55:24.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/associate-account-director-pr-comms-43798"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWFsY2hlbWlzdHJ5L2FjY291bnQtZGlyZWN0b3ItcHItY29tbXMtMzc0NzI2fGFjY291bnQgZGlyZWN0b3IgKHByICYgY29tbXMpfHJlYWxjaGVtaXN0cnk",
+      "title": "Account Director (PR & Comms)",
+      "company": "Realchemistry",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T15:55:24.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/account-director-pr-comms-374726"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9iZW5jaGxpbmcvaGVhZC1vZi1zb2x1dGlvbi1jb25zdWx0aW5nLXJkLWZpZWxkLWNzby16dXJpY2gtMjQ0NDgwfGhlYWQgb2Ygc29sdXRpb24gY29uc3VsdGluZyByJmQgLyBmaWVsZCBjc298YmVuY2hsaW5n",
       "title": "Head of Solution Consulting R&D / Field CSO",
@@ -190,19 +333,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wYXl3YXJkL2FpLWNvbXB1dGUtaW5mcmFzdHJ1Y3R1cmUtZW5naW5lZXItaWktbG9uZG9uLTI4MDU3MnxhaSBjb21wdXRlIGluZnJhc3RydWN0dXJlIGVuZ2luZWVyIGlpfHBheXdhcmQ",
-      "title": "AI Compute Infrastructure Engineer II",
-      "company": "Payward",
-      "location": "United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T00:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/ai-compute-infrastructure-engineer-ii-london-280572"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvYWktc2NpZW50aXN0LXJzaS1wYXJpcy0xNTYxMTd8YWkgc2NpZW50aXN0LCByc2l8bWlzdHJhbC5haQ",
       "title": "AI Scientist, RSI",
       "company": "Mistral.ai",
@@ -240,6 +370,19 @@
       "postedDate": "2026-12-19T00:40:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-205790"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wYXl3YXJkL2FpLWNvbXB1dGUtaW5mcmFzdHJ1Y3R1cmUtZW5naW5lZXItaWktbG9uZG9uLTI4MDU3MnxhaSBjb21wdXRlIGluZnJhc3RydWN0dXJlIGVuZ2luZWVyIGlpfHBheXdhcmQ",
+      "title": "AI Compute Infrastructure Engineer II",
+      "company": "Payward",
+      "location": "United Kingdom",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T00:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/ai-compute-infrastructure-engineer-ii-london-280572"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hZGlrdGVldi9mcmVlbGFuY2UtY3JlYXRpdmUtZGVzaWduZXItcGFyaXMtMTE4NTg1fGZyZWVsYW5jZSBjcmVhdGl2ZSBkZXNpZ25lcnxhZGlrdGVldg",
@@ -1436,19 +1579,6 @@
       "postedDate": "2026-12-17T06:40:15.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-270074"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kYXRhZG9nL3Nlbmlvci1zb2Z0d2FyZS1lbmdpbmVlci1kaXN0cmlidXRlZC1zeXN0ZW1zLXBhcmlzLTcxODAyfHNlbmlvciBzb2Z0d2FyZSBlbmdpbmVlciAtIGRpc3RyaWJ1dGVkIHN5c3RlbXN8ZGF0YWRvZw",
-      "title": "Senior Software Engineer - Distributed Systems",
-      "company": "Datadog",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-17T03:55:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/senior-software-engineer-distributed-systems-paris-71802"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy91bml2ZS9tZWV3ZXJrc3RhZ2UtbWFya2V0aW5nLWVuLWNvbW11bmljYXRpZS1hcGVsZG9vcm4tMzA4NDI2fG1lZXdlcmtzdGFnZSBtYXJrZXRpbmcgZW4gY29tbXVuaWNhdGllIChhcGVsZG9vcm4pfHVuaXbDqQ",
