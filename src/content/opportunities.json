@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:40:53.855Z",
+  "generatedAt": "2026-12-20T16:52:15.603Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,45 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb21wYXNzcGF0aHdheXMvc2VuaW9yLW1hbmFnZXItYWNjb3VudGluZy1sb25kb24tMTQyNDZ8c2VuaW9yIG1hbmFnZXIsIGFjY291bnRpbmd8Y29tcGFzc3BhdGh3YXlz",
+      "title": "Senior Manager, Accounting",
+      "company": "Compasspathways",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-20T15:55:50.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/compasspathways/senior-manager-accounting-london-14246"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uZXdsYWJjYXJlZXJzL3RlY2huaWNhbC1wcm9ncmFtbWUtbWFuYWdlci1zZW5pb3ItdGVjaG5pY2FsLXByb2dyYW1tZS1tYW5hZ2VyLWxvbmRvbi0xODQ4NDB8dGVjaG5pY2FsIHByb2dyYW1tZSBtYW5hZ2VyIC8gc2VuaW9yIHRlY2huaWNhbCBwcm9ncmFtbWUgbWFuYWdlcnxuZXdsYWJjYXJlZXJz",
+      "title": "Technical Programme Manager / Senior Technical Programme Manager",
+      "company": "Newlabcareers",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-20T15:55:50.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/newlabcareers/technical-programme-manager-senior-technical-programme-manager-london-184840"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oZWFsdGh0ZWNoLTEvYWNjb3VudC1leGVjdXRpdmUtbG9uZG9uLTQzNzM0NXxhY2NvdW50IGV4ZWN1dGl2ZXxoZWFsdGh0ZWNoIDE",
+      "title": "Account Executive",
+      "company": "Healthtech 1",
+      "location": "Stratford, East London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-20T15:40:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/healthtech-1/account-executive-london-437345"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93cHBtZWRpYS9hc3NvY2lhdGUtZGlyZWN0b3ItY29tbXMtc3RyYXRlZ3ktcGxhbm5pbmctZ2xvYmFsLWNsaWVudC1zb2x1dGlvbnMtbG9uZG9uLTM0NjQ3fGFzc29jaWF0ZSBkaXJlY3RvciwgY29tbXMgc3RyYXRlZ3kgJiBwbGFubmluZywgZ2xvYmFsIGNsaWVudCBzb2x1dGlvbnN8d3BwbWVkaWE",
       "title": "Associate Director, Comms Strategy & Planning, Global Client Solutions",
@@ -632,84 +671,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/director-silicon-dft-bristol-330510"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy96eW5nYWNhcmVlcnMvc2VydmVyLWluZnJhc3RydWN0dXJlLWVuZ2luZWVyLW5hdHVyYWxtb3Rpb24tZ2FtZXMtbG9uZG9uLTE1MDUzOXxzZXJ2ZXIgJiBpbmZyYXN0cnVjdHVyZSBlbmdpbmVlciAtIG5hdHVyYWxtb3Rpb24gZ2FtZXN8enluZ2FjYXJlZXJz",
-      "title": "Server & Infrastructure Engineer - NaturalMotion Games",
-      "company": "Zyngacareers",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T21:55:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/server-infrastructure-engineer-naturalmotion-games-london-150539"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93dW5kZXJtYW50aG9tcHNvbi9zZW5pb3ItY29weXdyaXRlci1sb25kb24tMTk5NDh8c2VuaW9yIGNvcHl3cml0ZXJ8d3VuZGVybWFudGhvbXBzb24",
-      "title": "Senior Copywriter",
-      "company": "Wundermanthompson",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T21:55:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/senior-copywriter-london-19948"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90ZXRoZXItb3BlcmF0aW9ucy1saW1pdGVkL3JlbW90ZS1yZXNlYXJjaC1lbmdpbmVlci1pbnRlcm4tbXVsdGltb2RhbC1sbG0tdW5pdGVkLWtpbmRvbS01OTc5MnxyZXNlYXJjaCBlbmdpbmVlciBpbnRlcm4gKG11bHRpbW9kYWwgbGxtKXx0ZXRoZXIgb3BlcmF0aW9ucyBsaW1pdGVk",
-      "title": "Research Engineer Intern (Multimodal LLM)",
-      "company": "Tether Operations Limited",
-      "location": "Remote job",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T21:31:36.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-research-engineer-intern-multimodal-llm-united-kindom-59792"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90ZXRoZXItb3BlcmF0aW9ucy1saW1pdGVkL2FpLXJlc2VhcmNoLWVuZ2luZWVyLWFnZW50aWMtcG9zdC10cmFpbmluZy0xMDAtcmVtb3RlLXdvcmxkd2lkZS11bml0ZWQta2luZG9tLTk2NjAzfGFpIHJlc2VhcmNoIGVuZ2luZWVyIChhZ2VudGljIHBvc3QtdHJhaW5pbmcpIC0gMTAwJSByZW1vdGUgd29ybGR3aWRlfHRldGhlciBvcGVyYXRpb25zIGxpbWl0ZWQ",
-      "title": "AI Research Engineer (Agentic Post-training) - 100% Remote Worldwide",
-      "company": "Tether Operations Limited",
-      "location": "Remote job",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T21:31:36.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-post-training-100-remote-worldwide-united-kindom-96603"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90ZXRoZXItb3BlcmF0aW9ucy1saW1pdGVkL2FpLXJlc2VhcmNoLWVuZ2luZWVyLW11bHRpLW1vZGFsLXZpc2lvbi0xMDAtcmVtb3RlLXdvcmxkd2lkZS11bml0ZWQta2luZG9tLTcyMDExfGFpIHJlc2VhcmNoIGVuZ2luZWVyIChtdWx0aS1tb2RhbCAmIHZpc2lvbikgLSAxMDAlIHJlbW90ZSB3b3JsZHdpZGV8dGV0aGVyIG9wZXJhdGlvbnMgbGltaXRlZA",
-      "title": "AI Research Engineer (Multi-Modal & Vision) - 100% Remote Worldwide",
-      "company": "Tether Operations Limited",
-      "location": "Remote job",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T21:31:36.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-multi-modal-vision-100-remote-worldwide-united-kindom-72011"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90ZXRoZXItb3BlcmF0aW9ucy1saW1pdGVkL3JlbW90ZS1haS1yZXNlYXJjaC1lbmdpbmVlci1tb2RlbC1jb21wcmVzc2lvbi1xdWFudGl6YXRpb24tdW5pdGVkLWtpbmRvbS0xNTk3NDh8YWkgcmVzZWFyY2ggZW5naW5lZXIgKG1vZGVsIGNvbXByZXNzaW9uICYgcXVhbnRpemF0aW9uKXx0ZXRoZXIgb3BlcmF0aW9ucyBsaW1pdGVk",
-      "title": "AI Research Engineer (Model Compression & Quantization)",
-      "company": "Tether Operations Limited",
-      "location": "Remote job",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T21:31:36.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-model-compression-quantization-united-kindom-159748"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9rb25pbmtsaWprLW5lZGVybGFuZHMtbHVjaHQtZW4tcnVpbXRldmFhcnRjZW50cnVtL3N5c3RlZW1vbnR3aWtrZWxhYXItbWVkaW9yLWRudy1pbmZvY2VudGVyLW1hcmtuZXNzZS0xMjU0MzB8c3lzdGVlbW9udHdpa2tlbGFhciAobWVkaW9yKSBkbncgaW5mb2NlbnRlciAobS92L3gpfGtvbmlua2xpamsgbmVkZXJsYW5kcyBsdWNodC0gZW4gcnVpbXRldmFhcnRjZW50cnVt",
       "title": "Systeemontwikkelaar (Medior) DNW InfoCenter (m/v/x)",
       "company": "Koninklijk Nederlands Lucht- en Ruimtevaartcentrum",
@@ -1308,19 +1269,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/quantware/rd-software-engineer-delft-293957"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9lY29sZS1uYXRpb25hbGUtc3VwZXJpZXVyZS1kZS10ZWNobmlxdWVzLWF2YW5jZWVzL2RvY3RvcmFudC1icmVzdC0xNDI0MDl8ZG9jdG9yYW50fGVjb2xlIG5hdGlvbmFsZSBzdXBlcmlldXJlIGRlIHRlY2huaXF1ZXMgYXZhbmNlZXM",
-      "title": "Doctorant",
-      "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES",
-      "location": "Brest, Bretagne, France",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-17T18:31:33.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/doctorant-brest-142409"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9mYXN0bmVkL3Byb2R1Y3QtbWFuYWdlci1wYXltZW50cy1hbXN0ZXJkYW0tMzY0OTIzfHByb2R1Y3QgbWFuYWdlciAtIHBheW1lbnRzfGZhc3RuZWQ",
       "title": "Product Manager - Payments",
       "company": "Fastned",
@@ -1345,19 +1293,6 @@
       "postedDate": "2026-12-17T18:31:30.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/fastned/product-manager-charging-amsterdam-76011"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9vbGl2ZXIvc2VuaW9yLXNhbGVzLW1hbmFnZXItaC1mLXBhcmlzLTIwMjU1MnxzZW5pb3Igc2FsZXMgbWFuYWdlciAoaC9mKXxvbGl2ZXI",
-      "title": "Senior Sales Manager (H/F)",
-      "company": "OLIVER",
-      "location": "Paris, Paris, France",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-17T16:45:32.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/oliver/senior-sales-manager-h-f-paris-202552"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9jZW50cmljL3N0YWdlLXNvY2lhbC1tZWRpYS1tYXJrZXRpbmctZ291ZGEtMTA4MzY1fHN0YWdlIHwgc29jaWFsIG1lZGlhICYgbWFya2V0aW5nfGNlbnRyaWM",
