@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:54:03.386Z",
+  "generatedAt": "2026-12-20T03:44:41.513Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,19 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9ub2lhbGFicy9tYWNoaW5lLWxlYXJuaW5nLWVuZ2luZWVyLWludGVybi1wYXJpcy00MTc5MjN8bWFjaGluZSBsZWFybmluZyBlbmdpbmVlciBpbnRlcm58bm9pYWxhYnM",
+      "title": "Machine Learning Engineer Intern",
+      "company": "Noialabs",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Internship",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-20T00:40:21.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/noialabs/machine-learning-engineer-intern-paris-417923"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9haXNpL3NvZnR3YXJlLWVuZ2luZWVyaW5nLW1hbmFnZXItY29yZS10ZWNobm9sb2d5LWxvbmRvbi00MDExNDR8c29mdHdhcmUgZW5naW5lZXJpbmcgbWFuYWdlciAtIGNvcmUgdGVjaG5vbG9neXxhaXNp",
       "title": "Software Engineering Manager - Core Technology",
@@ -164,19 +177,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/benchling/head-of-solution-consulting-rd-field-cso-zurich-244480"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy91aXBhdGgvc2VuaW9yLW1hbmFnZXItYWJtLWxvbmRvbi0yMjUxMTh8c2VuaW9yIG1hbmFnZXIgYWJtfHVpcGF0aA",
-      "title": "Senior Manager ABM",
-      "company": "UiPath",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T12:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/uipath/senior-manager-abm-london-225118"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9leGEvcmVzZWFyY2gtZW5naW5lZXItY29udGVudC11bmRlcnN0YW5kaW5nLXp1cmljaC0zNjE1MTB8cmVzZWFyY2ggZW5naW5lZXIsIGNvbnRlbnQgdW5kZXJzdGFuZGluZ3xleGE",
       "title": "Research Engineer, Content Understanding",
       "company": "Exa",
@@ -188,6 +188,19 @@
       "postedDate": "2026-12-19T12:40:14.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/exa/research-engineer-content-understanding-zurich-361510"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy91aXBhdGgvc2VuaW9yLW1hbmFnZXItYWJtLWxvbmRvbi0yMjUxMTh8c2VuaW9yIG1hbmFnZXIgYWJtfHVpcGF0aA",
+      "title": "Senior Manager ABM",
+      "company": "UiPath",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T12:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/uipath/senior-manager-abm-london-225118"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaW5nZW5pZXVyYnVyby1mb2t1cy12ZXJzb3JndW5nLWdtYmgvdHJhaW5lZS1wbGFudW5nc2luZ2VuaWV1cmluLWZlcm53YXJtZS1uZXVzdGFkdC1hbS1ydWJlbmJlcmdlLTIzMjUxOHx0cmFpbmVlIC0gcGxhbnVuZ3NpbmdlbmlldXI6aW4gZmVybnfDpHJtZXxpbmdlbmlldXJiw7xybyBmb2t1cyB2ZXJzb3JndW5nIGdtYmg",
@@ -736,19 +749,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-frontend-engineer-all-genders-berlin-102794"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9mb3JtMy9wcm9kdWN0LW1hbmFnZXItdWstZW1lcmdpbmctcGF5bWVudHMtMzUxNzE1fHByb2R1Y3QgbWFuYWdlciAtIHVrIGVtZXJnaW5nIHBheW1lbnRzfGZvcm0z",
-      "title": "Product Manager - UK Emerging Payments",
-      "company": "Form3",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T12:55:21.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/form3/product-manager-uk-emerging-payments-351715"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYWxwaW5lZWFnbGUvanVuaW9yLXJhZGFyLXNvZnR3YXJlLWVuZ2luZWVyLWZvci1kcm9uZS1zeXN0ZW1zLWthcmxzcnVoZS1iYWRlbi13dXJ0dGVtYmVyZy1tdW5jaGVuLWJhdmFyaWEtMTk2NjYzfChqdW5pb3IpIHJhZGFyIHNvZnR3YXJlIGVuZ2luZWVyIGZvciBkcm9uZSBzeXN0ZW1zIChtL3cvZCl8YWxwaW5lZWFnbGU",
       "title": "(Junior) Radar Software Engineer for Drone Systems (m/w/d)",
       "company": "Alpineeagle",
@@ -760,32 +760,6 @@
       "postedDate": "2026-12-18T12:55:20.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/junior-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196663"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy96YWJsZS9zZW5pb3ItYW5hbHl0aWNzLWVuZ2luZWVyLWxvbmRvbi05MDExM3xzZW5pb3IgYW5hbHl0aWNzIGVuZ2luZWVyfHphYmxl",
-      "title": "Senior Analytics Engineer",
-      "company": "Zable",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T12:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zable/senior-analytics-engineer-london-90113"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy96YWJsZS9zZW5pb3ItcHJvZHVjdC1tYW5hZ2VyLWxvbmRvbi0zMDE2MTJ8c2VuaW9yIHByb2R1Y3QgbWFuYWdlcnx6YWJsZQ",
-      "title": "Senior Product Manager",
-      "company": "Zable",
-      "location": "London, United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T12:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zable/senior-product-manager-london-301612"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9iZXJlbnNjaG90LWdyb2VwLWJ2L3Nlbmlvci1jb25zdWx0YW50LWVuZXJnaWV0cmFuc2l0aWUtcHVibGlla2UtZmlrc2VyLXV0cmVjaHQtNDgzNDE4fHNlbmlvciBjb25zdWx0YW50IGVuZXJnaWV0cmFuc2l0aWUgKHB1YmxpZWtlIGZpa3Nlcil8YmVyZW5zY2hvdCBncm9lcCBiLnYu",
@@ -838,58 +812,6 @@
       "postedDate": "2026-12-18T11:00:47.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/werkstudent-performance-marketing-und-newsletter-regensburg-456492"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaGFucy1icmFpbmZvb2QtZ21iaC9wcmFrdGlrdW0tcHJvZHVrdGVudHdpY2tsdW5nLXVuZC1xdWFsaXRhdHNtYW5hZ2VtZW50LWxlYmVuc21pdHRlbC1zcy0yNy1yZWdlbnNidXJnLTM0MTY4M3xwcmFrdGlrdW0gcHJvZHVrdGVudHdpY2tsdW5nIHVuZCBxdWFsaXTDpHRzbWFuYWdlbWVudCBsZWJlbnNtaXR0ZWwgKG0vdy9kKSBzcyAyN3xoYW5zIGJyYWluZm9vZCBnbWJo",
-      "title": "Praktikum Produktentwicklung und Qualitätsmanagement Lebensmittel (m/w/d) SS 27",
-      "company": "HANS Brainfood GmbH",
-      "location": "Regensburg",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T10:02:28.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/praktikum-produktentwicklung-und-qualitatsmanagement-lebensmittel-ss-27-regensburg-341683"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaGFucy1icmFpbmZvb2QtZ21iaC9wcmFrdGlrdW0tZS1jb21tZXJjZS11bmQtYW1hem9uLXNzLTI3LXJlZ2Vuc2J1cmctMTAxNjcyfHByYWt0aWt1bSBlLWNvbW1lcmNlIHVuZCBhbWF6b24gKG0vdy9kKSBzcyAyN3xoYW5zIGJyYWluZm9vZCBnbWJo",
-      "title": "Praktikum E-Commerce und Amazon (m/w/d) SS 27",
-      "company": "HANS Brainfood GmbH",
-      "location": "Regensburg",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T10:02:28.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/praktikum-e-commerce-und-amazon-ss-27-regensburg-101672"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaGFucy1icmFpbmZvb2QtZ21iaC9wcmFrdGlrdW0tc29jaWFsLW1lZGlhLXVuZC1jb250ZW50LW1hcmtldGluZy1zcy0yNy1yZWdlbnNidXJnLTE3NjY1OXxwcmFrdGlrdW0gc29jaWFsIG1lZGlhIHVuZCBjb250ZW50IG1hcmtldGluZyAobS93L2QpIHNzIDI3fGhhbnMgYnJhaW5mb29kIGdtYmg",
-      "title": "Praktikum Social Media und Content Marketing (m/w/d) SS 27",
-      "company": "HANS Brainfood GmbH",
-      "location": "Regensburg",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T10:02:28.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/praktikum-social-media-und-content-marketing-ss-27-regensburg-176659"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaGFucy1icmFpbmZvb2QtZ21iaC9wcmFrdGlrdW0tcXVhbGl0YXRzbWFuYWdlbWVudC1sZWJlbnNtaXR0ZWwtc3MtMjctcmVnZW5zYnVyZy0yMDEzMDF8cHJha3Rpa3VtIHF1YWxpdMOkdHNtYW5hZ2VtZW50IGxlYmVuc21pdHRlbCAobS93L2QpIHNzIDI3fGhhbnMgYnJhaW5mb29kIGdtYmg",
-      "title": "Praktikum Qualitätsmanagement Lebensmittel (m/w/d) SS 27",
-      "company": "HANS Brainfood GmbH",
-      "location": "Regensburg",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T10:02:28.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/praktikum-qualitatsmanagement-lebensmittel-ss-27-regensburg-201301"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvaGFucy1icmFpbmZvb2QtZ21iaC93ZXJrc3R1ZGVudC1vbmxpbmUtbWFya2V0aW5nLW5ld3NsZXR0ZXItc29jaWFsLW1lZGlhLXVuZC1hZHMtcmVnZW5zYnVyZy00NDM5NjR8d2Vya3N0dWRlbnQgb25saW5lLW1hcmtldGluZyAobS93L2QpOiBuZXdzbGV0dGVyLCBzb2NpYWwgbWVkaWEgdW5kIGFkc3xoYW5zIGJyYWluZm9vZCBnbWJo",
@@ -1529,19 +1451,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-combustion-computational-engineer-bordeaux-55258"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9jZXNpL3N0YWdlLWludGVncmF0aW9uLWRlLWxhLWR5bmFtaXF1ZS1kZS1sZW52aXJvbm5lbWVudC1wb3VyLWxhLWNhcnRvZ3JhcGhpZS1zZW1hbnRpcXVlLWgtZi1sYWJlZ2UtNDY1MjI3fHN0YWdlIDogaW50w6lncmF0aW9uIGRlIGxhIGR5bmFtaXF1ZSBkZSBs4oCZZW52aXJvbm5lbWVudCBwb3VyIGxhIGNhcnRvZ3JhcGhpZSBzw6ltYW50aXF1ZSBoL2Z8Y2VzaQ",
-      "title": "STAGE : Intégration de la dynamique de l’environnement pour la cartographie sémantique H/F",
-      "company": "CESI",
-      "location": "Labège, Occitanie, France",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-17T09:31:51.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-integration-de-la-dynamique-de-lenvironnement-pour-la-cartographie-semantique-h-f-labege-465227"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9wcml2YS9zdGFnZS1tYXJrZXRpbmctY29tbXVuaWNhdGllLWNvcHl3cml0aW5nLWRlLWxpZXItNDAzMDcxfHN0YWdlIG1hcmtldGluZyAmIGNvbW11bmljYXRpZSBjb3B5d3JpdGluZ3xwcml2YQ",
       "title": "Stage Marketing & Communicatie Copywriting",
       "company": "Priva",
@@ -1566,19 +1475,6 @@
       "postedDate": "2026-12-17T06:40:17.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/eye-security/werk-student-recruitment-the-hague-408901"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvYXBwbGllZC1zY2llbnRpc3QtY2hpcC1kZXNpZ24tc2VtaWNvbmR1Y3Rvci1wYXJpcy0yNzAwNzR8YXBwbGllZCBzY2llbnRpc3QgLSBjaGlwIGRlc2lnbiAvIHNlbWljb25kdWN0b3J8bWlzdHJhbC5haQ",
-      "title": "Applied Scientist - Chip Design / Semiconductor",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-17T06:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-270074"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy91bml2ZS9tZWV3ZXJrc3RhZ2UtbWFya2V0aW5nLWVuLWNvbW11bmljYXRpZS1hcGVsZG9vcm4tMzA4NDI2fG1lZXdlcmtzdGFnZSBtYXJrZXRpbmcgZW4gY29tbXVuaWNhdGllIChhcGVsZG9vcm4pfHVuaXbDqQ",
