@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:52:15.603Z",
+  "generatedAt": "2026-12-20T21:08:02.671Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,19 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9mbGluay9zb2Z0d2FyZS1lbmdpbmVlci1waHlzaWNhbC1yZWFzb25pbmctenVyaWNoLTI0NTUxOXxzb2Z0d2FyZSBlbmdpbmVlciAtIHBoeXNpY2FsIHJlYXNvbmluZ3xmbGluaw",
+      "title": "Software Engineer - Physical Reasoning",
+      "company": "Flink",
+      "location": "Zürich",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-20T18:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-physical-reasoning-zurich-245519"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb21wYXNzcGF0aHdheXMvc2VuaW9yLW1hbmFnZXItYWNjb3VudGluZy1sb25kb24tMTQyNDZ8c2VuaW9yIG1hbmFnZXIsIGFjY291bnRpbmd8Y29tcGFzc3BhdGh3YXlz",
       "title": "Senior Manager, Accounting",
@@ -658,19 +671,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/quantinuum/backend-engineer-web-team-1204-uk-cambridge-462385"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9ncmFwaGNvcmUvZGlyZWN0b3Itc2lsaWNvbi1kZnQtYnJpc3RvbC0zMzA1MTB8ZGlyZWN0b3IsIHNpbGljb24gZGZ0fGdyYXBoY29yZQ",
-      "title": "Director, Silicon DFT",
-      "company": "Graphcore",
-      "location": "Bristol",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T21:55:22.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/director-silicon-dft-bristol-330510"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9rb25pbmtsaWprLW5lZGVybGFuZHMtbHVjaHQtZW4tcnVpbXRldmFhcnRjZW50cnVtL3N5c3RlZW1vbnR3aWtrZWxhYXItbWVkaW9yLWRudy1pbmZvY2VudGVyLW1hcmtuZXNzZS0xMjU0MzB8c3lzdGVlbW9udHdpa2tlbGFhciAobWVkaW9yKSBkbncgaW5mb2NlbnRlciAobS92L3gpfGtvbmlua2xpamsgbmVkZXJsYW5kcyBsdWNodC0gZW4gcnVpbXRldmFhcnRjZW50cnVt",
       "title": "Systeemontwikkelaar (Medior) DNW InfoCenter (m/v/x)",
       "company": "Koninklijk Nederlands Lucht- en Ruimtevaartcentrum",
@@ -812,19 +812,6 @@
       "postedDate": "2026-12-18T10:01:32.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/werkstudent-online-marketing-newsletter-social-media-und-ads-regensburg-443964"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvMWtvbW1hNTAvcHJha3Rpa2FudGluLXN0cmF0ZWdpYy1maW5hbmNlLWZwYS1oYW1idXJnLTExNDQyOXxwcmFrdGlrYW50OmluIHN0cmF0ZWdpYyBmaW5hbmNlIC8gZnAmYSAobS93L2QpfDFrb21tYTXLmg",
-      "title": "Praktikant:in Strategic Finance / FP&A (m/w/d)",
-      "company": "1KOMMA5˚",
-      "location": "Hamburg",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T08:01:22.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-strategic-finance-fpa-hamburg-114429"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvcGFyaXMtZW50ZXJwcmlzZS1hY2NvdW50LWV4ZWN1dGl2ZS1wdWJsaWMtc2VjdG9yLTI1ODg0MnxbcGFyaXNdIGVudGVycHJpc2UgYWNjb3VudCBleGVjdXRpdmUsIHB1YmxpYyBzZWN0b3J8YW50aHJvcGlj",
