@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:08:02.671Z",
+  "generatedAt": "2026-12-21T04:03:10.637Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,45 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9zY2h1YmVyZ3BoaWxpcy9zdGFnZS1pbm5vdmF0aXZlLXN0cmF0ZWdpYy1idXNpbmVzcy1kZXNpZ24tc2NoaXBob2wtcmlqay0yMDQ2NDl8c3RhZ2U6IGlubm92YXRpdmUgc3RyYXRlZ2ljIGJ1c2luZXNzIGRlc2lnbnxzY2h1YmVyZ3BoaWxpcw",
+      "title": "Stage: Innovative Strategic Business Design",
+      "company": "Schubergphilis",
+      "location": "Schiphol-Rijk",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-21T00:55:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/stage-innovative-strategic-business-design-schiphol-rijk-204649"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9jZW50cmFsZS1seW9uL2NlbnRyYWxlLWx5b24tcG9zdC1kb2N0b3JhbC1wb3NpdGlvbi1mZXJyb2VsZWN0cmljLWJhc2VkLXRlcm5hcnktY29tcHV0aW5nLWZyb20tY2lyY3VpdC1kZXNpZ24tdG8tc3lzdGVtLWxldmVsLWludGVncmF0aW9uLXNjaWVudGlmaWMtY29udGV4dC1lY3VsbC01NTY5OHxjZW50cmFsZSBseW9uIC0gcG9zdC1kb2N0b3JhbCBwb3NpdGlvbiBmZXJyb2VsZWN0cmljLWJhc2VkIHRlcm5hcnkgY29tcHV0aW5nOiBmcm9tIGNpcmN1aXQgZGVzaWduIHRvIHN5c3RlbS1sZXZlbCBpbnRlZ3JhdGlvbiBzY2llbnRpZmljIGNvbnRleHR8Y2VudHJhbGUgbHlvbg",
+      "title": "CENTRALE LYON - Post-Doctoral Position Ferroelectric-Based Ternary Computing: From Circuit Design to System-Level Integration Scientific Context",
+      "company": "CENTRALE LYON",
+      "location": "Ecully, Auvergne-Rhône-Alpes, France",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-21T00:31:42.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-post-doctoral-position-ferroelectric-based-ternary-computing-from-circuit-design-to-system-level-integration-scientific-context-ecull-55698"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9ncmF2aXMtcm9ib3RpY3Mvcm9ib3QtZm91bmRhdGlvbi1tb2RlbHMtZW5naW5lZXItdmxhLXZsbS16dXJpY2gtNDMwMzc0fHJvYm90IGZvdW5kYXRpb24gbW9kZWxzIGVuZ2luZWVyICh2bGEgJiB2bG0pfGdyYXZpcyByb2JvdGljcw",
+      "title": "Robot Foundation Models Engineer (VLA & VLM)",
+      "company": "Gravis Robotics",
+      "location": "Zurich",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-20T21:07:49.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/robot-foundation-models-engineer-vla-vlm-zurich-430374"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9mbGluay9zb2Z0d2FyZS1lbmdpbmVlci1waHlzaWNhbC1yZWFzb25pbmctenVyaWNoLTI0NTUxOXxzb2Z0d2FyZSBlbmdpbmVlciAtIHBoeXNpY2FsIHJlYXNvbmluZ3xmbGluaw",
       "title": "Software Engineer - Physical Reasoning",
@@ -567,6 +606,19 @@
       "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501"
     },
     {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wYXl3YXJkL2FpLWNvbXB1dGUtaW5mcmFzdHJ1Y3R1cmUtZW5naW5lZXItaWktbG9uZG9uLTI4MDU3MnxhaSBjb21wdXRlIGluZnJhc3RydWN0dXJlIGVuZ2luZWVyIGlpfHBheXdhcmQ",
+      "title": "AI Compute Infrastructure Engineer II",
+      "company": "Payward",
+      "location": "United Kingdom",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-19T00:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/ai-compute-infrastructure-engineer-ii-london-280572"
+    },
+    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvYWktc2NpZW50aXN0LXJzaS1wYXJpcy0xNTYxMTd8YWkgc2NpZW50aXN0LCByc2l8bWlzdHJhbC5haQ",
       "title": "AI Scientist, RSI",
       "company": "Mistral.ai",
@@ -606,19 +658,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-205790"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wYXl3YXJkL2FpLWNvbXB1dGUtaW5mcmFzdHJ1Y3R1cmUtZW5naW5lZXItaWktbG9uZG9uLTI4MDU3MnxhaSBjb21wdXRlIGluZnJhc3RydWN0dXJlIGVuZ2luZWVyIGlpfHBheXdhcmQ",
-      "title": "AI Compute Infrastructure Engineer II",
-      "company": "Payward",
-      "location": "United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T00:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/ai-compute-infrastructure-engineer-ii-london-280572"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hZGlrdGVldi9mcmVlbGFuY2UtY3JlYXRpdmUtZGVzaWduZXItcGFyaXMtMTE4NTg1fGZyZWVsYW5jZSBjcmVhdGl2ZSBkZXNpZ25lcnxhZGlrdGVldg",
       "title": "Freelance Creative Designer",
       "company": "Adikteev",
@@ -630,45 +669,6 @@
       "postedDate": "2026-12-19T00:31:31.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/adikteev/freelance-creative-designer-paris-118585"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9xdWFudGludXVtL3NpdGUtcmVsaWFiaWxpdHktZW5naW5lZXItd2ViLXRlYW0tMTIwNi11ay1jYW1icmlkZ2UtMTQ1NDc3fHNpdGUgcmVsaWFiaWxpdHkgZW5naW5lZXIgLSB3ZWIgdGVhbSAtIDEyMDZ8cXVhbnRpbnV1bQ",
-      "title": "Site Reliability Engineer - Web Team - 1206",
-      "company": "Quantinuum",
-      "location": "UK Cambridge",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T00:08:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantinuum/site-reliability-engineer-web-team-1206-uk-cambridge-145477"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9xdWFudGludXVtL2Z1bGwtc3RhY2stZW5naW5lZXItd2ViLXRlYW0tMTIwNS11ay1jYW1icmlkZ2UtMzEwNDB8ZnVsbC1zdGFjayBlbmdpbmVlciAtIHdlYiB0ZWFtIC0gMTIwNXxxdWFudGludXVt",
-      "title": "Full-stack Engineer - Web Team - 1205",
-      "company": "Quantinuum",
-      "location": "UK Cambridge",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T00:08:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantinuum/full-stack-engineer-web-team-1205-uk-cambridge-31040"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9xdWFudGludXVtL2JhY2tlbmQtZW5naW5lZXItd2ViLXRlYW0tMTIwNC11ay1jYW1icmlkZ2UtNDYyMzg1fGJhY2tlbmQgZW5naW5lZXIgLSB3ZWIgdGVhbSAtIDEyMDR8cXVhbnRpbnV1bQ",
-      "title": "Backend engineer - Web team - 1204",
-      "company": "Quantinuum",
-      "location": "UK Cambridge",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T00:08:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantinuum/backend-engineer-web-team-1204-uk-cambridge-462385"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9rb25pbmtsaWprLW5lZGVybGFuZHMtbHVjaHQtZW4tcnVpbXRldmFhcnRjZW50cnVtL3N5c3RlZW1vbnR3aWtrZWxhYXItbWVkaW9yLWRudy1pbmZvY2VudGVyLW1hcmtuZXNzZS0xMjU0MzB8c3lzdGVlbW9udHdpa2tlbGFhciAobWVkaW9yKSBkbncgaW5mb2NlbnRlciAobS92L3gpfGtvbmlua2xpamsgbmVkZXJsYW5kcyBsdWNodC0gZW4gcnVpbXRldmFhcnRjZW50cnVt",
@@ -814,19 +814,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/werkstudent-online-marketing-newsletter-social-media-und-ads-regensburg-443964"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvcGFyaXMtZW50ZXJwcmlzZS1hY2NvdW50LWV4ZWN1dGl2ZS1wdWJsaWMtc2VjdG9yLTI1ODg0MnxbcGFyaXNdIGVudGVycHJpc2UgYWNjb3VudCBleGVjdXRpdmUsIHB1YmxpYyBzZWN0b3J8YW50aHJvcGlj",
-      "title": "[Paris] Enterprise Account Executive, Public Sector",
-      "company": "anthropic",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T06:55:29.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/paris-enterprise-account-executive-public-sector-258842"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9oc29ncm91cGJ2L3NvbHV0aW9uLWFyY2hpdGVjdC1jdXN0b21lci1lbmdhZ2VtZW50LWQzNjUtdmVlbmVuZGFhbC0zNTgzMDN8c29sdXRpb24gYXJjaGl0ZWN0IGN1c3RvbWVyIGVuZ2FnZW1lbnQgZDM2NXxoc29ncm91cGJ2",
       "title": "Solution Architect Customer Engagement D365",
       "company": "Hsogroupbv",
@@ -864,32 +851,6 @@
       "postedDate": "2026-12-18T06:55:22.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/customer-cloud-solution-architect-managed-services-380558"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9vbGl2ZXIvc2VuaW9yLXNhbGVzLW1hbmFnZXItaC1mLXBhcmlzLTQ5NTM3NXxzZW5pb3Igc2FsZXMgbWFuYWdlciAoaC9mKXxvbGl2ZXI",
-      "title": "Senior Sales Manager (H/F)",
-      "company": "OLIVER",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T03:55:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/oliver/senior-sales-manager-h-f-paris-495375"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbW8vcm9tYW5pYS1jb250ZW50LXNwZWNpYWxpc3QtcGFyaXMtNDk1ODc1fHJvbWFuaWEgY29udGVudCBzcGVjaWFsaXN0fGFtbw",
-      "title": "Romania Content Specialist",
-      "company": "Amo",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T03:40:20.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/amo/romania-content-specialist-paris-495875"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9oaWxvYnlha3RpaWEvcmVtb3RlLW1hY2hpbmUtbGVhcm5pbmctZW5naW5lZXItc3dpdHplcmxhbmQtNDU5ODI5fG1hY2hpbmUgbGVhcm5pbmcgZW5naW5lZXIgKG0vZi9kKXxoaWxvYnlha3RpaWE",
@@ -957,19 +918,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/crisp/manager-supply-chain-operations-amsterdam-222038"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9rYWx1emEvcHJvZHVjdC1tYW5hZ2VyLWFnZW50LWV4cGVyaWVuY2UtZmx1ZW5jeS1pbi1mcmVuY2gtZW5nbGlzaC1yZXF1aXJlZC1wYXJpcy0yNzk5ODl8cHJvZHVjdCBtYW5hZ2VyIC0gYWdlbnQgZXhwZXJpZW5jZSAoZmx1ZW5jeSBpbiBmcmVuY2ggJiBlbmdsaXNoIHJlcXVpcmVkKXxrYWx1emE",
-      "title": "Product Manager - Agent Experience (Fluency in French & English required)",
-      "company": "Kaluza",
-      "location": "Paris, France",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T00:40:27.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-agent-experience-fluency-in-french-english-required-paris-279989"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9tb3ZhcmVzL3Nlbmlvci1jb25zdHJ1Y3RldXItcm90dGVyZGFtLTQ0ODUzMXxzZW5pb3IgY29uc3RydWN0ZXVyfG1vdmFyZXM",
       "title": "Senior Constructeur",
       "company": "Movares",
@@ -1007,19 +955,6 @@
       "postedDate": "2026-12-18T00:31:25.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/lekker-dichtbij/vgm-kam-coordinator-bouwsector-zundert-191420"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9sZW1vbndheS9zZW5pb3ItY3VzdG9tZXItY2FyZS1tYW5hZ2VyLXBhcmlzLTE1NzIyNHxzZW5pb3IgY3VzdG9tZXIgY2FyZSBtYW5hZ2VyfGxlbW9ud2F5",
-      "title": "Senior Customer Care Manager",
-      "company": "Lemonway",
-      "location": "Paris, Île-de-France, France",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T00:31:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/senior-customer-care-manager-paris-157224"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jbG91ZGJlZHN0aGlyZHBhcnR5Ym9hcmQvc2VuaW9yLWRhdGEtc2NpZW50aXN0LW1sLWVuZ2luZWVyLTI4NDE2NnxzZW5pb3IgZGF0YSBzY2llbnRpc3QgLyBtbCBlbmdpbmVlcnxjbG91ZGJlZHN0aGlyZHBhcnR5Ym9hcmQ",
