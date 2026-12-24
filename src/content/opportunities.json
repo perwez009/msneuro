@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:17:27.576Z",
+  "generatedAt": "2026-12-24T22:30:54.359Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,175 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aG91Z2h0LW1hY2hpbmUvc2VuaW9yLXNvZnR3YXJlLWVuZ2luZWVyLWluZnJhc3RydWN0dXJlLWxvbmRvbi0xMDY2ODN8c2VuaW9yIHNvZnR3YXJlIGVuZ2luZWVyIChpbmZyYXN0cnVjdHVyZSl8dGhvdWdodCBtYWNoaW5l",
+      "title": "Senior Software Engineer (Infrastructure)",
+      "company": "Thought Machine",
+      "location": "United Kingdom, London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T18:40:12.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-infrastructure-london-106683"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy91aXBhdGgvcGFydG5lci1zYWxlcy1leGVjdXRpdmUtZmluYW5jaWFsLWNyaW1lLWNvbXBsaWFuZS1sb25kb24tNDUxMTczfHBhcnRuZXIgc2FsZXMgZXhlY3V0aXZlIC0gZmluYW5jaWFsIGNyaW1lIGNvbXBsaWFuZXx1aXBhdGg",
+      "title": "Partner Sales Executive - Financial Crime Compliane",
+      "company": "UiPath",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T18:40:11.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/uipath/partner-sales-executive-financial-crime-compliane-london-451173"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kb2N0b2xpYi9wcmluY2lwYWwtbWFjaGluZS1sZWFybmluZy1lbmdpbmVlci1jbGluaWNhbC1haS10ZWFtcy1sZXZhbGxvaXMtcGVycmV0LTQ0ODc3fHByaW5jaXBhbCBtYWNoaW5lIGxlYXJuaW5nIGVuZ2luZWVyIC0gY2xpbmljYWwgYWkgdGVhbXMgKHgvZi9tKXxkb2N0b2xpYg",
+      "title": "Principal Machine Learning Engineer - Clinical AI teams (x/f/m)",
+      "company": "Doctolib",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T18:40:10.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/principal-machine-learning-engineer-clinical-ai-teams-levallois-perret-44877"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9ldXJvcGVhbi1keW5hbWljcy9yZW1vdGUtcGxhdGZvcm0tZGV2b3BzLXNyZS1lbmdpbmVlci1wYXJpcy0zMjIwMDd8cGxhdGZvcm0gLyBkZXZvcHMgLyBzcmUgZW5naW5lZXJ8ZXVyb3BlYW4gZHluYW1pY3M",
+      "title": "Platform / DevOps / SRE Engineer",
+      "company": "European Dynamics",
+      "location": "Paris, France",
+      "workModel": "Remote",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T17:20:04.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9ldXJvcGVhbi1keW5hbWljcy9yZW1vdGUtZGF0YS1lbmdpbmVlci1wYXJpcy02MDM2N3xkYXRhIGVuZ2luZWVyfGV1cm9wZWFuIGR5bmFtaWNz",
+      "title": "Data Engineer",
+      "company": "European Dynamics",
+      "location": "Paris, France",
+      "workModel": "Remote",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T17:20:04.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zY2FybGV0L2FjY291bnQtZXhlY3V0aXZlLWNoaW5hLWxvbmRvbi0zMjEzNXxhY2NvdW50IGV4ZWN1dGl2ZSwgY2hpbmF8c2NhcmxldA",
+      "title": "Account Executive, China",
+      "company": "Scarlet",
+      "location": "UK - London Office",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T15:40:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/scarlet/account-executive-china-london-32135"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oaXJlaGlyZS9mb3VuZGluZy1kZXNpZ24tZW5naW5lZXItY29kZXNwZWFrLWxvbmRvbi0zNjM1MTV8Zm91bmRpbmcgZGVzaWduIGVuZ2luZWVyIHwgY29kZXNwZWFrfGhpcmVoaXJl",
+      "title": "Founding Design Engineer | CodeSpeak",
+      "company": "Hirehire",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T15:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hirehire/founding-design-engineer-codespeak-london-363515"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9laC1lbmVyZ3kvc2VuaW9yLXN0YWNrLXNjaWVudGlzdC1ueW9uLTQyNTQwMHxzZW5pb3Igc3RhY2sgc2NpZW50aXN0fGVoIGVuZXJneQ",
+      "title": "Senior Stack Scientist",
+      "company": "Eh Energy",
+      "location": "Nyon",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T15:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/senior-stack-scientist-nyon-425400"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2VyZWFjdC1nbWJoL3Nlbmlvci10ZWNobmljYWwtcmVjcnVpdGVyLXN0dXR0Z2FydC0zMjY1Nzl8c2VuaW9yIHRlY2huaWNhbCByZWNydWl0ZXJ8c2VyZWFjdCBnbWJo",
+      "title": "Senior Technical Recruiter",
+      "company": "Sereact GmbH",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T12:40:21.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/senior-technical-recruiter-stuttgart-326579"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9mbGFnc3RvbmUvYWNjb3VudC1yZWxhdGlvbnNoaXAtbWFuYWdlci1zdHJhdGVnaWMtbmV0d29yay1wYXJ0bmVyc2hpcC1ub3J0aC1lbmdsYW5kLWFuZC1zY290bGFuZC1lZGluYnVyZ2gtMzc4OTExfGFjY291bnQgcmVsYXRpb25zaGlwIG1hbmFnZXIgLSBzdHJhdGVnaWMgbmV0d29yayBwYXJ0bmVyc2hpcCAobm9ydGggZW5nbGFuZCBhbmQgc2NvdGxhbmQpfGZsYWdzdG9uZQ",
+      "title": "Account Relationship Manager - Strategic Network Partnership (North England and Scotland)",
+      "company": "Flagstone",
+      "location": "Edinburgh",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T12:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/flagstone/account-relationship-manager-strategic-network-partnership-north-england-and-scotland-edinburgh-378911"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9mbGFnc3RvbmUvc2Vjb3BzLWVuZ2luZWVyLWxvbmRvbi0yMDUzNjN8c2Vjb3BzIGVuZ2luZWVyfGZsYWdzdG9uZQ",
+      "title": "SecOps Engineer",
+      "company": "Flagstone",
+      "location": "London Office",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T12:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/flagstone/secops-engineer-london-205363"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zcHJ1Y2UvbWFya2V0aW5nLWJyYW5kLWRlc2lnbmVyLWxvbmRvbi0yMjQ4NnxtYXJrZXRpbmcgJiBicmFuZCBkZXNpZ25lcnxzcHJ1Y2U",
+      "title": "Marketing & Brand Designer",
+      "company": "Spruce",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T12:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/marketing-brand-designer-london-22486"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvZGlmZmVyZW50aWFsYmlvL21hY2hpbmUtbGVhcm5pbmctZGF0YS1zY2llbnRpc3QtbXVuaWNoLTQwOTU1M3xtYWNoaW5lIGxlYXJuaW5nIGRhdGEgc2NpZW50aXN0fGRpZmZlcmVudGlhbC5iaW8",
+      "title": "Machine Learning Data Scientist",
+      "company": "Differential.bio",
+      "location": "Munich",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T12:40:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/differentialbio/machine-learning-data-scientist-munich-409553"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcmlsbGV0L3JlbW90ZS1zb2NpYWwtbGVhZC0zMzAwNjJ8c29jaWFsIGxlYWR8cmlsbGV0",
       "title": "Social Lead",
@@ -19,6 +188,19 @@
       "postedDate": "2026-12-24T09:40:24.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-social-lead-330062"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9oY29tcGFueS9ncmFkdWF0aW9uLWludGVybnNoaXAtcmVzZWFyY2gtdGVhbS1tc2MtcGhkLXBhcmlzLTQyOTJ8Z3JhZHVhdGlvbiBpbnRlcm5zaGlwLCByZXNlYXJjaCB0ZWFtIChtc2MsIHBoZCl8aGNvbXBhbnk",
+      "title": "Graduation Internship, Research Team (MSc, PhD)",
+      "company": "Hcompany",
+      "location": "Hybrid Paris",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T09:40:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/graduation-internship-research-team-msc-phd-paris-4292"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oY29tcGFueS9yZXNlYXJjaC1pbnRlcm4tcGhkLXJlaW5mb3JjZW1lbnQtbGVhcm5pbmctdGVhbS1oeWJyaWQtbG9uZG9uLTgzMzIxfHJlc2VhcmNoIGludGVybiAocGhkKSwgcmVpbmZvcmNlbWVudCBsZWFybmluZyB0ZWFtfGhjb21wYW55",
@@ -45,19 +227,6 @@
       "postedDate": "2026-12-24T09:40:17.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/hcompany/research-intern-phd-hybrid-london-151431"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9oY29tcGFueS9ncmFkdWF0aW9uLWludGVybnNoaXAtcmVzZWFyY2gtdGVhbS1tc2MtcGhkLXBhcmlzLTQyOTJ8Z3JhZHVhdGlvbiBpbnRlcm5zaGlwLCByZXNlYXJjaCB0ZWFtIChtc2MsIHBoZCl8aGNvbXBhbnk",
-      "title": "Graduation Internship, Research Team (MSc, PhD)",
-      "company": "Hcompany",
-      "location": "Hybrid Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/graduation-internship-research-team-msc-phd-paris-4292"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdGhlLWV4cGxvcmF0aW9uLWNvbXBhbnkvaW4tb3JiaXQtc2VydmljZXMtbWVjaGFuaWNhbC1hcmNoaXRlY3QtaXNvcy1ob3N0LW11bmljaC0yOTA5NjB8aW4tb3JiaXQgc2VydmljZXMgbWVjaGFuaWNhbCBhcmNoaXRlY3QgW2lzb3MgaG9zdF18dGhlIGV4cGxvcmF0aW9uIGNvbXBhbnk",
@@ -255,19 +424,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-berlin-munich-bavaria-496336"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93cHBtZWRpYS9zZW5pb3ItaW5mbHVlbmNlci1leGVjdXRpdmUtc3RyYXRlZ3ktbG9uZG9uLTE1Nzc2MHxzZW5pb3IgaW5mbHVlbmNlciBleGVjdXRpdmUsIHN0cmF0ZWd5fHdwcG1lZGlh",
-      "title": "Senior Influencer Executive, Strategy",
-      "company": "wppmedia",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T06:55:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/senior-influencer-executive-strategy-london-157760"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYWxwaW5lZWFnbGUvY29tcHV0ZXItcmFkYXItc29mdHdhcmUtZW5naW5lZXItZm9yLWRyb25lLXN5c3RlbXMta2FybHNydWhlLWJhZGVuLXd1cnR0ZW1iZXJnLW11bmNoZW4tYmF2YXJpYS0xOTY1NzZ8Y29tcHV0ZXIgcmFkYXIgc29mdHdhcmUgZW5naW5lZXIgZm9yIGRyb25lIHN5c3RlbXMgKG0vdy9kKXxhbHBpbmVlYWdsZQ",
       "title": "Computer Radar Software Engineer for Drone Systems (m/w/d)",
       "company": "Alpineeagle",
@@ -422,6 +578,32 @@
       "postedDate": "2026-12-24T03:31:38.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/sunrock-investments-bv/working-student-enterprise-risk-management-amsterdam-480006"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9qb2JnZXRoZXIvYXNzb2NpYXRlLWRpcmVjdG9yLWRhdGEtc2NpZW50aXN0LXNpZ25hbC1wcm9jZXNzaW5nLXVrLTE5OTgwN3xhc3NvY2lhdGUgZGlyZWN0b3IgZGF0YSBzY2llbnRpc3QgLSBzaWduYWwgcHJvY2Vzc2luZ3xqb2JnZXRoZXI",
+      "title": "Associate Director Data Scientist - Signal Processing",
+      "company": "Jobgether",
+      "location": "UK",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T03:27:12.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/jobgether/associate-director-data-scientist-signal-processing-uk-199807"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jYXN0cm9sL2dyYWR1YXRlLXNjaWVudGlzdC0xNDMxNTF8Z3JhZHVhdGUgc2NpZW50aXN0fGNhc3Ryb2w",
+      "title": "Graduate Scientist",
+      "company": "Castrol",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T00:55:27.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/castrol/graduate-scientist-143151"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy8yNTAxL2VudGVycHJpc2UtY3VzdG9tZXItc3VjY2Vzcy1wYXJpcy1mcmFuY2UtMjMzODM2fGVudGVycHJpc2UgY3VzdG9tZXIgc3VjY2Vzc3wyNTAx",
@@ -645,32 +827,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/marble/associate-ai-robotics-paris-371414"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9ncmFub2xhL2d0bS1lbmdpbmVlci1sb25kb24tb2xkLXN0cmVldC04ODcxM3xndG0gZW5naW5lZXIgKGxvbmRvbil8Z3Jhbm9sYQ",
-      "title": "GTM Engineer (London)",
-      "company": "Granola",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T18:40:20.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/granola/gtm-engineer-london-old-street-88713"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zdHJlZXQtZ3JvdXAvc2FsZXMtZW5hYmxlbWVudC1tYW5hZ2VyLW1hbmNoZXN0ZXItMzE1OTE4fHNhbGVzIGVuYWJsZW1lbnQgbWFuYWdlcnxzdHJlZXQgZ3JvdXA",
-      "title": "Sales Enablement Manager",
-      "company": "Street Group",
-      "location": "Manchester",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T18:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/sales-enablement-manager-manchester-315918"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9iaXQvZm9yd2FyZC1kZXBsb3llZC1lbmdpbmVlci1hbXN0ZXJkYW0tMjU1MTY3fGZvcndhcmQgZGVwbG95ZWQgZW5naW5lZXJ8Yml0",
       "title": "Forward Deployed Engineer",
       "company": "Bit",
@@ -734,19 +890,6 @@
       "postedDate": "2026-12-23T17:20:07.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/quandela/talent-acquisition-lead-massy-223810"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9za2FpeS9tYWNoaW5lLWxlYXJuaW5nLWVuZ2luZWVyLXNvdXRoYW1wdG9uLTgzMDA3fG1hY2hpbmUgbGVhcm5pbmcgZW5naW5lZXJ8c2thaXk",
-      "title": "Machine Learning Engineer",
-      "company": "SKAIY",
-      "location": "Southampton",
-      "workModel": "On-site",
-      "opportunityType": "Contract",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T17:00:50.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/skaiy/machine-learning-engineer-southampton-83007"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9yb2Jpbi1yYWRhci9kZWVwLWxlYXJuaW5nLWVuZ2luZWVyLXJhZGFyLWNvbXB1dGVyLXZpc2lvbi10aGUtaGFndWUtNDI1MDQ4fGRlZXAgbGVhcm5pbmcgZW5naW5lZXIgKHJhZGFyIGNvbXB1dGVyIHZpc2lvbil8cm9iaW4gcmFkYXI",
@@ -866,19 +1009,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/we-are-social-1/stage-assistante-planneureuse-strategique-junior-paris-159959"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oYW5vdmVyL3Nlbmlvci1jb25zdWx0YW50LXNlbmlvci1hY2NvdW50LW1hbmFnZXItaGVhbHRoY2FyZS1jb21tdW5pY2F0aW9ucy1sb25kb24tMzU2NTQxfHNlbmlvciBjb25zdWx0YW50IChzZW5pb3IgYWNjb3VudCBtYW5hZ2VyKSB8IGhlYWx0aGNhcmUgY29tbXVuaWNhdGlvbnMgfCBsb25kb258aGFub3Zlcg",
-      "title": "Senior Consultant (Senior Account Manager) | Healthcare Communications | London",
-      "company": "Hanover",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T12:55:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hanover/senior-consultant-senior-account-manager-healthcare-communications-london-356541"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9qdWEvYWNjb3VudC1leGVjdXRpdmUtenVyaWNoLTczNDg1fGFjY291bnQgZXhlY3V0aXZlfGp1YQ",
       "title": "Account Executive",
       "company": "Jua",
@@ -890,71 +1020,6 @@
       "postedDate": "2026-12-23T12:40:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/jua/account-executive-zurich-73485"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9qdWEvYWNjb3VudC1leGVjdXRpdmUtbG9uZG9uLTE5MzE1MXxhY2NvdW50IGV4ZWN1dGl2ZXxqdWE",
-      "title": "Account Executive",
-      "company": "Jua",
-      "location": "Remote",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T12:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/jua/account-executive-london-193151"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy90aGUtc2hhcmluZy1ncm91cC9zZW5pb3ItcHJvZHVjdC1tYW5hZ2VyLXdlYnNpdGVzLWRpZ2l0YWwtbWFya2V0aW5nLWFtc3RlcmRhbS0zOTEwMTF8c2VuaW9yIHByb2R1Y3QgbWFuYWdlciwgd2Vic2l0ZXMgJiBkaWdpdGFsIG1hcmtldGluZ3x0aGUgc2hhcmluZyBncm91cA",
-      "title": "Senior Product Manager, Websites & Digital Marketing",
-      "company": "The Sharing Group",
-      "location": "Amsterdam, Noord-Holland, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T12:31:53.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/the-sharing-group/senior-product-manager-websites-digital-marketing-amsterdam-391011"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uaWNlL3Nlbmlvci1zYWxlcy1lbmFibGVtZW50LW1hbmFnZXItMzQ5ODc4fHNlbmlvciBzYWxlcyBlbmFibGVtZW50IG1hbmFnZXJ8bmljZQ",
-      "title": "Senior Sales Enablement Manager",
-      "company": "nice",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T09:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/senior-sales-enablement-manager-349878"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uaWNlL3Nlbmlvci1haS1hZG9wdGlvbi1jb25zdWx0YW50LTEzOTI4N3xzZW5pb3IgYWkgYWRvcHRpb24gY29uc3VsdGFudHxuaWNl",
-      "title": "Senior AI Adoption Consultant",
-      "company": "nice",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T09:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/senior-ai-adoption-consultant-139287"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jaGFybGVzcml2ZXJhc3NvY2lhdGVzL3Nlbmlvci1hc3NvY2lhdGUtZXVyb3BlYW4tY29tcGV0aXRpb24tcHJhY3RpY2UtbG9uZG9uLTM2NzEyMXxzZW5pb3IgYXNzb2NpYXRlIChldXJvcGVhbiBjb21wZXRpdGlvbiBwcmFjdGljZSl8Y2hhcmxlc3JpdmVyYXNzb2NpYXRlcw",
-      "title": "Senior Associate (European Competition practice)",
-      "company": "charlesriverassociates",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T09:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/senior-associate-european-competition-practice-london-367121"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy9zZW5pb3ItYXNzb2NpYXRlLWV1cm9wZWFuLWNvbXBldGl0aW9uLXByYWN0aWNlLWR1c3NlbGRvcmYtbXVuaWNoLTQxOTIyN3xzZW5pb3IgYXNzb2NpYXRlIChldXJvcGVhbiBjb21wZXRpdGlvbiBwcmFjdGljZSkgLSBtL2YvZHxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
@@ -1007,19 +1072,6 @@
       "postedDate": "2026-12-23T09:40:14.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/innatera/business-development-manager-edge-ai-physical-ai-rijswijk-384811"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb2Rlci9lbnRlcnByaXNlLWFjY291bnQtbWFuYWdlci1lbWVhLXVuaXRlZC1raW5nZG9tLTIzODQ0OXxlbnRlcnByaXNlIGFjY291bnQgbWFuYWdlciAoZW1lYSl8Y29kZXI",
-      "title": "Enterprise Account Manager (EMEA)",
-      "company": "Coder",
-      "location": "United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T09:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/coder/enterprise-account-manager-emea-united-kingdom-238449"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvd2Vtb2xvL3RhbGVudC1hY3F1aXNpdGlvbi1tYW5hZ2VyLWFsbC1nZW5kZXJzLW11bmNoZW4tMjMxOTc3fHRhbGVudCBhY3F1aXNpdGlvbiBtYW5hZ2VyIChhbGwgZ2VuZGVycyl8d2Vtb2xv",
@@ -1228,19 +1280,6 @@
       "postedDate": "2026-12-22T16:30:48.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/1komma50/financial-services-specialist-berlin-392480"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYXNzZW1ibHlhaS9zZW5pb3ItcmVzZWFyY2gtZW5naW5lZXItZXZhbHVhdGlvbnMtZ2VybWFueS0zNzQ4fHNlbmlvciByZXNlYXJjaCBlbmdpbmVlciwgZXZhbHVhdGlvbnN8YXNzZW1ibHlhaQ",
-      "title": "Senior Research Engineer, Evaluations",
-      "company": "AssemblyAI",
-      "location": "Germany",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-22T14:45:30.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/assemblyai/senior-research-engineer-evaluations-germany-3748"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9yYWlsLWlubm92YXRvcnMtZ3JvdXAvZGF0YS1haS1lbmdpbmVlci1yb3R0ZXJkYW0tNDkwNjU0fGRhdGEgJiBhaSBlbmdpbmVlcnxyYWlsIGlubm92YXRvcnMgZ3JvdXA",
@@ -1566,71 +1605,6 @@
       "postedDate": "2026-12-19T12:40:14.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/exa/research-engineer-content-understanding-zurich-361510"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9oaWxvYnlha3RpaWEvcmVtb3RlLW1hY2hpbmUtbGVhcm5pbmctZW5naW5lZXItc3dpdHplcmxhbmQtNDU5ODI5fG1hY2hpbmUgbGVhcm5pbmcgZW5naW5lZXIgKG0vZi9kKXxoaWxvYnlha3RpaWE",
-      "title": "Machine Learning Engineer (m/f/d)",
-      "company": "Hilobyaktiia",
-      "location": "Switzerland",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T03:20:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9za3lkaW8vYXV0b25vbXktZW5naW5lZXItaW50ZXJuLXJlaW5mb3JjZW1lbnQtbGVhcm5pbmctMjAyNy16dXJpY2gtMzczMTUwfGF1dG9ub215IGVuZ2luZWVyIGludGVybiwgcmVpbmZvcmNlbWVudCBsZWFybmluZywgMjAyNyAoenVyaWNoKXxza3lkaW8",
-      "title": "Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)",
-      "company": "Skydio",
-      "location": "Zurich, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T00:40:29.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-reinforcement-learning-2027-zurich-373150"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9za3lkaW8vYXV0b25vbXktZW5naW5lZXItaW50ZXJuLXNpbXVsYXRpb24tcm9ib3RpY3MtMjAyNy16dXJpY2gtOTgxNTd8YXV0b25vbXkgZW5naW5lZXIgaW50ZXJuLCBzaW11bGF0aW9uICYgcm9ib3RpY3MsIDIwMjcgKHp1cmljaCl8c2t5ZGlv",
-      "title": "Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)",
-      "company": "Skydio",
-      "location": "Zurich, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T00:40:29.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-simulation-robotics-2027-zurich-98157"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9lbmFjdGludGVsbGlnZW5jZS9lbGVjdHJpY2FsLWVuZ2luZWVyLXp1cmljaC0xNzUwMzV8ZWxlY3RyaWNhbCBlbmdpbmVlcnxlbmFjdGludGVsbGlnZW5jZQ",
-      "title": "Electrical Engineer",
-      "company": "Enactintelligence",
-      "location": "Zürich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-18T00:40:29.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/electrical-engineer-zurich-175035"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jbG91ZGJlZHN0aGlyZHBhcnR5Ym9hcmQvc2VuaW9yLWRhdGEtc2NpZW50aXN0LW1sLWVuZ2luZWVyLTI4NDE2NnxzZW5pb3IgZGF0YSBzY2llbnRpc3QgLyBtbCBlbmdpbmVlcnxjbG91ZGJlZHN0aGlyZHBhcnR5Ym9hcmQ",
-      "title": "Senior Data Scientist / ML Engineer",
-      "company": "Cloudbedsthirdpartyboard",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-17T21:55:27.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/cloudbedsthirdpartyboard/senior-data-scientist-ml-engineer-284166"
     },
     {
       "id": "bmV1cm9wYWNlIGNhcmVlcnN8aHR0cHM6Ly93d3cubmV1cm9wYWNlLmNvbS9hYm91dC1uZXVyb3BhY2UvbmV1cm9wYWNlLWNhcmVlcnMvP2doX2ppZD02MjkxMDkwMDA0fHRoZXJhcHkgY29uc3VsdGFudCAtIGNsZXZlbGFuZHxuZXVyb3BhY2U",
@@ -2112,19 +2086,6 @@
       "postedDate": "2026-10-06T19:07:40.000Z",
       "applyBy": null,
       "url": "https://boards.greenhouse.io/neuralink/jobs/8014659003?gh_jid=8014659003"
-    },
-    {
-      "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MDA1NjQ5MDAzP2doX2ppZD04MDA1NjQ5MDAzfGl0IHNlY3VyaXR5ICYgaWRlbnRpdHkgZW5naW5lZXJ8bmV1cmFsaW5r",
-      "title": "IT Security & Identity Engineer",
-      "company": "Neuralink",
-      "location": "Austin, Texas, United States",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Neuralink Jobs",
-      "sourceUrl": "https://boards.greenhouse.io/neuralink",
-      "postedDate": "2026-09-25T18:59:49.000Z",
-      "applyBy": null,
-      "url": "https://boards.greenhouse.io/neuralink/jobs/8005649003?gh_jid=8005649003"
     }
   ]
 }
