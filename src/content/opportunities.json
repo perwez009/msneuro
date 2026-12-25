@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:44:21.706Z",
+  "generatedAt": "2026-12-25T13:06:11.732Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,149 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9xdWluY2Uvc2VuaW9yLWZyYXVkLW9wZXJhdGlvbnMtY29vcmRpbmF0b3ItbG9uZG9uLTM3MzIwMXxzZW5pb3IgZnJhdWQgb3BlcmF0aW9ucyBjb29yZGluYXRvcnxxdWluY2U",
+      "title": "Senior Fraud Operations Coordinator",
+      "company": "Quince",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T09:55:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quince/senior-fraud-operations-coordinator-london-373201"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9lY29sZS1uYXRpb25hbGUtc3VwZXJpZXVyZS1kZS10ZWNobmlxdWVzLWF2YW5jZWVzL3Jlc3BvbnNhYmxlLXNjaWVudGlmaXF1ZS1ldC10ZWNobmlxdWUtcG91ci1sZS1wcm9qZXQtZXVyb3BlZW4tYW1yaXQtYnJlc3QtMTYzMjc5fHJlc3BvbnNhYmxlIHNjaWVudGlmaXF1ZSBldCB0ZWNobmlxdWUgcG91ciBsZSBwcm9qZXQgZXVyb3DDqWVuIGFtcml0fGVjb2xlIG5hdGlvbmFsZSBzdXBlcmlldXJlIGRlIHRlY2huaXF1ZXMgYXZhbmNlZXM",
+      "title": "Responsable Scientifique et Technique pour le projet européen AMRIT",
+      "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES",
+      "location": "Brest, Bretagne, France",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T09:31:55.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/responsable-scientifique-et-technique-pour-le-projet-europeen-amrit-brest-163279"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uaWNlL2xlYWQtc29mdHdhcmUtZW5naW5lZXItMTgxMDkzfGxlYWQgc29mdHdhcmUgZW5naW5lZXJ8bmljZQ",
+      "title": "Lead Software Engineer",
+      "company": "nice",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/lead-software-engineer-181093"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWFsY2hlbWlzdHJ5L3Nlbmlvci1wcm9qZWN0LW1hbmFnZXItbWVkLWNvbW1zLTM4ODQ5N3xzZW5pb3IgcHJvamVjdCBtYW5hZ2VyIC0gbWVkIGNvbW1zfHJlYWxjaGVtaXN0cnk",
+      "title": "Senior Project Manager - Med Comms",
+      "company": "Realchemistry",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/senior-project-manager-med-comms-388497"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy9zZW5pb3ItYXNzb2NpYXRlLXByaWNpbmctbWFya2V0LWFjY2Vzcy1saWZlLXNjaWVuY2VzLXByYWN0aWNlLW11bmljaC0xMDk0NzZ8c2VuaW9yIGFzc29jaWF0ZS9wcmljaW5nICYgbWFya2V0IGFjY2VzcyAobGlmZSBzY2llbmNlcyBwcmFjdGljZSkgKG0vdy9kKXxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
+      "title": "Senior Associate/Pricing & Market Access (Life Sciences practice) (m/w/d)",
+      "company": "charlesriverassociates",
+      "location": "Munich",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/senior-associate-pricing-market-access-life-sciences-practice-munich-109476"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy9hc3NvY2lhdGUtcHJpbmNpcGFsLXByaWNpbmctbWFya2V0LWFjY2Vzcy1saWZlLXNjaWVuY2VzLXByYWN0aWNlLW11bmljaC0zNzEwNTh8YXNzb2NpYXRlIHByaW5jaXBhbC9wcmljaW5nICYgbWFya2V0IGFjY2VzcyAobGlmZSBzY2llbmNlcyBwcmFjdGljZSkgLSBtL3cvZHxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
+      "title": "Associate Principal/Pricing & Market Access (Life Sciences practice) - m/w/d",
+      "company": "charlesriverassociates",
+      "location": "Munich",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/associate-principal-pricing-market-access-life-sciences-practice-munich-371058"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jaGFybGVzcml2ZXJhc3NvY2lhdGVzL2Fzc29jaWF0ZS1wcmluY2lwYWwtcHJpY2luZy1tYXJrZXQtYWNjZXNzLWxpZmUtc2NpZW5jZXMtcHJhY3RpY2UtY2FtYnJpZGdlLWNhbWJyaWRnZXNoaXJlLWxvbmRvbi0zNTc4NDV8YXNzb2NpYXRlIHByaW5jaXBhbC9wcmljaW5nICYgbWFya2V0IGFjY2VzcyAobGlmZSBzY2llbmNlcyBwcmFjdGljZSl8Y2hhcmxlc3JpdmVyYXNzb2NpYXRlcw",
+      "title": "Associate Principal/Pricing & Market Access (Life Sciences practice)",
+      "company": "charlesriverassociates",
+      "location": "Cambridge, Cambridgeshire; London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/associate-principal-pricing-market-access-life-sciences-practice-cambridge-cambridgeshire-london-357845"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jaGFybGVzcml2ZXJhc3NvY2lhdGVzL2Fzc29jaWF0ZS1wcmluY2lwYWwtZXVyb3BlYW4tY29tcGV0aXRpb24tcHJhY3RpY2UtbG9uZG9uLTQ1Njc0OXxhc3NvY2lhdGUgcHJpbmNpcGFsIChldXJvcGVhbiBjb21wZXRpdGlvbiBwcmFjdGljZSl8Y2hhcmxlc3JpdmVyYXNzb2NpYXRlcw",
+      "title": "Associate Principal (European Competition practice)",
+      "company": "charlesriverassociates",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/associate-principal-european-competition-practice-london-456749"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbmFwbGFuL3N0cmF0ZWdpYy1hbGxpYW5jZXMtZGlyZWN0b3ItZnJhbmNlLXBhcmlzLTQ4MTc4NXxzdHJhdGVnaWMgYWxsaWFuY2VzIGRpcmVjdG9yLCBmcmFuY2V8YW5hcGxhbg",
+      "title": "Strategic Alliances Director, France",
+      "company": "Anaplan",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/anaplan/strategic-alliances-director-france-paris-481785"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbmFwbGFuL3Nlbmlvci1ncmMtZW5naW5lZXItbG9uZG9uLTE1MTAyN3xzZW5pb3IgZ3JjIGVuZ2luZWVyfGFuYXBsYW4",
+      "title": "Senior GRC Engineer",
+      "company": "Anaplan",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/anaplan/senior-grc-engineer-london-151027"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9jZXNpL3N0YWdlLWRlY2FyYm9uYXRpb24tZGVzLW1vYmlsaXRlcy1tb2RlbGlzYXRpb24tbXVsdGltb2RhbGUtZXQtc2ltdWxhdGlvbi1tdWx0aS1hZ2VudHMtcG91ci1sZS1kZXBsb2llbWVudC1kdW4tc2VydmljZS1kZS12ZWhpY3VsZXMtaW50ZXJtZWRpYWlyZXMtMTg3NDc3fHN0YWdlIDogZMOpY2FyYm9uYXRpb24gZGVzIG1vYmlsaXTDqXMgOiBtb2TDqWxpc2F0aW9uIG11bHRpbW9kYWxlIGV0IHNpbXVsYXRpb24gbXVsdGktYWdlbnRzIHBvdXIgbGUgZMOpcGxvaWVtZW50IGTigJl1biBzZXJ2aWNlIGRlIHbDqWhpY3VsZXMgaW50ZXJtw6lkaWFpcmVzIGzDqWdlcnMgKHZlbGkpIGVuIGF1dG9wYXJ0YWdlIGgvZnxjZXNp",
+      "title": "STAGE : Décarbonation des mobilités : modélisation multimodale et simulation multi-agents pour le déploiement d’un service de véhicules intermédiaires légers (VELI) en autopartage H/F",
+      "company": "CESI",
+      "location": "Labège, Occitanie, France",
+      "workModel": "On-site",
+      "opportunityType": "Internship",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T03:31:37.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-decarbonation-des-mobilites-modelisation-multimodale-et-simulation-multi-agents-pour-le-deploiement-dun-service-de-vehicules-intermediaires-187477"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9vcHRvdHVuZS9yZC1tYXRlcmlhbHMtZW5naW5lZXItZGlldGlrb24tenVyaWNoLTE5MzQyMXxyJmQgbWF0ZXJpYWxzIGVuZ2luZWVyfG9wdG90dW5l",
       "title": "R&D Materials Engineer",
@@ -398,6 +541,19 @@
       "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/in-orbit-services-mechanical-architect-isos-host-munich-290960"
     },
     {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy92YWVyaWRpb24vc2VuaW9yLXByb3B1bHNpb24tZW5naW5lZXItZWxlY3RyaWMtZW5naW5lLWFsbC1nZW5kZXJzLWRlbGZ0LTQzNTY0MHxzZW5pb3IgcHJvcHVsc2lvbiBlbmdpbmVlciAtIGVsZWN0cmljIGVuZ2luZSAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
+      "title": "Senior Propulsion Engineer - Electric Engine (all genders)",
+      "company": "væridion",
+      "location": "Delft",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T09:40:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/vaeridion/senior-propulsion-engineer-electric-engine-all-genders-delft-435640"
+    },
+    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvcmVzZWFyY2gtZW5naW5lZXItZm9yZ2UtcGFyaXMtMTI0NTh8cmVzZWFyY2ggZW5naW5lZXIsIGZvcmdlfG1pc3RyYWwuYWk",
       "title": "Research Engineer, Forge",
       "company": "Mistral.ai",
@@ -513,19 +669,6 @@
       "postedDate": "2026-12-24T09:40:15.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-deployment-strategist-science-emea-paris-244165"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy92YWVyaWRpb24vc2VuaW9yLXByb3B1bHNpb24tZW5naW5lZXItZWxlY3RyaWMtZW5naW5lLWFsbC1nZW5kZXJzLWRlbGZ0LTQzNTY0MHxzZW5pb3IgcHJvcHVsc2lvbiBlbmdpbmVlciAtIGVsZWN0cmljIGVuZ2luZSAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
-      "title": "Senior Propulsion Engineer - Electric Engine (all genders)",
-      "company": "væridion",
-      "location": "Delft",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/vaeridion/senior-propulsion-engineer-electric-engine-all-genders-delft-435640"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdmFlcmlkaW9uL3Nlbmlvci1haXJjcmFmdC1wZXJmb3JtYW5jZS1lbmdpbmVlci1hbGwtZ2VuZGVycy1tdW5pY2gtMTU2OTEzfHNlbmlvciBhaXJjcmFmdCBwZXJmb3JtYW5jZSBlbmdpbmVlciAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
@@ -864,32 +1007,6 @@
       "postedDate": "2026-12-24T00:31:25.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-ict-security-spezialist-dlp-zurich-186160"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL3N0YWZmLXByb2R1Y3QtZW5naW5lZXItbG9uZG9uLTM0ODYxNXxzdGFmZiBwcm9kdWN0IGVuZ2luZWVyfGh5cGVyZXhwb25lbnRpYWw",
-      "title": "Staff Product Engineer",
-      "company": "hyperexponential",
-      "location": "London (hybrid)",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T21:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/staff-product-engineer-london-348615"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL3NvbHV0aW9ucy1hcmNoaXRlY3QtcHJlLXNhbGVzLWxvbmRvbi0xNzg4MjJ8c29sdXRpb25zIGFyY2hpdGVjdCAtIHByZSBzYWxlc3xoeXBlcmV4cG9uZW50aWFs",
-      "title": "Solutions Architect - Pre Sales",
-      "company": "hyperexponential",
-      "location": "London (hybrid)",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T21:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/solutions-architect-pre-sales-london-178822"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYmxhY2stc2VtaWNvbmR1Y3Rvci1nbWJoL3Byb2Nlc3MtaW50ZWdyYXRpb24tZW5naW5lZXItYWFjaGVuLTI0NjkwNXxwcm9jZXNzIGludGVncmF0aW9uIGVuZ2luZWVyIChmL20vZCl8YmxhY2sgc2VtaWNvbmR1Y3RvciBnbWJo",
@@ -1399,32 +1516,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/bowatt/founding-designer-german-speaking-munich-84316"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdmVzb21hL2FpLXJlc2VhcmNoLWVuZ2luZWVyLWFwcGxpZWQtYWktZ2FyY2hpbmctYmVpLW11bmNoZW4tMzY2NjIzfGFpIHJlc2VhcmNoIGVuZ2luZWVyIC0gYXBwbGllZCBhaXx2ZXNvbWE",
-      "title": "AI Research Engineer - Applied AI",
-      "company": "Vesoma",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-22T18:40:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/vesoma/ai-research-engineer-applied-ai-garching-bei-munchen-366623"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvMWtvbW1hNTAvZmluYW5jaWFsLXNlcnZpY2VzLXNwZWNpYWxpc3QtYmVybGluLTM5MjQ4MHxmaW5hbmNpYWwgc2VydmljZXMgc3BlY2lhbGlzdCAobS93L2QpfDFrb21tYTXLmg",
-      "title": "Financial Services Specialist (m/w/d)",
-      "company": "1KOMMA5˚",
-      "location": "Berlin",
-      "workModel": "Remote",
-      "opportunityType": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-22T16:30:48.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/financial-services-specialist-berlin-392480"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9yYWlsLWlubm92YXRvcnMtZ3JvdXAvZGF0YS1haS1lbmdpbmVlci1yb3R0ZXJkYW0tNDkwNjU0fGRhdGEgJiBhaSBlbmdpbmVlcnxyYWlsIGlubm92YXRvcnMgZ3JvdXA",
       "title": "Data & AI Engineer",
       "company": "Rail Innovators Group",
@@ -1659,17 +1750,17 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/atg-europe/optical-communication-solutions-engineering-support-noordwijk-40181"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9zY2h1YmVyZ3BoaWxpcy9zdGFnZS1pbm5vdmF0aXZlLXN0cmF0ZWdpYy1idXNpbmVzcy1kZXNpZ24tc2NoaXBob2wtcmlqay0yMDQ2NDl8c3RhZ2U6IGlubm92YXRpdmUgc3RyYXRlZ2ljIGJ1c2luZXNzIGRlc2lnbnxzY2h1YmVyZ3BoaWxpcw",
-      "title": "Stage: Innovative Strategic Business Design",
-      "company": "Schubergphilis",
-      "location": "Schiphol-Rijk",
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jZGRzLWFnL3JvYm90aWNzLWNhbGlicmF0aW9uLWVuZ2luZWVyLXp1cmljaC0yNTE0MDR8cm9ib3RpY3Mgc2Vuc29ycyBlbmdpbmVlcnxjZGRzIGFn",
+      "title": "Robotics Sensors Engineer",
+      "company": "CDDS AG",
+      "location": "Zürich",
       "workModel": "On-site",
-      "opportunityType": "Unspecified",
+      "opportunityType": "Contract",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-21T00:55:19.000Z",
+      "postedDate": "2026-12-21T11:32:24.000Z",
       "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/stage-innovative-strategic-business-design-schiphol-rijk-204649"
+      "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9ncmF2aXMtcm9ib3RpY3Mvcm9ib3QtZm91bmRhdGlvbi1tb2RlbHMtZW5naW5lZXItdmxhLXZsbS16dXJpY2gtNDMwMzc0fHJvYm90IGZvdW5kYXRpb24gbW9kZWxzIGVuZ2luZWVyICh2bGEgJiB2bG0pfGdyYXZpcyByb2JvdGljcw",
