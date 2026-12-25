@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:30:54.359Z",
+  "generatedAt": "2026-12-25T04:44:21.706Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,162 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9vcHRvdHVuZS9yZC1tYXRlcmlhbHMtZW5naW5lZXItZGlldGlrb24tenVyaWNoLTE5MzQyMXxyJmQgbWF0ZXJpYWxzIGVuZ2luZWVyfG9wdG90dW5l",
+      "title": "R&D Materials Engineer",
+      "company": "Optotune",
+      "location": "Dietikon, Zurich",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T03:07:24.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/optotune/rd-materials-engineer-dietikon-zurich-193421"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9vcHRvdHVuZS9yZC1kZXZlbG9wbWVudC1lbmdpbmVlci1kaWV0aWtvbi16dXJpY2gtMTA2NDYyfHImZCBkZXZlbG9wbWVudCBlbmdpbmVlcnxvcHRvdHVuZQ",
+      "title": "R&D Development Engineer",
+      "company": "Optotune",
+      "location": "Dietikon, Zurich",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T03:07:24.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/optotune/rd-development-engineer-dietikon-zurich-106462"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9zZW5pb3ItbWFjaGluZS1sZWFybmluZy1tYW5hZ2VyLWJvcnJvd2luZy1jYXJkaWZmLTQ5NTUzMnxzZW5pb3IgbWFjaGluZSBsZWFybmluZyBtYW5hZ2VyLCBib3Jyb3dpbmd8bW9uem8",
+      "title": "Senior Machine Learning Manager, Borrowing",
+      "company": "Monzo",
+      "location": "Cardiff",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T00:55:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-machine-learning-manager-borrowing-cardiff-495532"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9zZW5pb3ItZW5naW5lZXJpbmctbWFuYWdlci1jYXJkaWZmLTMwODc1M3xzZW5pb3IgZW5naW5lZXJpbmcgbWFuYWdlcnxtb256bw",
+      "title": "Senior Engineering Manager",
+      "company": "Monzo",
+      "location": "Cardiff",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T00:55:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-engineering-manager-cardiff-308753"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9kaXJlY3Rvci1vZi1wcm9kdWN0LWRlc2lnbi1jYXJkaWZmLTM5MDk3MnxkaXJlY3RvciBvZiBwcm9kdWN0IGRlc2lnbnxtb256bw",
+      "title": "Director of Product Design",
+      "company": "Monzo",
+      "location": "Cardiff",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T00:55:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/director-of-product-design-cardiff-390972"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9xdWFudGV4YS9zdHJhdGVnaWMtYWxsaWFuY2VzLWRpcmVjdG9yLXB1YmxpYy1zZWN0b3ItdWstbG9uZG9uLTEzMTAwMnxzdHJhdGVnaWMgYWxsaWFuY2VzIGRpcmVjdG9yLCBwdWJsaWMgc2VjdG9yICAtIHVrfHF1YW50ZXhh",
+      "title": "Strategic Alliances Director, Public Sector  - UK",
+      "company": "Quantexa",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T00:40:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/strategic-alliances-director-public-sector-uk-london-131002"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zZWNjbC9zZW5pb3Itb3BlcmF0aW9ucy1hbmFseXN0LXRyYW5zZmVycy1lZGluYnVyZ2gtMTMyODMzfHNlbmlvciBvcGVyYXRpb25zIGFuYWx5c3QgLSB0cmFuc2ZlcnN8c2VjY2w",
+      "title": "Senior operations analyst - Transfers",
+      "company": "Seccl",
+      "location": "Edinburgh",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T00:40:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/senior-operations-analyst-transfers-edinburgh-132833"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9hZGVzc28tbmV0aGVybGFuZHMvZGF0YS1haS1nb3Zlcm5hbmNlLWNvbnN1bHRhbnQtdXRyZWNodC01OTY5OHxkYXRhICYgYWkgZ292ZXJuYW5jZSBjb25zdWx0YW50fGFkZXNzbyBuZXRoZXJsYW5kcw",
+      "title": "Data & AI Governance Consultant",
+      "company": "adesso Netherlands",
+      "location": "Utrecht, Utrecht, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T00:31:38.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/data-ai-governance-consultant-utrecht-59698"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uY2luby1pbmMvc29mdHdhcmUtZW5naW5lZXItMTA2MTczfHNvZnR3YXJlIGVuZ2luZWVyfG5jaW5vLCBpbmMu",
+      "title": "Software Engineer",
+      "company": "nCino, Inc.",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T21:55:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ncino-inc/software-engineer-106173"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9kcGctbWVkaWEvZ28tdG8tbWFya2V0LW1hbmFnZXItYWQtbWFuYWdlci1hbXN0ZXJkYW0tMjQ2Mzc2fGdvLXRvLW1hcmtldCBtYW5hZ2VyIC0gYWQgbWFuYWdlcnxkcGcgbWVkaWE",
+      "title": "Go-to-Market Manager - Ad Manager",
+      "company": "DPG Media",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T21:31:43.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/go-to-market-manager-ad-manager-amsterdam-246376"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9nZ3otb29zdC1icmFiYW50L3N0YWdlLXNvY2lhbC13b3JrLXNvY2lhbC1zdHVkaWVzLWhiby1nZ3otZGV1cm5lLTI5OTQ3OHxzdGFnZSBzb2NpYWwgd29yayAvIHNvY2lhbCBzdHVkaWVzIGhibyBnZ3p8Z2d6IG9vc3QgYnJhYmFudA",
+      "title": "Stage Social Work / Social Studies HBO GGZ",
+      "company": "GGZ Oost Brabant",
+      "location": "Deurne, Noord-Brabant, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Internship",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T21:31:43.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/stage-social-work-social-studies-hbo-ggz-deurne-299478"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9xdWFsaW54L3NvZnR3YXJlLXByb2plY3QtbWFuYWdlci1sZWFkLWRlbGZ0LTM1NDQ0Nnxzb2Z0d2FyZSBwcm9qZWN0IG1hbmFnZXIgLyBsZWFkfHF1YWxpbng",
+      "title": "Software Project Manager / Lead",
+      "company": "Qualinx",
+      "location": "Delft, Zuid-Holland, Netherlands",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T21:31:41.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/software-project-manager-lead-delft-354446"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aG91Z2h0LW1hY2hpbmUvc2VuaW9yLXNvZnR3YXJlLWVuZ2luZWVyLWluZnJhc3RydWN0dXJlLWxvbmRvbi0xMDY2ODN8c2VuaW9yIHNvZnR3YXJlIGVuZ2luZWVyIChpbmZyYXN0cnVjdHVyZSl8dGhvdWdodCBtYWNoaW5l",
       "title": "Senior Software Engineer (Infrastructure)",
@@ -86,19 +242,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/scarlet/account-executive-china-london-32135"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oaXJlaGlyZS9mb3VuZGluZy1kZXNpZ24tZW5naW5lZXItY29kZXNwZWFrLWxvbmRvbi0zNjM1MTV8Zm91bmRpbmcgZGVzaWduIGVuZ2luZWVyIHwgY29kZXNwZWFrfGhpcmVoaXJl",
-      "title": "Founding Design Engineer | CodeSpeak",
-      "company": "Hirehire",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T15:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hirehire/founding-design-engineer-codespeak-london-363515"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9laC1lbmVyZ3kvc2VuaW9yLXN0YWNrLXNjaWVudGlzdC1ueW9uLTQyNTQwMHxzZW5pb3Igc3RhY2sgc2NpZW50aXN0fGVoIGVuZXJneQ",
       "title": "Senior Stack Scientist",
       "company": "Eh Energy",
@@ -110,6 +253,19 @@
       "postedDate": "2026-12-24T15:40:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/senior-stack-scientist-nyon-425400"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oaXJlaGlyZS9mb3VuZGluZy1kZXNpZ24tZW5naW5lZXItY29kZXNwZWFrLWxvbmRvbi0zNjM1MTV8Zm91bmRpbmcgZGVzaWduIGVuZ2luZWVyIHwgY29kZXNwZWFrfGhpcmVoaXJl",
+      "title": "Founding Design Engineer | CodeSpeak",
+      "company": "Hirehire",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T15:40:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hirehire/founding-design-engineer-codespeak-london-363515"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2VyZWFjdC1nbWJoL3Nlbmlvci10ZWNobmljYWwtcmVjcnVpdGVyLXN0dXR0Z2FydC0zMjY1Nzl8c2VuaW9yIHRlY2huaWNhbCByZWNydWl0ZXJ8c2VyZWFjdCBnbWJo",
@@ -422,6 +578,19 @@
       "postedDate": "2026-12-24T06:55:19.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-berlin-munich-bavaria-496336"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93cHBtZWRpYS9zZW5pb3ItaW5mbHVlbmNlci1leGVjdXRpdmUtc3RyYXRlZ3ktbG9uZG9uLTE1Nzc2MHxzZW5pb3IgaW5mbHVlbmNlciBleGVjdXRpdmUsIHN0cmF0ZWd5fHdwcG1lZGlh",
+      "title": "Senior Influencer Executive, Strategy",
+      "company": "wppmedia",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T06:55:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/senior-influencer-executive-strategy-london-157760"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYWxwaW5lZWFnbGUvY29tcHV0ZXItcmFkYXItc29mdHdhcmUtZW5naW5lZXItZm9yLWRyb25lLXN5c3RlbXMta2FybHNydWhlLWJhZGVuLXd1cnR0ZW1iZXJnLW11bmNoZW4tYmF2YXJpYS0xOTY1NzZ8Y29tcHV0ZXIgcmFkYXIgc29mdHdhcmUgZW5naW5lZXIgZm9yIGRyb25lIHN5c3RlbXMgKG0vdy9kKXxhbHBpbmVlYWdsZQ",
@@ -762,19 +931,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/senior-machine-learning-engineer-robot-learning-munich-109307"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9vbGl2ZXIvc2VuaW9yLWluLXN0b3JlLW1hcmtldGluZy1tYW5hZ2VyLXdleWJyaWRnZS0zOTczODJ8c2VuaW9yIGluIHN0b3JlIG1hcmtldGluZyBtYW5hZ2VyfG9saXZlcg",
-      "title": "Senior In Store Marketing Manager",
-      "company": "oliver",
-      "location": "Weybridge",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T18:55:31.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/oliver/senior-in-store-marketing-manager-weybridge-397382"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbGdvbGlhL3Nlbmlvci1wcm9kdWN0LW1hbmFnZXItY29yZS1wbGF0Zm9ybS1wYXJpcy0zNzE5MzF8c2VuaW9yIHByb2R1Y3QgbWFuYWdlciwgY29yZSBwbGF0Zm9ybXxhbGdvbGlh",
       "title": "Senior Product Manager, Core Platform",
       "company": "Algolia",
@@ -786,32 +942,6 @@
       "postedDate": "2026-12-23T18:55:26.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/algolia/senior-product-manager-core-platform-paris-371931"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aWRlL3Nlbmlvci1jb21tZXJjaWFsLWZpbmFuY2Utc3BlY2lhbGlzdC0yMzE4MDd8c2VuaW9yIGNvbW1lcmNpYWwgZmluYW5jZSBzcGVjaWFsaXN0fHRpZGU",
-      "title": "Senior Commercial Finance Specialist",
-      "company": "tide",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T18:55:26.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/senior-commercial-finance-specialist-231807"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbGdvbGlhL3Nlbmlvci1wcm9kdWN0LW1hbmFnZXItY29yZS1wbGF0Zm9ybS1sb25kb24tOTUxNjh8c2VuaW9yIHByb2R1Y3QgbWFuYWdlciwgY29yZSBwbGF0Zm9ybXxhbGdvbGlh",
-      "title": "Senior Product Manager, Core Platform",
-      "company": "Algolia",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T18:55:26.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/algolia/senior-product-manager-core-platform-london-95168"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9tYXJibGUvYXNzb2NpYXRlLWFpLXJvYm90aWNzLXBhcmlzLTM3MTQxNHxhc3NvY2lhdGUsIGFpICYgcm9ib3RpY3N8bWFyYmxl",
@@ -1020,6 +1150,19 @@
       "postedDate": "2026-12-23T12:40:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/jua/account-executive-zurich-73485"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy90aGUtc2hhcmluZy1ncm91cC9zZW5pb3ItcHJvZHVjdC1tYW5hZ2VyLXdlYnNpdGVzLWRpZ2l0YWwtbWFya2V0aW5nLWFtc3RlcmRhbS0zOTEwMTF8c2VuaW9yIHByb2R1Y3QgbWFuYWdlciwgd2Vic2l0ZXMgJiBkaWdpdGFsIG1hcmtldGluZ3x0aGUgc2hhcmluZyBncm91cA",
+      "title": "Senior Product Manager, Websites & Digital Marketing",
+      "company": "The Sharing Group",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-23T12:31:53.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/the-sharing-group/senior-product-manager-websites-digital-marketing-amsterdam-391011"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy9zZW5pb3ItYXNzb2NpYXRlLWV1cm9wZWFuLWNvbXBldGl0aW9uLXByYWN0aWNlLWR1c3NlbGRvcmYtbXVuaWNoLTQxOTIyN3xzZW5pb3IgYXNzb2NpYXRlIChldXJvcGVhbiBjb21wZXRpdGlvbiBwcmFjdGljZSkgLSBtL2YvZHxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
@@ -1516,19 +1659,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/atg-europe/optical-communication-solutions-engineering-support-noordwijk-40181"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jZGRzLWFnL3JvYm90aWNzLWNhbGlicmF0aW9uLWVuZ2luZWVyLXp1cmljaC0yNTE0MDR8cm9ib3RpY3Mgc2Vuc29ycyBlbmdpbmVlcnxjZGRzIGFn",
-      "title": "Robotics Sensors Engineer",
-      "company": "CDDS AG",
-      "location": "Zürich",
-      "workModel": "On-site",
-      "opportunityType": "Contract",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-21T11:32:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9zY2h1YmVyZ3BoaWxpcy9zdGFnZS1pbm5vdmF0aXZlLXN0cmF0ZWdpYy1idXNpbmVzcy1kZXNpZ24tc2NoaXBob2wtcmlqay0yMDQ2NDl8c3RhZ2U6IGlubm92YXRpdmUgc3RyYXRlZ2ljIGJ1c2luZXNzIGRlc2lnbnxzY2h1YmVyZ3BoaWxpcw",
       "title": "Stage: Innovative Strategic Business Design",
       "company": "Schubergphilis",
@@ -1566,19 +1696,6 @@
       "postedDate": "2026-12-20T18:40:14.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-physical-reasoning-zurich-245519"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9wb2tpL3Nlbmlvci1wZW9wbGUtb3BlcmF0aW9ucy1zcGVjaWFsaXN0LWFtc3RlcmRhbS0yNjMxOHxzZW5pb3IgcGVvcGxlIG9wZXJhdGlvbnMgc3BlY2lhbGlzdHxwb2tp",
-      "title": "Senior People Operations Specialist",
-      "company": "Poki",
-      "location": "Amsterdam",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T18:40:19.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/poki/senior-people-operations-specialist-amsterdam-26318"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9iZW5jaGxpbmcvaGVhZC1vZi1zb2x1dGlvbi1jb25zdWx0aW5nLXJkLWZpZWxkLWNzby16dXJpY2gtMjQ0NDgwfGhlYWQgb2Ygc29sdXRpb24gY29uc3VsdGluZyByJmQgLyBmaWVsZCBjc298YmVuY2hsaW5n",
