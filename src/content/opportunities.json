@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:28:52.112Z",
+  "generatedAt": "2026-12-26T21:25:08.423Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,71 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93dW5kZXJtYW50aG9tcHNvbi9vcHRpbWlzYXRpb24tcHJpbmNpcGFsLWxvbmRvbi0xNTk5NzZ8b3B0aW1pc2F0aW9uIHByaW5jaXBhbHx3dW5kZXJtYW50aG9tcHNvbg",
+      "title": "Optimisation Principal",
+      "company": "Wundermanthompson",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T12:55:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/optimisation-principal-london-159976"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93dW5kZXJtYW50aG9tcHNvbi9lbnRlcnByaXNlLWFyY2hpdGVjdC1zYWxlc2ZvcmNlLW1hcmtldGluZy1jbG91ZC1sb25kb24tMTU0Njk4fGVudGVycHJpc2UgYXJjaGl0ZWN0IC0gc2FsZXNmb3JjZSBtYXJrZXRpbmcgY2xvdWR8d3VuZGVybWFudGhvbXBzb24",
+      "title": "Enterprise Architect - Salesforce Marketing Cloud",
+      "company": "Wundermanthompson",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T12:55:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/enterprise-architect-salesforce-marketing-cloud-london-154698"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb25kdWN0L2RlcGxveW1lbnQtc3RyYXRlZ2lzdC1zYXAtZXJwLXNwZWNpYWxpc3QtbG9uZG9uLTQ4OTQzOHxkZXBsb3ltZW50IHN0cmF0ZWdpc3QgLSBzYXAgJiBlcnAgc3BlY2lhbGlzdHxjb25kdWN0",
+      "title": "Deployment Strategist - SAP & ERP Specialist",
+      "company": "Conduct",
+      "location": "London, UK",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T12:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/conduct/deployment-strategist-sap-erp-specialist-london-489438"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zZmcyMC9zZW5pb3ItYWNjb3VudC1tYW5hZ2VyLW1hbmNoZXN0ZXItNjY5NTZ8c2VuaW9yIGFjY291bnQgbWFuYWdlcnxzZmcyMA",
+      "title": "Senior Account Manager",
+      "company": "Sfg20",
+      "location": "Manchester",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T12:40:13.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sfg20/senior-account-manager-manchester-66956"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9ncmFwZS1oZWFsdGgvaGVhZC1vZi1pbnN1cmFuY2Utc3VwcGx5LXp1cmljaC0zODkxNzZ8aGVhZCBvZiBpbnN1cmFuY2Ugc3VwcGx5fGdyYXBlIGhlYWx0aA",
+      "title": "Head of Insurance Supply",
+      "company": "Grape Health",
+      "location": "Zürich",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T12:07:26.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/grape-health/head-of-insurance-supply-zurich-389176"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2VyZWFjdC1nbWJoL2RpcmVjdG9yLXNvbHV0aW9ucy1zdHV0dGdhcnQtNTMwM3xkaXJlY3RvciBzb2x1dGlvbnMgKG0vZi9kKXxzZXJlYWN0IGdtYmg",
       "title": "Director Solutions (m/f/d)",
@@ -99,19 +164,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/head-of-propulsion-battery-system-all-genders-munich-349110"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9kYXRhaWt1L3JlbW90ZS1zci1kYXRhLXBsYXRmb3JtLWVuZ2luZWVyLTQ0ODQyOXxzciBkYXRhIHBsYXRmb3JtIGVuZ2luZWVyfGRhdGFpa3U",
-      "title": "Sr Data Platform Engineer",
-      "company": "dataiku",
-      "location": "Remote",
-      "workModel": "Remote",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T00:55:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kYXRhaWt1L3JlbW90ZS1zci1kYXRhLXBsYXRmb3JtLWVuZ2luZWVyLTQ0MDMzOHxzciBkYXRhIHBsYXRmb3JtIGVuZ2luZWVyfGRhdGFpa3U",
       "title": "Sr Data Platform Engineer",
       "company": "dataiku",
@@ -123,6 +175,19 @@
       "postedDate": "2026-12-26T00:55:25.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9kYXRhaWt1L3JlbW90ZS1zci1kYXRhLXBsYXRmb3JtLWVuZ2luZWVyLTQ0ODQyOXxzciBkYXRhIHBsYXRmb3JtIGVuZ2luZWVyfGRhdGFpa3U",
+      "title": "Sr Data Platform Engineer",
+      "company": "dataiku",
+      "location": "Remote",
+      "workModel": "Remote",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T00:55:25.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvbWFuYWdlci1mb3J3YXJkLWRlcGxveWVkLWVuZ2luZWVyaW5nLXBhcmlzLTQ4MDc1OHxtYW5hZ2VyLCBmb3J3YXJkIGRlcGxveWVkIGVuZ2luZWVyaW5nfGFudGhyb3BpYw",
@@ -606,32 +671,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/software-project-manager-lead-delft-354446"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aG91Z2h0LW1hY2hpbmUvc2VuaW9yLXNvZnR3YXJlLWVuZ2luZWVyLWluZnJhc3RydWN0dXJlLWxvbmRvbi0xMDY2ODN8c2VuaW9yIHNvZnR3YXJlIGVuZ2luZWVyIChpbmZyYXN0cnVjdHVyZSl8dGhvdWdodCBtYWNoaW5l",
-      "title": "Senior Software Engineer (Infrastructure)",
-      "company": "Thought Machine",
-      "location": "United Kingdom, London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T18:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-infrastructure-london-106683"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy91aXBhdGgvcGFydG5lci1zYWxlcy1leGVjdXRpdmUtZmluYW5jaWFsLWNyaW1lLWNvbXBsaWFuZS1sb25kb24tNDUxMTczfHBhcnRuZXIgc2FsZXMgZXhlY3V0aXZlIC0gZmluYW5jaWFsIGNyaW1lIGNvbXBsaWFuZXx1aXBhdGg",
-      "title": "Partner Sales Executive - Financial Crime Compliane",
-      "company": "UiPath",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T18:40:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/uipath/partner-sales-executive-financial-crime-compliane-london-451173"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kb2N0b2xpYi9wcmluY2lwYWwtbWFjaGluZS1sZWFybmluZy1lbmdpbmVlci1jbGluaWNhbC1haS10ZWFtcy1sZXZhbGxvaXMtcGVycmV0LTQ0ODc3fHByaW5jaXBhbCBtYWNoaW5lIGxlYXJuaW5nIGVuZ2luZWVyIC0gY2xpbmljYWwgYWkgdGVhbXMgKHgvZi9tKXxkb2N0b2xpYg",
       "title": "Principal Machine Learning Engineer - Clinical AI teams (x/f/m)",
       "company": "Doctolib",
@@ -671,19 +710,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zY2FybGV0L2FjY291bnQtZXhlY3V0aXZlLWNoaW5hLWxvbmRvbi0zMjEzNXxhY2NvdW50IGV4ZWN1dGl2ZSwgY2hpbmF8c2NhcmxldA",
-      "title": "Account Executive, China",
-      "company": "Scarlet",
-      "location": "UK - London Office",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T15:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/scarlet/account-executive-china-london-32135"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9laC1lbmVyZ3kvc2VuaW9yLXN0YWNrLXNjaWVudGlzdC1ueW9uLTQyNTQwMHxzZW5pb3Igc3RhY2sgc2NpZW50aXN0fGVoIGVuZXJneQ",
       "title": "Senior Stack Scientist",
       "company": "Eh Energy",
@@ -695,19 +721,6 @@
       "postedDate": "2026-12-24T15:40:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/senior-stack-scientist-nyon-425400"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oaXJlaGlyZS9mb3VuZGluZy1kZXNpZ24tZW5naW5lZXItY29kZXNwZWFrLWxvbmRvbi0zNjM1MTV8Zm91bmRpbmcgZGVzaWduIGVuZ2luZWVyIHwgY29kZXNwZWFrfGhpcmVoaXJl",
-      "title": "Founding Design Engineer | CodeSpeak",
-      "company": "Hirehire",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T15:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hirehire/founding-design-engineer-codespeak-london-363515"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2VyZWFjdC1nbWJoL3Nlbmlvci10ZWNobmljYWwtcmVjcnVpdGVyLXN0dXR0Z2FydC0zMjY1Nzl8c2VuaW9yIHRlY2huaWNhbCByZWNydWl0ZXJ8c2VyZWFjdCBnbWJo",
@@ -1657,32 +1670,6 @@
       "postedDate": "2026-12-20T18:40:14.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-physical-reasoning-zurich-245519"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9iZW5jaGxpbmcvaGVhZC1vZi1zb2x1dGlvbi1jb25zdWx0aW5nLXJkLWZpZWxkLWNzby16dXJpY2gtMjQ0NDgwfGhlYWQgb2Ygc29sdXRpb24gY29uc3VsdGluZyByJmQgLyBmaWVsZCBjc298YmVuY2hsaW5n",
-      "title": "Head of Solution Consulting R&D / Field CSO",
-      "company": "Benchling",
-      "location": "Zurich, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T12:40:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/benchling/head-of-solution-consulting-rd-field-cso-zurich-244480"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9leGEvcmVzZWFyY2gtZW5naW5lZXItY29udGVudC11bmRlcnN0YW5kaW5nLXp1cmljaC0zNjE1MTB8cmVzZWFyY2ggZW5naW5lZXIsIGNvbnRlbnQgdW5kZXJzdGFuZGluZ3xleGE",
-      "title": "Research Engineer, Content Understanding",
-      "company": "Exa",
-      "location": "Zurich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-19T12:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/exa/research-engineer-content-understanding-zurich-361510"
     },
     {
       "id": "bmV1cm9wYWNlIGNhcmVlcnN8aHR0cHM6Ly93d3cubmV1cm9wYWNlLmNvbS9hYm91dC1uZXVyb3BhY2UvbmV1cm9wYWNlLWNhcmVlcnMvP2doX2ppZD02MjkxMDkwMDA0fHRoZXJhcHkgY29uc3VsdGFudCAtIGNsZXZlbGFuZHxuZXVyb3BhY2U",
