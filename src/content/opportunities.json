@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:30:19.645Z",
+  "generatedAt": "2026-12-26T04:41:35.716Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,71 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9kYXRhaWt1L3JlbW90ZS1zci1kYXRhLXBsYXRmb3JtLWVuZ2luZWVyLTQ0ODQyOXxzciBkYXRhIHBsYXRmb3JtIGVuZ2luZWVyfGRhdGFpa3U",
+      "title": "Sr Data Platform Engineer",
+      "company": "dataiku",
+      "location": "Remote",
+      "workModel": "Remote",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T00:55:25.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kYXRhaWt1L3JlbW90ZS1zci1kYXRhLXBsYXRmb3JtLWVuZ2luZWVyLTQ0MDMzOHxzciBkYXRhIHBsYXRmb3JtIGVuZ2luZWVyfGRhdGFpa3U",
+      "title": "Sr Data Platform Engineer",
+      "company": "dataiku",
+      "location": "Remote",
+      "workModel": "Remote",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T00:55:25.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvbWFuYWdlci1mb3J3YXJkLWRlcGxveWVkLWVuZ2luZWVyaW5nLXBhcmlzLTQ4MDc1OHxtYW5hZ2VyLCBmb3J3YXJkIGRlcGxveWVkIGVuZ2luZWVyaW5nfGFudGhyb3BpYw",
+      "title": "Manager, Forward Deployed Engineering",
+      "company": "anthropic",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T21:55:29.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/manager-forward-deployed-engineering-paris-480758"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYW50aHJvcGljL21hbmFnZXItZm9yd2FyZC1kZXBsb3llZC1lbmdpbmVlcmluZy1tdW5pY2gtMjMyNzc3fG1hbmFnZXIsIGZvcndhcmQgZGVwbG95ZWQgZW5naW5lZXJpbmd8YW50aHJvcGlj",
+      "title": "Manager, Forward Deployed Engineering",
+      "company": "anthropic",
+      "location": "Munich",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T21:55:28.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy96YWJsZS90ZWFtLWxlYWQtZnJhdWQtaW52ZXN0aWdhdGlvbnMtbG9uZG9uLTMzNzQwNnx0ZWFtIGxlYWQgLSBmcmF1ZCBpbnZlc3RpZ2F0aW9uc3x6YWJsZQ",
+      "title": "Team Lead - Fraud Investigations",
+      "company": "Zable",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T21:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zable/team-lead-fraud-investigations-london-337406"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL3Nlbmlvci1kZWxpdmVyeS1lbmdpbmVlci1sb25kb24tMTAxODkxfHNlbmlvciBkZWxpdmVyeSBlbmdpbmVlcnxoeXBlcmV4cG9uZW50aWFs",
       "title": "Senior Delivery Engineer",
@@ -266,6 +331,19 @@
       "postedDate": "2026-12-25T06:55:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/associate-principal-european-competition-practice-london-456749"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbmFwbGFuL3Nlbmlvci1ncmMtZW5naW5lZXItbG9uZG9uLTE1MTAyN3xzZW5pb3IgZ3JjIGVuZ2luZWVyfGFuYXBsYW4",
+      "title": "Senior GRC Engineer",
+      "company": "Anaplan",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-25T06:55:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/anaplan/senior-grc-engineer-london-151027"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9jZXNpL3N0YWdlLWRlY2FyYm9uYXRpb24tZGVzLW1vYmlsaXRlcy1tb2RlbGlzYXRpb24tbXVsdGltb2RhbGUtZXQtc2ltdWxhdGlvbi1tdWx0aS1hZ2VudHMtcG91ci1sZS1kZXBsb2llbWVudC1kdW4tc2VydmljZS1kZS12ZWhpY3VsZXMtaW50ZXJtZWRpYWlyZXMtMTg3NDc3fHN0YWdlIDogZMOpY2FyYm9uYXRpb24gZGVzIG1vYmlsaXTDqXMgOiBtb2TDqWxpc2F0aW9uIG11bHRpbW9kYWxlIGV0IHNpbXVsYXRpb24gbXVsdGktYWdlbnRzIHBvdXIgbGUgZMOpcGxvaWVtZW50IGTigJl1biBzZXJ2aWNlIGRlIHbDqWhpY3VsZXMgaW50ZXJtw6lkaWFpcmVzIGzDqWdlcnMgKHZlbGkpIGVuIGF1dG9wYXJ0YWdlIGgvZnxjZXNp",
@@ -632,32 +710,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/graduation-internship-research-team-msc-phd-paris-4292"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oY29tcGFueS9yZXNlYXJjaC1pbnRlcm4tcGhkLXJlaW5mb3JjZW1lbnQtbGVhcm5pbmctdGVhbS1oeWJyaWQtbG9uZG9uLTgzMzIxfHJlc2VhcmNoIGludGVybiAocGhkKSwgcmVpbmZvcmNlbWVudCBsZWFybmluZyB0ZWFtfGhjb21wYW55",
-      "title": "Research Intern (PhD), Reinforcement Learning Team",
-      "company": "Hcompany",
-      "location": "Hybrid London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hcompany/research-intern-phd-reinforcement-learning-team-hybrid-london-83321"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oY29tcGFueS9yZXNlYXJjaC1pbnRlcm4tcGhkLWh5YnJpZC1sb25kb24tMTUxNDMxfHJlc2VhcmNoIGludGVybiAocGhkKXxoY29tcGFueQ",
-      "title": "Research Intern (PhD)",
-      "company": "Hcompany",
-      "location": "Hybrid London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hcompany/research-intern-phd-hybrid-london-151431"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdGhlLWV4cGxvcmF0aW9uLWNvbXBhbnkvaW4tb3JiaXQtc2VydmljZXMtbWVjaGFuaWNhbC1hcmNoaXRlY3QtaXNvcy1ob3N0LW11bmljaC0yOTA5NjB8aW4tb3JiaXQgc2VydmljZXMgbWVjaGFuaWNhbCBhcmNoaXRlY3QgW2lzb3MgaG9zdF18dGhlIGV4cGxvcmF0aW9uIGNvbXBhbnk",
       "title": "In-Orbit Services Mechanical Architect [ISOS Host]",
       "company": "The Exploration Company",
@@ -669,6 +721,19 @@
       "postedDate": "2026-12-24T09:40:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/in-orbit-services-mechanical-architect-isos-host-munich-290960"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy92YWVyaWRpb24vc2VuaW9yLXByb3B1bHNpb24tZW5naW5lZXItZWxlY3RyaWMtZW5naW5lLWFsbC1nZW5kZXJzLWRlbGZ0LTQzNTY0MHxzZW5pb3IgcHJvcHVsc2lvbiBlbmdpbmVlciAtIGVsZWN0cmljIGVuZ2luZSAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
+      "title": "Senior Propulsion Engineer - Electric Engine (all genders)",
+      "company": "væridion",
+      "location": "Delft",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T09:40:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/vaeridion/senior-propulsion-engineer-electric-engine-all-genders-delft-435640"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvcmVzZWFyY2gtZW5naW5lZXItZm9yZ2UtcGFyaXMtMTI0NTh8cmVzZWFyY2ggZW5naW5lZXIsIGZvcmdlfG1pc3RyYWwuYWk",
@@ -788,30 +853,30 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-deployment-strategist-science-emea-paris-244165"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy92YWVyaWRpb24vc2VuaW9yLXByb3B1bHNpb24tZW5naW5lZXItZWxlY3RyaWMtZW5naW5lLWFsbC1nZW5kZXJzLWRlbGZ0LTQzNTY0MHxzZW5pb3IgcHJvcHVsc2lvbiBlbmdpbmVlciAtIGVsZWN0cmljIGVuZ2luZSAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
-      "title": "Senior Propulsion Engineer - Electric Engine (all genders)",
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdmFlcmlkaW9uL3Nlbmlvci1haXJjcmFmdC1wZXJmb3JtYW5jZS1lbmdpbmVlci1hbGwtZ2VuZGVycy1tdW5pY2gtMTU2OTEzfHNlbmlvciBhaXJjcmFmdCBwZXJmb3JtYW5jZSBlbmdpbmVlciAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
+      "title": "Senior Aircraft Performance Engineer (all genders)",
       "company": "væridion",
-      "location": "Delft",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/vaeridion/senior-propulsion-engineer-electric-engine-all-genders-delft-435640"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oaWdodG91Y2gtaW5jL3NhbGVzLWRldmVsb3BtZW50LXJlcHJlc2VudGF0aXZlLWVtZWEtZ2VybWFuLXNwZWFraW5nLWxvbmRvbi0zMzU3MjJ8c2FsZXMgZGV2ZWxvcG1lbnQgcmVwcmVzZW50YXRpdmUsIGVtZWEgKGdlcm1hbiBzcGVha2luZyl8aGlnaHRvdWNoIGluYw",
-      "title": "Sales Development Representative, EMEA (German Speaking)",
-      "company": "Hightouch Inc",
-      "location": "London",
+      "location": "Munich HQ",
       "workModel": "On-site",
       "opportunityType": "Full-time",
       "source": "Arbeitnow",
       "sourceUrl": "https://www.arbeitnow.com",
       "postedDate": "2026-12-24T09:40:14.000Z",
       "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hightouch-inc/sales-development-representative-emea-german-speaking-london-335722"
+      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-aircraft-performance-engineer-all-genders-munich-156913"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdmFlcmlkaW9uL2Flcm9keW5hbWljcy1lbmdpbmVlci1hbGwtZ2VuZGVycy1tdW5pY2gtMzM1MjI5fGFlcm9keW5hbWljcyBlbmdpbmVlciAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
+      "title": "Aerodynamics Engineer (all genders)",
+      "company": "væridion",
+      "location": "Munich HQ",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-24T09:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/aerodynamics-engineer-all-genders-munich-335229"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2tkc2Uvc2VuaW9yLXJhZGFyLXNpZ25hbC1wcm9jZXNzaW5nLWVuZ2luZWVyLWFsbC1nZW5kZXJzLWJlcmxpbi1tdW5pY2gtYmF2YXJpYS00OTYzMzZ8c2VuaW9yIHJhZGFyIHNpZ25hbCBwcm9jZXNzaW5nIGVuZ2luZWVyIChhbGwgZ2VuZGVycyl8c2tkc2U",
@@ -1087,6 +1152,19 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/marble/associate-ai-robotics-paris-371414"
     },
     {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9iaXQvZm9yd2FyZC1kZXBsb3llZC1lbmdpbmVlci1hbXN0ZXJkYW0tMjU1MTY3fGZvcndhcmQgZGVwbG95ZWQgZW5naW5lZXJ8Yml0",
+      "title": "Forward Deployed Engineer",
+      "company": "Bit",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-23T18:31:36.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/bit/forward-deployed-engineer-amsterdam-255167"
+    },
+    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy95ZWxsb3d0YWlsLWNvbmNsdXNpb24vc2VuaW9yLW1hbmFnaW5nLWJ1c2luZXNzLWFuYWxpc3QtbmFhcmRlbi00NzQ3ODN8c2VuaW9yL21hbmFnaW5nIGJ1c2luZXNzIGFuYWxpc3R8eWVsbG93dGFpbCBjb25jbHVzaW9u",
       "title": "Senior/Managing Business Analist",
       "company": "Yellowtail Conclusion",
@@ -1228,32 +1306,6 @@
       "postedDate": "2026-12-23T15:40:21.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/omegga/senior-data-scientist-munich-459451"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy93ZS1hcmUtc29jaWFsLTEvc3RhZ2UtanVuaW9yLWluZmx1ZW5jZS1tYW5hZ2VyLXBhcmlzLTE4NTgyOXxzdGFnZSAtIGp1bmlvciBpbmZsdWVuY2UgbWFuYWdlcnx3ZSBhcmUgc29jaWFsIDE",
-      "title": "Stage - Junior Influence Manager",
-      "company": "We Are Social 1",
-      "location": "Paris, France",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T14:20:06.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/we-are-social-1/stage-junior-influence-manager-paris-185829"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy93ZS1hcmUtc29jaWFsLTEvc3RhZ2UtYXNzaXN0YW50ZS1wbGFubmV1cmV1c2Utc3RyYXRlZ2lxdWUtanVuaW9yLXBhcmlzLTE1OTk1OXxzdGFnZSAtIGFzc2lzdGFudC5lIHBsYW5uZXVyLmV1c2Ugc3RyYXTDqWdpcXVlIGp1bmlvcnx3ZSBhcmUgc29jaWFsIDE",
-      "title": "Stage - Assistant.e Planneur.euse Stratégique Junior",
-      "company": "We Are Social 1",
-      "location": "Paris, France",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T14:20:06.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/we-are-social-1/stage-assistante-planneureuse-strategique-junior-paris-159959"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9qdWEvYWNjb3VudC1leGVjdXRpdmUtenVyaWNoLTczNDg1fGFjY291bnQgZXhlY3V0aXZlfGp1YQ",
@@ -1410,45 +1462,6 @@
       "postedDate": "2026-12-23T09:31:23.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/433/stage-social-media-redactie-juli-2027-amsterdam-298541"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdXB2ZXN0L2p1bmlvci1hY2NvdW50YW50LWJlcmxpbi0zNjg1OTB8KGp1bmlvcikgYWNjb3VudGFudCAoZi9tL2QpfHVwdmVzdA",
-      "title": "(Junior) Accountant (f/m/d)",
-      "company": "Upvest",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T06:40:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/upvest/junior-accountant-berlin-368590"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdXB2ZXN0L3Nlbmlvci1yZXZvcHMtbWFuYWdlci1iZXJsaW4tMzI4NDMxfHNlbmlvciByZXZvcHMgbWFuYWdlciAoZi9tL2QpfHVwdmVzdA",
-      "title": "Senior RevOps Manager (f/m/d)",
-      "company": "Upvest",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T06:40:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/upvest/senior-revops-manager-berlin-328431"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdXB2ZXN0L2Fzc29jaWF0ZS1yZXZvcHMtbWFuYWdlci1iZXJsaW4tMTk5MDQ2fChhc3NvY2lhdGUpIHJldm9wcyBtYW5hZ2VyIChmL20vZCl8dXB2ZXN0",
-      "title": "(Associate) RevOps Manager (f/m/d)",
-      "company": "Upvest",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T06:40:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/upvest/associate-revops-manager-berlin-199046"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9zdGljaHRpbmctZ2d6LWluZ2Vlc3QvdmVycGxlZWdrdW5kaWdlLWluLW9wbGVpZGluZy10b3QtdmVycGxlZWdrdW5kaWctc3BlY2lhbGlzdC1nZ3otdmlvcy1yZWdpby1hbXN0ZXJkYW0tYW1zdGVsbGFuZC1lbi16dWlkLWtlbm5lbWVybGFuZC00NzcxMzB8dmVycGxlZWdrdW5kaWdlIGluIG9wbGVpZGluZyB0b3QgdmVycGxlZWdrdW5kaWcgc3BlY2lhbGlzdCBnZ3ogKHZpb3MpfHN0aWNodGluZyBnZ3ogaW5nZWVzdA",
@@ -1644,19 +1657,6 @@
       "postedDate": "2026-12-21T18:55:33.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/contentstack/business-intelligence-data-architect-149212"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy92YW4tbW9zc2VsLWF1dG9tb3RpdmUtZ3JvdXAtbmV0aGVybGFuZHMtYnYvbWVkaW9yLXNlbmlvci12ZXJrb29wYWR2aXNldXItcHVybWVyZW5kLTE2ODQ4N3wobWVkaW9yL3NlbmlvcikgdmVya29vcGFkdmlzZXVyfHZhbiBtb3NzZWwgYXV0b21vdGl2ZSBncm91cCBuZXRoZXJsYW5kcyBiLnYu",
-      "title": "(medior/senior) Verkoopadviseur",
-      "company": "Van Mossel Automotive Group Netherlands B.V.",
-      "location": "Purmerend, Noord-Holland, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-21T18:31:53.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/van-mossel-automotive-group-netherlands-bv/medior-senior-verkoopadviseur-purmerend-168487"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jZGRzLWFnL3JvYm90aWNzLWNhbGlicmF0aW9uLWVuZ2luZWVyLXp1cmljaC0yNTE0MDR8cm9ib3RpY3Mgc2Vuc29ycyBlbmdpbmVlcnxjZGRzIGFn",
