@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:25:08.423Z",
+  "generatedAt": "2026-12-27T04:27:30.202Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,32 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9lbmdpbmVlcmluZy1tYW5hZ2VyLWNhcmRpZmYtNjUxNTV8ZW5naW5lZXJpbmcgbWFuYWdlcnxtb256bw",
+      "title": "Engineering Manager",
+      "company": "Monzo",
+      "location": "Cardiff",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T21:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/engineering-manager-cardiff-65155"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9mYXN0bmVkL2NoaWVmLWZpbmFuY2lhbC1vZmZpY2VyLWFtc3RlcmRhbS00Nzk0NTB8Y2hpZWYgZmluYW5jaWFsIG9mZmljZXJ8ZmFzdG5lZA",
+      "title": "Chief Financial Officer",
+      "company": "Fastned",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T21:31:52.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/fastned/chief-financial-officer-amsterdam-479450"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93dW5kZXJtYW50aG9tcHNvbi9vcHRpbWlzYXRpb24tcHJpbmNpcGFsLWxvbmRvbi0xNTk5NzZ8b3B0aW1pc2F0aW9uIHByaW5jaXBhbHx3dW5kZXJtYW50aG9tcHNvbg",
       "title": "Optimisation Principal",
@@ -86,32 +112,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-solutions-stuttgart-5303"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zb255aW50ZXJhY3RpdmVlbnRlcnRhaW5tZW50Z2xvYmFsL3Nlbmlvci1zdGFmZi1kYXRhLXNjaWVudGlzdC1tZWFzdXJlbWVudC1leHBlcmltZW50YXRpb24tY2F1c2FsLWluZmVyZW5jZS1sb25kb24tMzM0MzczfHNlbmlvci9zdGFmZiBkYXRhIHNjaWVudGlzdCAtIG1lYXN1cmVtZW50LCBleHBlcmltZW50YXRpb24gJiBjYXVzYWwgaW5mZXJlbmNlfHNvbnlpbnRlcmFjdGl2ZWVudGVydGFpbm1lbnRnbG9iYWw",
-      "title": "Senior/Staff Data Scientist - Measurement, Experimentation & Causal Inference",
-      "company": "sonyinteractiveentertainmentglobal",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T03:55:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/senior-staff-data-scientist-measurement-experimentation-causal-inference-london-334373"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zb255aW50ZXJhY3RpdmVlbnRlcnRhaW5tZW50Z2xvYmFsL2RhdGEtc2NpZW50aXN0LW1lYXN1cmVtZW50LWV4cGVyaW1lbnRhdGlvbi1jYXVzYWwtaW5mZXJlbmNlLWxvbmRvbi0yOTA1NXxkYXRhIHNjaWVudGlzdCAtIG1lYXN1cmVtZW50LCBleHBlcmltZW50YXRpb24gJiBjYXVzYWwgaW5mZXJlbmNlfHNvbnlpbnRlcmFjdGl2ZWVudGVydGFpbm1lbnRnbG9iYWw",
-      "title": "Data Scientist - Measurement, Experimentation & Causal Inference",
-      "company": "sonyinteractiveentertainmentglobal",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T03:55:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/data-scientist-measurement-experimentation-causal-inference-london-29055"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2tkc2Uvc2VuaW9yLXJhZGFyLXNpZ25hbC1wcm9jZXNzaW5nLWVuZ2luZWVyLWFsbC1nZW5kZXJzLW11bmljaC1iYXZhcmlhLTQxODQzfHNlbmlvciByYWRhciBzaWduYWwgcHJvY2Vzc2luZyBlbmdpbmVlciAoYWxsIGdlbmRlcnMpfHNrZHNl",
       "title": "Senior Radar Signal Processing Engineer (All Genders)",
       "company": "Skdse",
@@ -123,19 +123,6 @@
       "postedDate": "2026-12-26T03:55:24.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9mb3JtMy9hY2NvdW50LWRpcmVjdG9yLWdsb2JhbC1zdHJhdGVnaWMtYnJhbmRzLTM2MjE2MnxhY2NvdW50IGRpcmVjdG9yIC0gZ2xvYmFsIHN0cmF0ZWdpYyBicmFuZHN8Zm9ybTM",
-      "title": "Account Director - Global Strategic Brands",
-      "company": "Form3",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T03:55:21.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/form3/account-director-global-strategic-brands-362162"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvZW5lcmd5LXN0cmF0ZWd5LXByb2N1cmVtZW50LXBhcmlzLTgxMDIxfGVuZXJneSBzdHJhdGVneSAmIHByb2N1cmVtZW50fG1pc3RyYWwuYWk",
@@ -502,19 +489,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/anaplan/senior-grc-engineer-london-151027"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9jZXNpL3N0YWdlLWRlY2FyYm9uYXRpb24tZGVzLW1vYmlsaXRlcy1tb2RlbGlzYXRpb24tbXVsdGltb2RhbGUtZXQtc2ltdWxhdGlvbi1tdWx0aS1hZ2VudHMtcG91ci1sZS1kZXBsb2llbWVudC1kdW4tc2VydmljZS1kZS12ZWhpY3VsZXMtaW50ZXJtZWRpYWlyZXMtMTg3NDc3fHN0YWdlIDogZMOpY2FyYm9uYXRpb24gZGVzIG1vYmlsaXTDqXMgOiBtb2TDqWxpc2F0aW9uIG11bHRpbW9kYWxlIGV0IHNpbXVsYXRpb24gbXVsdGktYWdlbnRzIHBvdXIgbGUgZMOpcGxvaWVtZW50IGTigJl1biBzZXJ2aWNlIGRlIHbDqWhpY3VsZXMgaW50ZXJtw6lkaWFpcmVzIGzDqWdlcnMgKHZlbGkpIGVuIGF1dG9wYXJ0YWdlIGgvZnxjZXNp",
-      "title": "STAGE : Décarbonation des mobilités : modélisation multimodale et simulation multi-agents pour le déploiement d’un service de véhicules intermédiaires légers (VELI) en autopartage H/F",
-      "company": "CESI",
-      "location": "Labège, Occitanie, France",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T03:31:37.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/cesi/stage-decarbonation-des-mobilites-modelisation-multimodale-et-simulation-multi-agents-pour-le-deploiement-dun-service-de-vehicules-intermediaires-187477"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9vcHRvdHVuZS9yZC1tYXRlcmlhbHMtZW5naW5lZXItZGlldGlrb24tenVyaWNoLTE5MzQyMXxyJmQgbWF0ZXJpYWxzIGVuZ2luZWVyfG9wdG90dW5l",
       "title": "R&D Materials Engineer",
       "company": "Optotune",
@@ -541,71 +515,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/optotune/rd-development-engineer-dietikon-zurich-106462"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9zZW5pb3ItbWFjaGluZS1sZWFybmluZy1tYW5hZ2VyLWJvcnJvd2luZy1jYXJkaWZmLTQ5NTUzMnxzZW5pb3IgbWFjaGluZSBsZWFybmluZyBtYW5hZ2VyLCBib3Jyb3dpbmd8bW9uem8",
-      "title": "Senior Machine Learning Manager, Borrowing",
-      "company": "Monzo",
-      "location": "Cardiff",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T00:55:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-machine-learning-manager-borrowing-cardiff-495532"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9zZW5pb3ItZW5naW5lZXJpbmctbWFuYWdlci1jYXJkaWZmLTMwODc1M3xzZW5pb3IgZW5naW5lZXJpbmcgbWFuYWdlcnxtb256bw",
-      "title": "Senior Engineering Manager",
-      "company": "Monzo",
-      "location": "Cardiff",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T00:55:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-engineering-manager-cardiff-308753"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9kaXJlY3Rvci1vZi1wcm9kdWN0LWRlc2lnbi1jYXJkaWZmLTM5MDk3MnxkaXJlY3RvciBvZiBwcm9kdWN0IGRlc2lnbnxtb256bw",
-      "title": "Director of Product Design",
-      "company": "Monzo",
-      "location": "Cardiff",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T00:55:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/director-of-product-design-cardiff-390972"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9xdWFudGV4YS9zdHJhdGVnaWMtYWxsaWFuY2VzLWRpcmVjdG9yLXB1YmxpYy1zZWN0b3ItdWstbG9uZG9uLTEzMTAwMnxzdHJhdGVnaWMgYWxsaWFuY2VzIGRpcmVjdG9yLCBwdWJsaWMgc2VjdG9yICAtIHVrfHF1YW50ZXhh",
-      "title": "Strategic Alliances Director, Public Sector  - UK",
-      "company": "Quantexa",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T00:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/strategic-alliances-director-public-sector-uk-london-131002"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zZWNjbC9zZW5pb3Itb3BlcmF0aW9ucy1hbmFseXN0LXRyYW5zZmVycy1lZGluYnVyZ2gtMTMyODMzfHNlbmlvciBvcGVyYXRpb25zIGFuYWx5c3QgLSB0cmFuc2ZlcnN8c2VjY2w",
-      "title": "Senior operations analyst - Transfers",
-      "company": "Seccl",
-      "location": "Edinburgh",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T00:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/senior-operations-analyst-transfers-edinburgh-132833"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9hZGVzc28tbmV0aGVybGFuZHMvZGF0YS1haS1nb3Zlcm5hbmNlLWNvbnN1bHRhbnQtdXRyZWNodC01OTY5OHxkYXRhICYgYWkgZ292ZXJuYW5jZSBjb25zdWx0YW50fGFkZXNzbyBuZXRoZXJsYW5kcw",
       "title": "Data & AI Governance Consultant",
       "company": "adesso Netherlands",
@@ -617,19 +526,6 @@
       "postedDate": "2026-12-25T00:31:38.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/data-ai-governance-consultant-utrecht-59698"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uY2luby1pbmMvc29mdHdhcmUtZW5naW5lZXItMTA2MTczfHNvZnR3YXJlIGVuZ2luZWVyfG5jaW5vLCBpbmMu",
-      "title": "Software Engineer",
-      "company": "nCino, Inc.",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T21:55:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ncino-inc/software-engineer-106173"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9kcGctbWVkaWEvZ28tdG8tbWFya2V0LW1hbmFnZXItYWQtbWFuYWdlci1hbXN0ZXJkYW0tMjQ2Mzc2fGdvLXRvLW1hcmtldCBtYW5hZ2VyIC0gYWQgbWFuYWdlcnxkcGcgbWVkaWE",
@@ -1269,19 +1165,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/senior-accountmanager-overheid-new-business-zaltbommel-237213"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9xdWFuZGVsYS90YWxlbnQtYWNxdWlzaXRpb24tbGVhZC1tYXNzeS0yMjM4MTB8dGFsZW50IGFjcXVpc2l0aW9uIGxlYWR8cXVhbmRlbGE",
-      "title": "Talent Acquisition Lead",
-      "company": "Quandela",
-      "location": "Massy, France",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T17:20:07.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/quandela/talent-acquisition-lead-massy-223810"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9yb2Jpbi1yYWRhci9kZWVwLWxlYXJuaW5nLWVuZ2luZWVyLXJhZGFyLWNvbXB1dGVyLXZpc2lvbi10aGUtaGFndWUtNDI1MDQ4fGRlZXAgbGVhcm5pbmcgZW5naW5lZXIgKHJhZGFyIGNvbXB1dGVyIHZpc2lvbil8cm9iaW4gcmFkYXI",
       "title": "Deep Learning Engineer (Radar Computer Vision)",
       "company": "Robin Radar",
@@ -1553,19 +1436,6 @@
       "postedDate": "2026-12-22T09:31:12.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/av-werving-selectie/filiaalmanager-barendrecht-465098"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9jdXN0b21zLXN1cHBvcnQtZ3JvdXAvc2VuaW9yLWN1c3RvbXMtdHJhZGUtY29uc3VsdGFudC1jYXBlbGxlLWEtZC1panNzZWwtMzY4NDcyfHNlbmlvciBjdXN0b21zICYgdHJhZGUgY29uc3VsdGFudHxjdXN0b21zIHN1cHBvcnQgZ3JvdXA",
-      "title": "Senior Customs & Trade Consultant",
-      "company": "Customs Support Group",
-      "location": "Capelle a/d IJssel, Zuid-Holland, Netherlands",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-22T06:31:27.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/customs-support-group/senior-customs-trade-consultant-capelle-a-d-ijssel-368472"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9uZWJpdXMvc2VuaW9yLWFwcGxpZWQtc2NpZW50aXN0LWVmZmljaWVudC1sbG0taW5mZXJlbmNlLW1vZGVsLW9wdGltaXphdGlvbi16dXJpY2gtMzI0MTcyfHNlbmlvciBhcHBsaWVkIHNjaWVudGlzdCwgZWZmaWNpZW50IGxsbSBpbmZlcmVuY2UgJiBtb2RlbCBvcHRpbWl6YXRpb258bmViaXVz",
