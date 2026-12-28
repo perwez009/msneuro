@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:54:11.493Z",
+  "generatedAt": "2026-12-28T04:53:30.420Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,149 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9pbmZpbml0ZXNpbWEvZGF0YS1zY2llbmNlLWxlYWQtYWJpbmdkb24tNDc5NjYyfGRhdGEgc2NpZW5jZSBsZWFkfGluZmluaXRlc2ltYQ",
+      "title": "Data Science Lead",
+      "company": "Infinitesima",
+      "location": "Abingdon",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-28T03:55:25.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/infinitesima/data-science-lead-abingdon-479662"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2tkc2Uvc2VuaW9yLXJhZGFyLW5hdmlnYXRpb24tZW5naW5lZXItYWxsLWdlbmRlcnMtbXVuaWNoLWJhdmFyaWEtNDE2NjU1fHNlbmlvciByYWRhciBuYXZpZ2F0aW9uIGVuZ2luZWVyIChhbGwgZ2VuZGVycyl8c2tkc2U",
+      "title": "Senior Radar Navigation Engineer (All Genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-28T03:55:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-navigation-engineer-all-genders-munich-bavaria-416655"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc29jaWFsc3dlZXRoZWFydHMvd29ya2luZy1zdHVkZW50LW9wZXJhdGlvbnMtY29sb2duZS0yNDQ3NjF8d29ya2luZyBzdHVkZW50IC0gb3BlcmF0aW9ucyAobS9mL2QpfHNvY2lhbHN3ZWV0aGVhcnRz",
+      "title": "Working Student - Operations (m/f/d)",
+      "company": "Socialsweethearts",
+      "location": "Cologne, Germany",
+      "workModel": "On-site",
+      "opportunityType": "Part-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-28T03:20:02.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/socialsweethearts/working-student-operations-cologne-244761"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9ha3VyOC9wcmljaW5nLWVuZ2luZS1wcm9kdWN0LW1hbmFnZXItcGFyaXMtNDcxMjl8cHJpY2luZyBlbmdpbmUgcHJvZHVjdCBtYW5hZ2VyfGFrdXI4",
+      "title": "Pricing Engine Product Manager",
+      "company": "Akur8",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-28T00:40:13.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/akur8/pricing-engine-product-manager-paris-47129"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tYXBib3gvc29mdHdhcmUtZGV2ZWxvcG1lbnQtZW5naW5lZXItaWlpLW1hcHMtYXBpLW1hcGJveC11ay0xODIzOTR8c29mdHdhcmUgZGV2ZWxvcG1lbnQgZW5naW5lZXIgaWlpLCBtYXBzIGFwaXxtYXBib3g",
+      "title": "Software Development Engineer III, Maps API",
+      "company": "Mapbox",
+      "location": "Mapbox UK",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-28T00:40:11.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mapbox/software-development-engineer-iii-maps-api-mapbox-uk-182394"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uc2NhbGVvcGVyYXRpb25zdWtsdGQvc2VuaW9yLW1hbmFnZXItaW5kaXJlY3QtcHJvY3VyZW1lbnQtNDcwNzM4fHNlbmlvciBtYW5hZ2VyLCBpbmRpcmVjdCBwcm9jdXJlbWVudHxuc2NhbGVvcGVyYXRpb25zdWtsdGQ",
+      "title": "Senior Manager, Indirect Procurement",
+      "company": "Nscaleoperationsukltd",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-27T21:55:34.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nscaleoperationsukltd/senior-manager-indirect-procurement-470738"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvenNjYWxlci9zZW5pb3Itc2FsZXMtZW5naW5lZXItZ2VybWFueS0xNTQzNDd8c2VuaW9yIHNhbGVzIGVuZ2luZWVyIC0gZ2VybWFueXx6c2NhbGVy",
+      "title": "Senior Sales Engineer - Germany",
+      "company": "zscaler",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-27T21:55:31.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/zscaler/senior-sales-engineer-germany-154347"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9hZGVzc28tbmV0aGVybGFuZHMvZm9yd2FyZC1kZXBsb3llZC1lbmdpbmVlci1maW5hbmNlLXV0cmVjaHQtMjM0MzYyfGZvcndhcmQgZGVwbG95ZWQgZW5naW5lZXIgfCBmaW5hbmNlfGFkZXNzbyBuZXRoZXJsYW5kcw",
+      "title": "Forward Deployed Engineer | Finance",
+      "company": "adesso Netherlands",
+      "location": "Utrecht, Utrecht, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-27T21:51:37.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/forward-deployed-engineer-finance-utrecht-234362"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9hZGVzc28tbmV0aGVybGFuZHMvZm9yd2FyZC1kZXBsb3llZC1lbmdpbmVlci1yZXRhaWwtZS1jb21tZXJjZS11dHJlY2h0LTE4NDYxNHxmb3J3YXJkIGRlcGxveWVkIGVuZ2luZWVyIHwgcmV0YWlsICYgZS1jb21tZXJjZXxhZGVzc28gbmV0aGVybGFuZHM",
+      "title": "Forward Deployed Engineer | Retail & E-commerce",
+      "company": "adesso Netherlands",
+      "location": "Utrecht, Utrecht, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-27T21:51:37.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/forward-deployed-engineer-retail-e-commerce-utrecht-184614"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9hZGVzc28tbmV0aGVybGFuZHMvZm9yd2FyZC1kZXBsb3llZC1lbmdpbmVlci11dGlsaXRpZXMtdXRyZWNodC00MjY4NzR8Zm9yd2FyZCBkZXBsb3llZCBlbmdpbmVlciB8IHV0aWxpdGllc3xhZGVzc28gbmV0aGVybGFuZHM",
+      "title": "Forward Deployed Engineer | Utilities",
+      "company": "adesso Netherlands",
+      "location": "Utrecht, Utrecht, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-27T21:51:37.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/forward-deployed-engineer-utilities-utrecht-426874"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvYWktc2NpZW50aXN0LWludGVybnNoaXAtbWFzdGVycy1vci1waGQtcGFyaXMtNDU0OTY2fGFpIHNjaWVudGlzdCAtIChpbnRlcm5zaGlwLCBtYXN0ZXJzIG9yIHBoZCl8bWlzdHJhbC5haQ",
+      "title": "AI Scientist - (Internship, Masters or Phd)",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Internship",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-27T21:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-internship-masters-or-phd-paris-454966"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYXVndXN0dXMvc2VjdXJpdHktZW5naW5lZXItYmVybGluLTE0ODg3MXxzZWN1cml0eSBlbmdpbmVlcnxhdWd1c3R1cw",
       "title": "Security Engineer",
@@ -461,19 +604,6 @@
       "postedDate": "2026-12-25T15:55:24.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-scientist-425566"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jYXBjby9kYXRhLXNjaWVuY2UtbWFuYWdlci00OTExMzB8ZGF0YSBzY2llbmNlIG1hbmFnZXJ8Y2FwY28",
-      "title": "Data Science Manager",
-      "company": "capco",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T15:55:23.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/data-science-manager-491130"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy80MzMvc3RhZ2Utc29jaWFsLW1lZGlhLXJlZGFjdGllLXNlcHRlbWJlci0yMDI3LWFtc3RlcmRhbS00NjMzOTF8c3RhZ2UgLSBzb2NpYWwgbWVkaWEgcmVkYWN0aWUgKHNlcHRlbWJlciAyMDI3KXw0MzM",
@@ -1423,19 +1553,6 @@
       "postedDate": "2026-12-23T03:31:51.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/van-mossel-automotive-group-netherlands-bv/it-system-engineer-international-waalwijk-489656"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9yYWlsLWlubm92YXRvcnMtZ3JvdXAvZGF0YS1haS1lbmdpbmVlci1yb3R0ZXJkYW0tNDkwNjU0fGRhdGEgJiBhaSBlbmdpbmVlcnxyYWlsIGlubm92YXRvcnMgZ3JvdXA",
-      "title": "Data & AI Engineer",
-      "company": "Rail Innovators Group",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-22T12:51:40.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/rail-innovators-group/data-ai-engineer-rotterdam-490654"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9uZWJpdXMvc2VuaW9yLWFwcGxpZWQtc2NpZW50aXN0LWVmZmljaWVudC1sbG0taW5mZXJlbmNlLW1vZGVsLW9wdGltaXphdGlvbi16dXJpY2gtMzI0MTcyfHNlbmlvciBhcHBsaWVkIHNjaWVudGlzdCwgZWZmaWNpZW50IGxsbSBpbmZlcmVuY2UgJiBtb2RlbCBvcHRpbWl6YXRpb258bmViaXVz",
