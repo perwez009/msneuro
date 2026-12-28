@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:53:30.420Z",
+  "generatedAt": "2026-12-28T15:38:45.440Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,32 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9zeW5vdm9sdC1hZy9lbGVrdHJvaW5nZW5pZXVyLXN5c3RlbWluZ2VuaWV1ci10aHVuLTM3MjYyMXxlbGVrdHJvaW5nZW5pZXVyIC8gc3lzdGVtaW5nZW5pZXVyfHN5bm92b2x0IGFn",
+      "title": "Elektroingenieur / Systemingenieur",
+      "company": "Synovolt AG",
+      "location": "Thun",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-28T14:00:43.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9zeW5vdm9sdC1hZy9hdXRvbWF0aW9uLWVuZ2luZWVyLXNwcy1wcm9ncmFtbWllcmVyLXRodW4tMTc3MzE2fGF1dG9tYXRpb24gZW5naW5lZXIgLyBzcHMtcHJvZ3JhbW1pZXJlcnxzeW5vdm9sdCBhZw",
+      "title": "Automation Engineer / SPS-Programmierer",
+      "company": "Synovolt AG",
+      "location": "Thun",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-28T14:00:43.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9pbmZpbml0ZXNpbWEvZGF0YS1zY2llbmNlLWxlYWQtYWJpbmdkb24tNDc5NjYyfGRhdGEgc2NpZW5jZSBsZWFkfGluZmluaXRlc2ltYQ",
       "title": "Data Science Lead",
@@ -255,19 +281,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-paris-15914"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy8yMDI3LXBoZC1hYmQtZ3JhZHVhdGVzLXNlbmlvci1hc3NvY2lhdGUtYW50aXRydXN0LWNvbXBldGl0aW9uLWVjb25vbWljcy1ldXJvcGVhbi11bmlvbi1kdXNzZWxkb3JmLW11bmljaC0zOTY2ODF8KDIwMjcgcGhkL2FiZCBncmFkdWF0ZXMpIHNlbmlvciBhc3NvY2lhdGUgKGFudGl0cnVzdCAmIGNvbXBldGl0aW9uIGVjb25vbWljcykgLSBldXJvcGVhbiB1bmlvbnxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
-      "title": "(2027 PhD/ABD graduates) Senior Associate (Antitrust & Competition Economics) - European Union",
-      "company": "charlesriverassociates",
-      "location": "Dusseldorf; Munich",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-27T06:55:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-dusseldorf-munich-396681"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jaGFybGVzcml2ZXJhc3NvY2lhdGVzLzIwMjctcGhkLWFiZC1ncmFkdWF0ZXMtc2VuaW9yLWFzc29jaWF0ZS1hbnRpdHJ1c3QtY29tcGV0aXRpb24tZWNvbm9taWNzLXVuaXRlZC1raW5nZG9tLWxvbmRvbi0xOTc3Nzl8KDIwMjcgcGhkL2FiZCBncmFkdWF0ZXMpIHNlbmlvciBhc3NvY2lhdGUgKGFudGl0cnVzdCAmIGNvbXBldGl0aW9uIGVjb25vbWljcykgLSB1bml0ZWQga2luZ2RvbXxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
       "title": "(2027 PhD/ABD graduates) Senior Associate (Antitrust & Competition Economics) - United Kingdom",
       "company": "charlesriverassociates",
@@ -279,6 +292,19 @@
       "postedDate": "2026-12-27T06:55:14.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-united-kingdom-london-197779"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy8yMDI3LXBoZC1hYmQtZ3JhZHVhdGVzLXNlbmlvci1hc3NvY2lhdGUtYW50aXRydXN0LWNvbXBldGl0aW9uLWVjb25vbWljcy1ldXJvcGVhbi11bmlvbi1kdXNzZWxkb3JmLW11bmljaC0zOTY2ODF8KDIwMjcgcGhkL2FiZCBncmFkdWF0ZXMpIHNlbmlvciBhc3NvY2lhdGUgKGFudGl0cnVzdCAmIGNvbXBldGl0aW9uIGVjb25vbWljcykgLSBldXJvcGVhbiB1bmlvbnxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
+      "title": "(2027 PhD/ABD graduates) Senior Associate (Antitrust & Competition Economics) - European Union",
+      "company": "charlesriverassociates",
+      "location": "Dusseldorf; Munich",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-27T06:55:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-dusseldorf-munich-396681"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93YXRlcnNoZWQvaW1wbGVtZW50YXRpb24tbGVhZC1sb25kb24tNDYxOTQ3fGltcGxlbWVudGF0aW9uIGxlYWR8d2F0ZXJzaGVk",
@@ -593,19 +619,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/senior-delivery-engineer-london-101891"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jYXBjby9zZW5pb3ItZGF0YS1zY2llbnRpc3QtNDI1NTY2fHNlbmlvciBkYXRhIHNjaWVudGlzdHxjYXBjbw",
-      "title": "Senior Data Scientist",
-      "company": "capco",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T15:55:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-scientist-425566"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy80MzMvc3RhZ2Utc29jaWFsLW1lZGlhLXJlZGFjdGllLXNlcHRlbWJlci0yMDI3LWFtc3RlcmRhbS00NjMzOTF8c3RhZ2UgLSBzb2NpYWwgbWVkaWEgcmVkYWN0aWUgKHNlcHRlbWJlciAyMDI3KXw0MzM",
       "title": "Stage - Social Media Redactie (september 2027)",
       "company": "433",
@@ -905,19 +918,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/differentialbio/machine-learning-data-scientist-munich-409553"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcmlsbGV0L3JlbW90ZS1zb2NpYWwtbGVhZC0zMzAwNjJ8c29jaWFsIGxlYWR8cmlsbGV0",
-      "title": "Social Lead",
-      "company": "Rillet",
-      "location": "Remote",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-social-lead-330062"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9oY29tcGFueS9ncmFkdWF0aW9uLWludGVybnNoaXAtcmVzZWFyY2gtdGVhbS1tc2MtcGhkLXBhcmlzLTQyOTJ8Z3JhZHVhdGlvbiBpbnRlcm5zaGlwLCByZXNlYXJjaCB0ZWFtIChtc2MsIHBoZCl8aGNvbXBhbnk",
       "title": "Graduation Internship, Research Team (MSc, PhD)",
       "company": "Hcompany",
@@ -929,19 +929,6 @@
       "postedDate": "2026-12-24T09:40:17.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/graduation-internship-research-team-msc-phd-paris-4292"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdGhlLWV4cGxvcmF0aW9uLWNvbXBhbnkvaW4tb3JiaXQtc2VydmljZXMtbWVjaGFuaWNhbC1hcmNoaXRlY3QtaXNvcy1ob3N0LW11bmljaC0yOTA5NjB8aW4tb3JiaXQgc2VydmljZXMgbWVjaGFuaWNhbCBhcmNoaXRlY3QgW2lzb3MgaG9zdF18dGhlIGV4cGxvcmF0aW9uIGNvbXBhbnk",
-      "title": "In-Orbit Services Mechanical Architect [ISOS Host]",
-      "company": "The Exploration Company",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/in-orbit-services-mechanical-architect-isos-host-munich-290960"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy92YWVyaWRpb24vc2VuaW9yLXByb3B1bHNpb24tZW5naW5lZXItZWxlY3RyaWMtZW5naW5lLWFsbC1nZW5kZXJzLWRlbGZ0LTQzNTY0MHxzZW5pb3IgcHJvcHVsc2lvbiBlbmdpbmVlciAtIGVsZWN0cmljIGVuZ2luZSAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
@@ -1072,71 +1059,6 @@
       "postedDate": "2026-12-24T09:40:15.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-deployment-strategist-science-emea-paris-244165"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdmFlcmlkaW9uL3Nlbmlvci1haXJjcmFmdC1wZXJmb3JtYW5jZS1lbmdpbmVlci1hbGwtZ2VuZGVycy1tdW5pY2gtMTU2OTEzfHNlbmlvciBhaXJjcmFmdCBwZXJmb3JtYW5jZSBlbmdpbmVlciAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
-      "title": "Senior Aircraft Performance Engineer (all genders)",
-      "company": "væridion",
-      "location": "Munich HQ",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-aircraft-performance-engineer-all-genders-munich-156913"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdmFlcmlkaW9uL2Flcm9keW5hbWljcy1lbmdpbmVlci1hbGwtZ2VuZGVycy1tdW5pY2gtMzM1MjI5fGFlcm9keW5hbWljcyBlbmdpbmVlciAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
-      "title": "Aerodynamics Engineer (all genders)",
-      "company": "væridion",
-      "location": "Munich HQ",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/aerodynamics-engineer-all-genders-munich-335229"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2tkc2Uvc2VuaW9yLXJhZGFyLXNpZ25hbC1wcm9jZXNzaW5nLWVuZ2luZWVyLWFsbC1nZW5kZXJzLWJlcmxpbi1tdW5pY2gtYmF2YXJpYS00OTYzMzZ8c2VuaW9yIHJhZGFyIHNpZ25hbCBwcm9jZXNzaW5nIGVuZ2luZWVyIChhbGwgZ2VuZGVycyl8c2tkc2U",
-      "title": "Senior Radar Signal Processing Engineer (All Genders)",
-      "company": "Skdse",
-      "location": "Berlin; Munich, Bavaria",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T06:55:19.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-berlin-munich-bavaria-496336"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYWxwaW5lZWFnbGUvY29tcHV0ZXItcmFkYXItc29mdHdhcmUtZW5naW5lZXItZm9yLWRyb25lLXN5c3RlbXMta2FybHNydWhlLWJhZGVuLXd1cnR0ZW1iZXJnLW11bmNoZW4tYmF2YXJpYS0xOTY1NzZ8Y29tcHV0ZXIgcmFkYXIgc29mdHdhcmUgZW5naW5lZXIgZm9yIGRyb25lIHN5c3RlbXMgKG0vdy9kKXxhbHBpbmVlYWdsZQ",
-      "title": "Computer Radar Software Engineer for Drone Systems (m/w/d)",
-      "company": "Alpineeagle",
-      "location": "Karlsruhe, Baden-Württemberg, München, Bavaria",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T06:55:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/computer-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196576"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcHJvamVjdC1xL3Byb2plY3QtbWFuYWdlci1tYXJpdGltZS1zaXR1YXRpb25hbC1hd2FyZW5lc3MtbXNhLWJlcmxpbi00MzU2MjF8cHJvamVjdCBtYW5hZ2VyIC0gbWFyaXRpbWUgc2l0dWF0aW9uYWwgYXdhcmVuZXNzIChtc2EpIChkL2YvbSl8cHJvamVjdCBx",
-      "title": "Project Manager - Maritime Situational Awareness (MSA) (d/f/m)",
-      "company": "Project Q",
-      "location": "Berlin-Mitte",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T06:40:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/project-q/project-manager-maritime-situational-awareness-msa-berlin-435621"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9zY2hvbGFycm9jay9zZW5pb3ItZGlyZWN0b3ItbWFya2V0LWFjY2Vzcy1lbWVhLXp1Zy0yMjM3MTR8c2VuaW9yIGRpcmVjdG9yLCBtYXJrZXQgYWNjZXNzIGVtZWF8c2Nob2xhcnJvY2s",
@@ -1618,19 +1540,6 @@
       "postedDate": "2026-12-21T21:28:31.000Z",
       "applyBy": null,
       "url": "https://boards.greenhouse.io/neuralink/jobs/8240989003?gh_jid=8240989003"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jZGRzLWFnL3JvYm90aWNzLWNhbGlicmF0aW9uLWVuZ2luZWVyLXp1cmljaC0yNTE0MDR8cm9ib3RpY3Mgc2Vuc29ycyBlbmdpbmVlcnxjZGRzIGFn",
-      "title": "Robotics Sensors Engineer",
-      "company": "CDDS AG",
-      "location": "Zürich",
-      "workModel": "On-site",
-      "opportunityType": "Contract",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-21T11:32:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404"
     },
     {
       "id": "bmV1cm9wYWNlIGNhcmVlcnN8aHR0cHM6Ly93d3cubmV1cm9wYWNlLmNvbS9hYm91dC1uZXVyb3BhY2UvbmV1cm9wYWNlLWNhcmVlcnMvP2doX2ppZD02MjkxMDkwMDA0fHRoZXJhcHkgY29uc3VsdGFudCAtIGNsZXZlbGFuZHxuZXVyb3BhY2U",
