@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:30:27.216Z",
+  "generatedAt": "2026-12-29T14:36:00.683Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,97 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9vbGl2ZXIvY2xpZW50LXNlcnZpY2UtZGlyZWN0b3ItYW1zdGVyZGFtLTMxMTczfGNsaWVudCBzZXJ2aWNlIGRpcmVjdG9yfG9saXZlcg",
+      "title": "Client Service Director",
+      "company": "OLIVER",
+      "location": "Amsterdam",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-29T12:55:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/oliver/client-service-director-amsterdam-31173"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9iZXlvbmR0cnVzdC92cC1zb2x1dGlvbnMtZW5naW5lZXJpbmctMTMyNDQwfHZwLCBzb2x1dGlvbnMgZW5naW5lZXJpbmd8YmV5b25kdHJ1c3Q",
+      "title": "VP, Solutions Engineering",
+      "company": "beyondtrust",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-29T12:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/beyondtrust/vp-solutions-engineering-132440"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL3N0YWZmLXBsYXRmb3JtLWVuZ2luZWVyLWxvbmRvbi0xNDUwNTV8c3RhZmYgcGxhdGZvcm0gZW5naW5lZXJ8aHlwZXJleHBvbmVudGlhbA",
+      "title": "Staff Platform Engineer",
+      "company": "hyperexponential",
+      "location": "London (hybrid)",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-29T12:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/staff-platform-engineer-london-145055"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aWRlL2hlYWQtb2YtcHJvZHVjdC1wYXlyb2xsLTExOTI1NnxoZWFkIG9mIHByb2R1Y3QsIHBheXJvbGx8dGlkZQ",
+      "title": "Head of Product, Payroll",
+      "company": "tide",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-29T09:55:20.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/head-of-product-payroll-119256"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9icmlkZ2VmdW5kL2RhdGEtc2NpZW50aXN0LWFtc3RlcmRhbS0xMDY0NTF8ZGF0YSBzY2llbnRpc3R8YnJpZGdlZnVuZA",
+      "title": "Data Scientist",
+      "company": "BridgeFund",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-29T09:31:33.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/bridgefund/data-scientist-amsterdam-106451"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9sZWZlYnZyZS1zZHUvc2FsZXMtZGV2ZWxvcG1lbnQtcmVwcmVzZW50YXRpdmUtdmVpbGlnaGVpZHNzb2Z0d2FyZS1kZW4taGFhZy01MzgxMHxzYWxlcyBkZXZlbG9wbWVudCByZXByZXNlbnRhdGl2ZSB8IHZlaWxpZ2hlaWRzc29mdHdhcmV8bGVmZWJ2cmUgc2R1",
+      "title": "Sales Development Representative | Veiligheidssoftware",
+      "company": "Lefebvre Sdu",
+      "location": "Den Haag, Zuid-Holland, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-29T09:31:31.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/lefebvre-sdu/sales-development-representative-veiligheidssoftware-den-haag-53810"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWFsY2hlbWlzdHJ5L2Fzc29jaWF0ZS1kaXJlY3Rvci1lYXJuZWQtbWVkaWEtMzc4NTZ8YXNzb2NpYXRlIGRpcmVjdG9yIChlYXJuZWQgbWVkaWEpfHJlYWxjaGVtaXN0cnk",
+      "title": "Associate Director (Earned Media)",
+      "company": "Realchemistry",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-29T03:55:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/associate-director-earned-media-37856"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2xlbWVudGluZS1tZWRpYS9yZWNydWl0aW5nLWFzc2lzdGVuei1taW5pam9iLW11bmljaC0yMjQ4Njd8cmVjcnVpdGluZyBhc3Npc3RlbnogKG0vdy9kKSAtIG1pbmlqb2J8Y2xlbWVudGluZSBtZWRpYQ",
       "title": "Recruiting Assistenz (m/w/d) - Minijob",
@@ -307,19 +398,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-navigation-engineer-all-genders-munich-bavaria-416655"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc29jaWFsc3dlZXRoZWFydHMvd29ya2luZy1zdHVkZW50LW9wZXJhdGlvbnMtY29sb2duZS0yNDQ3NjF8d29ya2luZyBzdHVkZW50IC0gb3BlcmF0aW9ucyAobS9mL2QpfHNvY2lhbHN3ZWV0aGVhcnRz",
-      "title": "Working Student - Operations (m/f/d)",
-      "company": "Socialsweethearts",
-      "location": "Cologne, Germany",
-      "workModel": "On-site",
-      "opportunityType": "Part-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-28T03:20:02.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/socialsweethearts/working-student-operations-cologne-244761"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9ha3VyOC9wcmljaW5nLWVuZ2luZS1wcm9kdWN0LW1hbmFnZXItcGFyaXMtNDcxMjl8cHJpY2luZyBlbmdpbmUgcHJvZHVjdCBtYW5hZ2VyfGFrdXI4",
       "title": "Pricing Engine Product Manager",
       "company": "Akur8",
@@ -461,6 +539,19 @@
       "postedDate": "2026-12-27T18:40:13.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2FuaXR5L3JlbW90ZS1zZW5pb3Itc29sdXRpb24tYXJjaGl0ZWN0LWdlcm1hbi1zcGVha2luZy00MzQ5MHxzZW5pb3Igc29sdXRpb24gYXJjaGl0ZWN0IChnZXJtYW4gc3BlYWtpbmcpfHNhbml0eQ",
+      "title": "Senior Solution Architect (German speaking)",
+      "company": "Sanity",
+      "location": "Remote in Germany",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-27T15:40:12.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/sanity/remote-senior-solution-architect-german-speaking-43490"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9iZW5jaG1hcmsvc29mdHdhcmUtZW5naW5lZXJpbmctbWFuYWdlci1hbG1lbG8tMjM0Njl8c29mdHdhcmUgZW5naW5lZXJpbmcgbWFuYWdlcnxiZW5jaG1hcms",
@@ -619,58 +710,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/fastned/chief-financial-officer-amsterdam-479450"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93dW5kZXJtYW50aG9tcHNvbi9vcHRpbWlzYXRpb24tcHJpbmNpcGFsLWxvbmRvbi0xNTk5NzZ8b3B0aW1pc2F0aW9uIHByaW5jaXBhbHx3dW5kZXJtYW50aG9tcHNvbg",
-      "title": "Optimisation Principal",
-      "company": "Wundermanthompson",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T12:55:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/optimisation-principal-london-159976"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy93dW5kZXJtYW50aG9tcHNvbi9lbnRlcnByaXNlLWFyY2hpdGVjdC1zYWxlc2ZvcmNlLW1hcmtldGluZy1jbG91ZC1sb25kb24tMTU0Njk4fGVudGVycHJpc2UgYXJjaGl0ZWN0IC0gc2FsZXNmb3JjZSBtYXJrZXRpbmcgY2xvdWR8d3VuZGVybWFudGhvbXBzb24",
-      "title": "Enterprise Architect - Salesforce Marketing Cloud",
-      "company": "Wundermanthompson",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T12:55:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/enterprise-architect-salesforce-marketing-cloud-london-154698"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb25kdWN0L2RlcGxveW1lbnQtc3RyYXRlZ2lzdC1zYXAtZXJwLXNwZWNpYWxpc3QtbG9uZG9uLTQ4OTQzOHxkZXBsb3ltZW50IHN0cmF0ZWdpc3QgLSBzYXAgJiBlcnAgc3BlY2lhbGlzdHxjb25kdWN0",
-      "title": "Deployment Strategist - SAP & ERP Specialist",
-      "company": "Conduct",
-      "location": "London, UK",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T12:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/conduct/deployment-strategist-sap-erp-specialist-london-489438"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zZmcyMC9zZW5pb3ItYWNjb3VudC1tYW5hZ2VyLW1hbmNoZXN0ZXItNjY5NTZ8c2VuaW9yIGFjY291bnQgbWFuYWdlcnxzZmcyMA",
-      "title": "Senior Account Manager",
-      "company": "Sfg20",
-      "location": "Manchester",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T12:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sfg20/senior-account-manager-manchester-66956"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9ncmFwZS1oZWFsdGgvaGVhZC1vZi1pbnN1cmFuY2Utc3VwcGx5LXp1cmljaC0zODkxNzZ8aGVhZCBvZiBpbnN1cmFuY2Ugc3VwcGx5fGdyYXBlIGhlYWx0aA",
       "title": "Head of Insurance Supply",
       "company": "Grape Health",
@@ -710,6 +749,19 @@
       "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843"
     },
     {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvZW5lcmd5LXN0cmF0ZWd5LXByb2N1cmVtZW50LXBhcmlzLTgxMDIxfGVuZXJneSBzdHJhdGVneSAmIHByb2N1cmVtZW50fG1pc3RyYWwuYWk",
+      "title": "Energy Strategy & Procurement",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T03:40:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/energy-strategy-procurement-paris-81021"
+    },
+    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdmFlcmlkaW9uL2hlYWQtb2YtcHJvcHVsc2lvbi1iYXR0ZXJ5LXN5c3RlbS1hbGwtZ2VuZGVycy1tdW5pY2gtMzQ5MTEwfGhlYWQgb2YgcHJvcHVsc2lvbiBiYXR0ZXJ5IHN5c3RlbSAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
       "title": "Head of Propulsion Battery System (all genders)",
       "company": "væridion",
@@ -721,6 +773,19 @@
       "postedDate": "2026-12-26T03:40:15.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/head-of-propulsion-battery-system-all-genders-munich-349110"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kYXRhaWt1L3JlbW90ZS1zci1kYXRhLXBsYXRmb3JtLWVuZ2luZWVyLTQ0MDMzOHxzciBkYXRhIHBsYXRmb3JtIGVuZ2luZWVyfGRhdGFpa3U",
+      "title": "Sr Data Platform Engineer",
+      "company": "dataiku",
+      "location": "Remote",
+      "workModel": "Remote",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-26T00:55:25.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbnRocm9waWMvbWFuYWdlci1mb3J3YXJkLWRlcGxveWVkLWVuZ2luZWVyaW5nLXBhcmlzLTQ4MDc1OHxtYW5hZ2VyLCBmb3J3YXJkIGRlcGxveWVkIGVuZ2luZWVyaW5nfGFudGhyb3BpYw",
@@ -760,19 +825,6 @@
       "postedDate": "2026-12-25T15:31:25.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/433/stage-social-media-redactie-september-2027-amsterdam-463391"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9hbWYtYmFrZXJ5LXN5c3RlbXMtYnYvc2VuaW9yLWNvbnRyb2xzLWVuZ2luZWVyLWdvcmluY2hlbS00MjE0OTZ8c2VuaW9yIGNvbnRyb2xzIGVuZ2luZWVyfGFtZiBiYWtlcnkgc3lzdGVtcyBiLnYu",
-      "title": "Senior Controls Engineer",
-      "company": "AMF Bakery Systems B.V.",
-      "location": "Gorinchem, Zuid-Holland, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T12:51:49.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-421496"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9zdHVkeXR1YmUvc2VuaW9yLXV4LWRlc2lnbmVyLWFtc3RlcmRhbS0yNTMzOXxzZW5pb3IgdXggZGVzaWduZXJ8c3R1ZHl0dWJl",
@@ -851,32 +903,6 @@
       "postedDate": "2026-12-25T06:55:16.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/anaplan/strategic-alliances-director-france-paris-481785"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy9zZW5pb3ItYXNzb2NpYXRlLXByaWNpbmctbWFya2V0LWFjY2Vzcy1saWZlLXNjaWVuY2VzLXByYWN0aWNlLW11bmljaC0xMDk0NzZ8c2VuaW9yIGFzc29jaWF0ZS9wcmljaW5nICYgbWFya2V0IGFjY2VzcyAobGlmZSBzY2llbmNlcyBwcmFjdGljZSkgKG0vdy9kKXxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
-      "title": "Senior Associate/Pricing & Market Access (Life Sciences practice) (m/w/d)",
-      "company": "charlesriverassociates",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T06:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/senior-associate-pricing-market-access-life-sciences-practice-munich-109476"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy9hc3NvY2lhdGUtcHJpbmNpcGFsLXByaWNpbmctbWFya2V0LWFjY2Vzcy1saWZlLXNjaWVuY2VzLXByYWN0aWNlLW11bmljaC0zNzEwNTh8YXNzb2NpYXRlIHByaW5jaXBhbC9wcmljaW5nICYgbWFya2V0IGFjY2VzcyAobGlmZSBzY2llbmNlcyBwcmFjdGljZSkgLSBtL3cvZHxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
-      "title": "Associate Principal/Pricing & Market Access (Life Sciences practice) - m/w/d",
-      "company": "charlesriverassociates",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T06:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/associate-principal-pricing-market-access-life-sciences-practice-munich-371058"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9jZXNpL3N0YWdlLWRlY2FyYm9uYXRpb24tZGVzLW1vYmlsaXRlcy1tb2RlbGlzYXRpb24tbXVsdGltb2RhbGUtZXQtc2ltdWxhdGlvbi1tdWx0aS1hZ2VudHMtcG91ci1sZS1kZXBsb2llbWVudC1kdW4tc2VydmljZS1kZS12ZWhpY3VsZXMtaW50ZXJtZWRpYWlyZXMtMTg3NDc3fHN0YWdlIDogZMOpY2FyYm9uYXRpb24gZGVzIG1vYmlsaXTDqXMgOiBtb2TDqWxpc2F0aW9uIG11bHRpbW9kYWxlIGV0IHNpbXVsYXRpb24gbXVsdGktYWdlbnRzIHBvdXIgbGUgZMOpcGxvaWVtZW50IGTigJl1biBzZXJ2aWNlIGRlIHbDqWhpY3VsZXMgaW50ZXJtw6lkaWFpcmVzIGzDqWdlcnMgKHZlbGkpIGVuIGF1dG9wYXJ0YWdlIGgvZnxjZXNp",
@@ -1514,45 +1540,6 @@
       "postedDate": "2026-12-23T09:31:23.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/433/stage-social-media-redactie-juli-2027-amsterdam-298541"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9zdGljaHRpbmctZ2d6LWluZ2Vlc3QvdmVycGxlZWdrdW5kaWdlLWluLW9wbGVpZGluZy10b3QtdmVycGxlZWdrdW5kaWctc3BlY2lhbGlzdC1nZ3otdmlvcy1yZWdpby1hbXN0ZXJkYW0tYW1zdGVsbGFuZC1lbi16dWlkLWtlbm5lbWVybGFuZC00NzcxMzB8dmVycGxlZWdrdW5kaWdlIGluIG9wbGVpZGluZyB0b3QgdmVycGxlZWdrdW5kaWcgc3BlY2lhbGlzdCBnZ3ogKHZpb3MpfHN0aWNodGluZyBnZ3ogaW5nZWVzdA",
-      "title": "Verpleegkundige in opleiding tot Verpleegkundig Specialist GGZ (VioS)",
-      "company": "Stichting GGZ inGeest",
-      "location": "Regio Amsterdam-Amstelland en Zuid-Kennemerland, Noord-Holland, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T06:31:36.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/stichting-ggz-ingeest/verpleegkundige-in-opleiding-tot-verpleegkundig-specialist-ggz-vios-regio-amsterdam-amstelland-en-zuid-kennemerland-477130"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9tYW5vbWV0cmljL3Nlbmlvci1maW5hbmNpYWwtY29udHJvbGxlci1kZW4taGFhZy02NzU0NHxzZW5pb3IgZmluYW5jaWFsIGNvbnRyb2xsZXJ8bWFub21ldHJpYw",
-      "title": "Senior Financial Controller",
-      "company": "Manometric",
-      "location": "Den Haag, Zuid-Holland, Netherlands",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T06:31:31.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/manometric/senior-financial-controller-den-haag-67544"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy92YW4tbW9zc2VsLWF1dG9tb3RpdmUtZ3JvdXAtbmV0aGVybGFuZHMtYnYvaXQtc3lzdGVtLWVuZ2luZWVyLWludGVybmF0aW9uYWwtd2FhbHdpamstNDg5NjU2fGl0IHN5c3RlbSBlbmdpbmVlciBpbnRlcm5hdGlvbmFsfHZhbiBtb3NzZWwgYXV0b21vdGl2ZSBncm91cCBuZXRoZXJsYW5kcyBiLnYu",
-      "title": "IT System Engineer International",
-      "company": "Van Mossel Automotive Group Netherlands B.V.",
-      "location": "Waalwijk, Noord-Brabant, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T03:31:51.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/van-mossel-automotive-group-netherlands-bv/it-system-engineer-international-waalwijk-489656"
     },
     {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjQwOTg5MDAzP2doX2ppZD04MjQwOTg5MDAzfGZpZWxkIGVuZ2luZWVyfG5ldXJhbGluaw",
