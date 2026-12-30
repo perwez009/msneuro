@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:01:22.056Z",
+  "generatedAt": "2026-12-30T13:42:37.072Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,123 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uZXdyZWxpYy9zZW5pb3Itc2FsZXMtbWFuYWdlci1ub3J0aGVybi1ldXJvcGUtYWNxdWlzaXRpb24tbG9uZG9uLTEyMzcyMnxzZW5pb3Igc2FsZXMgbWFuYWdlciAobm9ydGhlcm4gZXVyb3BlKSAtIGFjcXVpc2l0aW9ufG5ld3JlbGlj",
+      "title": "Senior Sales Manager (Northern Europe) - Acquisition",
+      "company": "newrelic",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T12:55:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/newrelic/senior-sales-manager-northern-europe-acquisition-london-123722"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jb2Rlci9zZW5pb3ItbWFuYWdlci1jdXN0b21lci1zdWNjZXNzLWVtZWEtYXBhYy11bml0ZWQta2luZ2RvbS00NzUxNjh8c2VuaW9yIG1hbmFnZXIsIGN1c3RvbWVyIHN1Y2Nlc3MgKGVtZWEgJiBhcGFjKXxjb2Rlcg",
+      "title": "Senior Manager, Customer Success (EMEA & APAC)",
+      "company": "Coder",
+      "location": "United Kingdom",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T12:40:11.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/coder/senior-manager-customer-success-emea-apac-united-kingdom-475168"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9oaWx0ZXJtYW5uLWxlYXNlLWJ2L2NyZWRpdC1yaXNrLWRhdGEtYW5hbHlzdC1ob29mZGRvcnAtMjU2MTQ4fGNyZWRpdCByaXNrIGRhdGEgYW5hbHlzdHxoaWx0ZXJtYW5uIGxlYXNlIGJ2",
+      "title": "Credit Risk Data Analyst",
+      "company": "Hiltermann Lease BV",
+      "location": "Hoofddorp, Noord-Holland, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T12:31:36.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/credit-risk-data-analyst-hoofddorp-256148"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9hbWYtYmFrZXJ5LXN5c3RlbXMtYnYvc2VuaW9yLWNvbnRyb2xzLWVuZ2luZWVyLWdvcmluY2hlbS0zNDEzNjN8c2VuaW9yIGNvbnRyb2xzIGVuZ2luZWVyfGFtZiBiYWtlcnkgc3lzdGVtcyBiLnYu",
+      "title": "Senior Controls Engineer",
+      "company": "AMF Bakery Systems B.V.",
+      "location": "Gorinchem, Zuid-Holland, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T12:31:35.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/amf-bakery-systems-bv/senior-controls-engineer-gorinchem-341363"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9ub3J0aHdhdmUtY3liZXItc2VjdXJpdHkvd2Vya3N0dWRlbnQtanVuaW9yLWZpbmFuY2llZWwtY29udHJvbGxlci11dHJlY2h0LTI2OTI4NXx3ZXJrc3R1ZGVudCBqdW5pb3IgZmluYW5jaWVlbCBjb250cm9sbGVyfG5vcnRod2F2ZSBjeWJlciBzZWN1cml0eQ",
+      "title": "Werkstudent Junior Financieel Controller",
+      "company": "Northwave Cyber Security",
+      "location": "Utrecht, Utrecht, Netherlands",
+      "workModel": "On-site",
+      "opportunityType": "Temporary",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T12:31:29.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/werkstudent-junior-financieel-controller-utrecht-269285"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdHdrL3Nlbmlvci1lbWJlZGRlZC1zb2Z0d2FyZS1lbmdpbmVlci13ZWRlbC0zODExMjl8c2VuaW9yIGVtYmVkZGVkIHNvZnR3YXJlIGVuZ2luZWVyfHR3aw",
+      "title": "Senior Embedded Software Engineer",
+      "company": "TWK",
+      "location": "Wedel",
+      "workModel": "On-site",
+      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T10:30:56.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/twk/senior-embedded-software-engineer-wedel-381129"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy90cmFuc2xpbmsvc2VuaW9yLXBhcnRuZXJzaGlwLW1hbmFnZXItcGF5bWVudHMtYW1lcnNmb29ydC0xNDc0MTB8c2VuaW9yIHBhcnRuZXJzaGlwIG1hbmFnZXIgcGF5bWVudHN8dHJhbnNsaW5r",
+      "title": "Senior Partnership Manager Payments",
+      "company": "Translink",
+      "location": "Amersfoort, Utrecht, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T09:51:57.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/translink/senior-partnership-manager-payments-amersfoort-147410"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yYWRpYW50L3JlbW90ZS1kYXRhLWNlbnRlci1zb2x1dGlvbnMtYXJjaGl0ZWN0LTQ5NTE3OXxkYXRhIGNlbnRlciBzb2x1dGlvbnMgYXJjaGl0ZWN0fHJhZGlhbnQ",
+      "title": "Data Center Solutions Architect",
+      "company": "Radiant",
+      "location": "United Kingdom - Remote *",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T06:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-data-center-solutions-architect-495179"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yYWRpYW50L3BsYXRmb3JtLXNpdGUtcmVsaWFiaWxpdHktZW5naW5lZXItZ2xvdWNlc3Rlci0xNTkxOTV8cGxhdGZvcm0gc2l0ZSByZWxpYWJpbGl0eSBlbmdpbmVlcnxyYWRpYW50",
+      "title": "Platform Site Reliability Engineer",
+      "company": "Radiant",
+      "location": "Gloucester",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T06:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/platform-site-reliability-engineer-gloucester-159195"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy90b210b20vc2VuaW9yLWFwcGxpZWQtc2NpZW50aXN0LWFtc3RlcmRhbS10aGUtbmV0aGVybGFuZHMtMTA5NjQzfHNlbmlvciBhcHBsaWVkIHNjaWVudGlzdHx0b210b20",
       "title": "Senior Applied Scientist",
@@ -32,32 +149,6 @@
       "postedDate": "2026-12-30T00:55:24.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/wppmedia/stagiair-social-project-management-studiom-amsterdam-425176"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9mb3JtMy9wcm9kdWN0LW1hbmFnZXItdWstZW1lcmdpbmctcGF5bWVudHMtNzI4NTZ8cHJvZHVjdCBtYW5hZ2VyIC0gdWsgZW1lcmdpbmcgcGF5bWVudHN8Zm9ybTM",
-      "title": "Product Manager - UK Emerging Payments",
-      "company": "Form3",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T21:55:30.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/form3/product-manager-uk-emerging-payments-72856"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9icmFpbnRydXN0L3NhbGVzLWRldmVsb3BtZW50LXJlcHJlc2VudGF0aXZlLWxvbmRvbi0zMDgzOTF8c2FsZXMgZGV2ZWxvcG1lbnQgcmVwcmVzZW50YXRpdmV8YnJhaW50cnVzdA",
-      "title": "Sales Development Representative",
-      "company": "Braintrust",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T21:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/braintrust/sales-development-representative-london-308391"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9ha3VyOC9wcm9kdWN0LWVuZ2luZWVyLXBhcmlzLTQzMTA4fHByb2R1Y3QgZW5naW5lZXJ8YWt1cjg",
@@ -110,19 +201,6 @@
       "postedDate": "2026-12-29T21:23:16.000Z",
       "applyBy": null,
       "url": "https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6307294004"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy92bWxlbnRlcnByaXNlc29sdXRpb25zL29wdGltaXNhdGlvbi1wcmluY2lwYWwtbG9uZG9uLTU5ODF8b3B0aW1pc2F0aW9uIHByaW5jaXBhbHx2bWxlbnRlcnByaXNlc29sdXRpb25z",
-      "title": "Optimisation Principal",
-      "company": "Vmlenterprisesolutions",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T18:55:38.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/vmlenterprisesolutions/optimisation-principal-london-5981"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9vbGl2ZXIvY2xpZW50LXNlcnZpY2UtZGlyZWN0b3ItYW1zdGVyZGFtLTIxOTMzOXxjbGllbnQgc2VydmljZSBkaXJlY3RvcnxvbGl2ZXI",
@@ -190,6 +268,19 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-phd-silicon-photonics-for-scalable-energy-efficient-ai-hardware-accelerators-ecully-289785"
     },
     {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jb3Byb2QvZW1iZWRkZWQtZmlybXdhcmUtZW5naW5lZXItcm9ib3RpY3MtZW1iZWRkZWQtc3lzdGVtcy1sYXVzYW5uZS0yOTQyOHxlbWJlZGRlZCBmaXJtd2FyZSBlbmdpbmVlciDigJMgcm9ib3RpY3MgJiBlbWJlZGRlZCBzeXN0ZW1zfGNvcHJvZA",
+      "title": "Embedded Firmware Engineer – Robotics & Embedded Systems",
+      "company": "Coprod",
+      "location": "Lausanne",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-29T15:40:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/embedded-firmware-engineer-robotics-embedded-systems-lausanne-29428"
+    },
+    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy96YWJsZS9hZG1pbi1zcGVjaWFsLW9wZXJhdGlvbnMtYWdlbnQtbG9uZG9uLTQyOTQ4MHxhZG1pbiAmIHNwZWNpYWwgb3BlcmF0aW9ucyBhZ2VudHx6YWJsZQ",
       "title": "Admin & Special Operations Agent",
       "company": "Zable",
@@ -214,19 +305,6 @@
       "postedDate": "2026-12-29T15:40:19.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/zable/fraud-disputes-manager-london-kent-370866"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jb3Byb2QvZW1iZWRkZWQtZmlybXdhcmUtZW5naW5lZXItcm9ib3RpY3MtZW1iZWRkZWQtc3lzdGVtcy1sYXVzYW5uZS0yOTQyOHxlbWJlZGRlZCBmaXJtd2FyZSBlbmdpbmVlciDigJMgcm9ib3RpY3MgJiBlbWJlZGRlZCBzeXN0ZW1zfGNvcHJvZA",
-      "title": "Embedded Firmware Engineer – Robotics & Embedded Systems",
-      "company": "Coprod",
-      "location": "Lausanne",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T15:40:19.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/embedded-firmware-engineer-robotics-embedded-systems-lausanne-29428"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wZXJtdXRpdmUvc2VuaW9yLXNlY3VyaXR5LWVuZ2luZWVyLWxvbmRvbi0zNjQzNzR8c2VuaW9yIHNlY3VyaXR5IGVuZ2luZWVyfHBlcm11dGl2ZQ",
@@ -357,32 +435,6 @@
       "postedDate": "2026-12-29T09:55:20.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/head-of-product-payroll-119256"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9icmlkZ2VmdW5kL2RhdGEtc2NpZW50aXN0LWFtc3RlcmRhbS0xMDY0NTF8ZGF0YSBzY2llbnRpc3R8YnJpZGdlZnVuZA",
-      "title": "Data Scientist",
-      "company": "BridgeFund",
-      "location": "Amsterdam, Noord-Holland, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T09:31:33.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/bridgefund/data-scientist-amsterdam-106451"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9sZWZlYnZyZS1zZHUvc2FsZXMtZGV2ZWxvcG1lbnQtcmVwcmVzZW50YXRpdmUtdmVpbGlnaGVpZHNzb2Z0d2FyZS1kZW4taGFhZy01MzgxMHxzYWxlcyBkZXZlbG9wbWVudCByZXByZXNlbnRhdGl2ZSB8IHZlaWxpZ2hlaWRzc29mdHdhcmV8bGVmZWJ2cmUgc2R1",
-      "title": "Sales Development Representative | Veiligheidssoftware",
-      "company": "Lefebvre Sdu",
-      "location": "Den Haag, Zuid-Holland, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T09:31:31.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/lefebvre-sdu/sales-development-representative-veiligheidssoftware-den-haag-53810"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWFsY2hlbWlzdHJ5L2Fzc29jaWF0ZS1kaXJlY3Rvci1lYXJuZWQtbWVkaWEtMzc4NTZ8YXNzb2NpYXRlIGRpcmVjdG9yIChlYXJuZWQgbWVkaWEpfHJlYWxjaGVtaXN0cnk",
@@ -723,32 +775,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/akur8/pricing-engine-product-manager-paris-47129"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tYXBib3gvc29mdHdhcmUtZGV2ZWxvcG1lbnQtZW5naW5lZXItaWlpLW1hcHMtYXBpLW1hcGJveC11ay0xODIzOTR8c29mdHdhcmUgZGV2ZWxvcG1lbnQgZW5naW5lZXIgaWlpLCBtYXBzIGFwaXxtYXBib3g",
-      "title": "Software Development Engineer III, Maps API",
-      "company": "Mapbox",
-      "location": "Mapbox UK",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-28T00:40:11.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mapbox/software-development-engineer-iii-maps-api-mapbox-uk-182394"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uc2NhbGVvcGVyYXRpb25zdWtsdGQvc2VuaW9yLW1hbmFnZXItaW5kaXJlY3QtcHJvY3VyZW1lbnQtNDcwNzM4fHNlbmlvciBtYW5hZ2VyLCBpbmRpcmVjdCBwcm9jdXJlbWVudHxuc2NhbGVvcGVyYXRpb25zdWtsdGQ",
-      "title": "Senior Manager, Indirect Procurement",
-      "company": "Nscaleoperationsukltd",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-27T21:55:34.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nscaleoperationsukltd/senior-manager-indirect-procurement-470738"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvenNjYWxlci9zZW5pb3Itc2FsZXMtZW5naW5lZXItZ2VybWFueS0xNTQzNDd8c2VuaW9yIHNhbGVzIGVuZ2luZWVyIC0gZ2VybWFueXx6c2NhbGVy",
       "title": "Senior Sales Engineer - Germany",
       "company": "zscaler",
@@ -840,19 +866,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/augustus/engineering-fellowship-berlin-15491"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uZXVwaG9uaWMvbWFjaGluZS1sZWFybmluZy1yZXNlYXJjaGVyLWxvbmRvbi0xNzA1MTd8bWFjaGluZSBsZWFybmluZyByZXNlYXJjaGVyfG5ldXBob25pYw",
-      "title": "Machine Learning Researcher",
-      "company": "Neuphonic",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-27T18:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2FuaXR5L3JlbW90ZS1zZW5pb3Itc29sdXRpb24tYXJjaGl0ZWN0LWdlcm1hbi1zcGVha2luZy00MzQ5MHxzZW5pb3Igc29sdXRpb24gYXJjaGl0ZWN0IChnZXJtYW4gc3BlYWtpbmcpfHNhbml0eQ",
       "title": "Senior Solution Architect (German speaking)",
       "company": "Sanity",
@@ -916,19 +929,6 @@
       "postedDate": "2026-12-27T06:55:15.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-paris-15914"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvY2hhcmxlc3JpdmVyYXNzb2NpYXRlcy8yMDI3LXBoZC1hYmQtZ3JhZHVhdGVzLXNlbmlvci1hc3NvY2lhdGUtYW50aXRydXN0LWNvbXBldGl0aW9uLWVjb25vbWljcy1ldXJvcGVhbi11bmlvbi1kdXNzZWxkb3JmLW11bmljaC0zOTY2ODF8KDIwMjcgcGhkL2FiZCBncmFkdWF0ZXMpIHNlbmlvciBhc3NvY2lhdGUgKGFudGl0cnVzdCAmIGNvbXBldGl0aW9uIGVjb25vbWljcykgLSBldXJvcGVhbiB1bmlvbnxjaGFybGVzcml2ZXJhc3NvY2lhdGVz",
-      "title": "(2027 PhD/ABD graduates) Senior Associate (Antitrust & Competition Economics) - European Union",
-      "company": "charlesriverassociates",
-      "location": "Dusseldorf; Munich",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-27T06:55:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/charlesriverassociates/2027-phd-abd-graduates-senior-associate-antitrust-competition-economics-european-union-dusseldorf-munich-396681"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9uZXVyYWxjb25jZXB0L2RpcmVjdG9yLW9mLXByb2R1Y3QtbWFya2V0aW5nLWxhdXNhbm5lLTY5NzA0fGRpcmVjdG9yIG9mIHByb2R1Y3QgbWFya2V0aW5nfG5ldXJhbGNvbmNlcHQ",
@@ -1191,45 +1191,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/software-project-manager-lead-delft-354446"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kb2N0b2xpYi9wcmluY2lwYWwtbWFjaGluZS1sZWFybmluZy1lbmdpbmVlci1jbGluaWNhbC1haS10ZWFtcy1sZXZhbGxvaXMtcGVycmV0LTQ0ODc3fHByaW5jaXBhbCBtYWNoaW5lIGxlYXJuaW5nIGVuZ2luZWVyIC0gY2xpbmljYWwgYWkgdGVhbXMgKHgvZi9tKXxkb2N0b2xpYg",
-      "title": "Principal Machine Learning Engineer - Clinical AI teams (x/f/m)",
-      "company": "Doctolib",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T18:40:10.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/principal-machine-learning-engineer-clinical-ai-teams-levallois-perret-44877"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9ldXJvcGVhbi1keW5hbWljcy9yZW1vdGUtcGxhdGZvcm0tZGV2b3BzLXNyZS1lbmdpbmVlci1wYXJpcy0zMjIwMDd8cGxhdGZvcm0gLyBkZXZvcHMgLyBzcmUgZW5naW5lZXJ8ZXVyb3BlYW4gZHluYW1pY3M",
-      "title": "Platform / DevOps / SRE Engineer",
-      "company": "European Dynamics",
-      "location": "Paris, France",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T17:20:04.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9ldXJvcGVhbi1keW5hbWljcy9yZW1vdGUtZGF0YS1lbmdpbmVlci1wYXJpcy02MDM2N3xkYXRhIGVuZ2luZWVyfGV1cm9wZWFuIGR5bmFtaWNz",
-      "title": "Data Engineer",
-      "company": "European Dynamics",
-      "location": "Paris, France",
-      "workModel": "Remote",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T17:20:04.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9laC1lbmVyZ3kvc2VuaW9yLXN0YWNrLXNjaWVudGlzdC1ueW9uLTQyNTQwMHxzZW5pb3Igc3RhY2sgc2NpZW50aXN0fGVoIGVuZXJneQ",
       "title": "Senior Stack Scientist",
       "company": "Eh Energy",
@@ -1464,19 +1425,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/polymechaniker-techniker-zurich-187271"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9jbGVhcmJhbmsvc2VuaW9yLXByb2R1Y3QtbWFuYWdlci1lbWJlZGRlZC1iYW5raW5nLWFtc3RlcmRhbS0zMDE1MjJ8c2VuaW9yIHByb2R1Y3QgbWFuYWdlciAtIGVtYmVkZGVkIGJhbmtpbmd8Y2xlYXJiYW5r",
-      "title": "Senior Product Manager - Embedded Banking",
-      "company": "Clearbank",
-      "location": "Amsterdam Office - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T15:40:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/clearbank/senior-product-manager-embedded-banking-amsterdam-301522"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9uZXVyYWxjb25jZXB0L2ZvcndhcmQtZGVwbG95ZWQtZW5naW5lZXItc3dpdHplcmxhbmQtbGF1c2FubmUtMzAzNTEwfGZvcndhcmQgZGVwbG95ZWQgZW5naW5lZXIgLSBzd2l0emVybGFuZHxuZXVyYWxjb25jZXB0",
       "title": "Forward Deployed Engineer - Switzerland",
       "company": "Neuralconcept",
@@ -1488,32 +1436,6 @@
       "postedDate": "2026-12-23T15:40:22.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/forward-deployed-engineer-switzerland-lausanne-303510"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9qdWEvYWNjb3VudC1leGVjdXRpdmUtenVyaWNoLTczNDg1fGFjY291bnQgZXhlY3V0aXZlfGp1YQ",
-      "title": "Account Executive",
-      "company": "Jua",
-      "location": "In office - Zürich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T12:40:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/jua/account-executive-zurich-73485"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy90aGUtc2hhcmluZy1ncm91cC9zZW5pb3ItcHJvZHVjdC1tYW5hZ2VyLXdlYnNpdGVzLWRpZ2l0YWwtbWFya2V0aW5nLWFtc3RlcmRhbS0zOTEwMTF8c2VuaW9yIHByb2R1Y3QgbWFuYWdlciwgd2Vic2l0ZXMgJiBkaWdpdGFsIG1hcmtldGluZ3x0aGUgc2hhcmluZyBncm91cA",
-      "title": "Senior Product Manager, Websites & Digital Marketing",
-      "company": "The Sharing Group",
-      "location": "Amsterdam, Noord-Holland, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-23T12:31:53.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/the-sharing-group/senior-product-manager-websites-digital-marketing-amsterdam-391011"
     },
     {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjQwOTg5MDAzP2doX2ppZD04MjQwOTg5MDAzfGZpZWxkIGVuZ2luZWVyfG5ldXJhbGluaw",
