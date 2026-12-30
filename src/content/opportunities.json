@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:07:38.401Z",
+  "generatedAt": "2026-12-30T05:01:22.056Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,32 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy90b210b20vc2VuaW9yLWFwcGxpZWQtc2NpZW50aXN0LWFtc3RlcmRhbS10aGUtbmV0aGVybGFuZHMtMTA5NjQzfHNlbmlvciBhcHBsaWVkIHNjaWVudGlzdHx0b210b20",
+      "title": "Senior Applied Scientist",
+      "company": "Tomtom",
+      "location": "Amsterdam, The Netherlands",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T03:07:58.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy93cHBtZWRpYS9zdGFnaWFpci1zb2NpYWwtcHJvamVjdC1tYW5hZ2VtZW50LXN0dWRpb20tYW1zdGVyZGFtLTQyNTE3NnxzdGFnaWFpciBzb2NpYWwgcHJvamVjdCBtYW5hZ2VtZW50IHN0dWRpb218d3BwbWVkaWE",
+      "title": "Stagiair Social project management StudioM",
+      "company": "wppmedia",
+      "location": "Amsterdam",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T00:55:24.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/wppmedia/stagiair-social-project-management-studiom-amsterdam-425176"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9mb3JtMy9wcm9kdWN0LW1hbmFnZXItdWstZW1lcmdpbmctcGF5bWVudHMtNzI4NTZ8cHJvZHVjdCBtYW5hZ2VyIC0gdWsgZW1lcmdpbmcgcGF5bWVudHN8Zm9ybTM",
       "title": "Product Manager - UK Emerging Payments",
@@ -944,32 +970,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/grape-health/head-of-insurance-supply-zurich-389176"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2VyZWFjdC1nbWJoL2RpcmVjdG9yLXNvbHV0aW9ucy1zdHV0dGdhcnQtNTMwM3xkaXJlY3RvciBzb2x1dGlvbnMgKG0vZi9kKXxzZXJlYWN0IGdtYmg",
-      "title": "Director Solutions (m/f/d)",
-      "company": "Sereact GmbH",
-      "location": "Stuttgart Schockenriedstr. 17",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T06:40:23.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-solutions-stuttgart-5303"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2tkc2Uvc2VuaW9yLXJhZGFyLXNpZ25hbC1wcm9jZXNzaW5nLWVuZ2luZWVyLWFsbC1nZW5kZXJzLW11bmljaC1iYXZhcmlhLTQxODQzfHNlbmlvciByYWRhciBzaWduYWwgcHJvY2Vzc2luZyBlbmdpbmVlciAoYWxsIGdlbmRlcnMpfHNrZHNl",
-      "title": "Senior Radar Signal Processing Engineer (All Genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T03:55:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvZW5lcmd5LXN0cmF0ZWd5LXByb2N1cmVtZW50LXBhcmlzLTgxMDIxfGVuZXJneSBzdHJhdGVneSAmIHByb2N1cmVtZW50fG1pc3RyYWwuYWk",
       "title": "Energy Strategy & Procurement",
       "company": "Mistral.ai",
@@ -1243,19 +1243,6 @@
       "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/senior-stack-scientist-nyon-425400"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9oY29tcGFueS9ncmFkdWF0aW9uLWludGVybnNoaXAtcmVzZWFyY2gtdGVhbS1tc2MtcGhkLXBhcmlzLTQyOTJ8Z3JhZHVhdGlvbiBpbnRlcm5zaGlwLCByZXNlYXJjaCB0ZWFtIChtc2MsIHBoZCl8aGNvbXBhbnk",
-      "title": "Graduation Internship, Research Team (MSc, PhD)",
-      "company": "Hcompany",
-      "location": "Hybrid Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/graduation-internship-research-team-msc-phd-paris-4292"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy92YWVyaWRpb24vc2VuaW9yLXByb3B1bHNpb24tZW5naW5lZXItZWxlY3RyaWMtZW5naW5lLWFsbC1nZW5kZXJzLWRlbGZ0LTQzNTY0MHxzZW5pb3IgcHJvcHVsc2lvbiBlbmdpbmVlciAtIGVsZWN0cmljIGVuZ2luZSAoYWxsIGdlbmRlcnMpfHbDpnJpZGlvbg",
       "title": "Senior Propulsion Engineer - Electric Engine (all genders)",
       "company": "væridion",
@@ -1267,19 +1254,6 @@
       "postedDate": "2026-12-24T09:40:15.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/vaeridion/senior-propulsion-engineer-electric-engine-all-genders-delft-435640"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9taXN0cmFsYWkvcmVzZWFyY2gtZW5naW5lZXItZm9yZ2UtcGFyaXMtMTI0NTh8cmVzZWFyY2ggZW5naW5lZXIsIGZvcmdlfG1pc3RyYWwuYWk",
-      "title": "Research Engineer, Forge",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T09:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-forge-paris-12458"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9zY2hvbGFycm9jay9zZW5pb3ItZGlyZWN0b3ItbWFya2V0LWFjY2Vzcy1lbWVhLXp1Zy0yMjM3MTR8c2VuaW9yIGRpcmVjdG9yLCBtYXJrZXQgYWNjZXNzIGVtZWF8c2Nob2xhcnJvY2s",
