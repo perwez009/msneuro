@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:17:54.206Z",
+  "generatedAt": "2026-12-31T05:05:17.881Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,84 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9haXJibmIvZW5naW5lZXJpbmctbWFuYWdlci1ndWVzdC1ob3N0LWxvbmRvbi0yMzg1MjB8ZW5naW5lZXJpbmcgbWFuYWdlciwgZ3Vlc3QgJiBob3N0fGFpcmJuYg",
+      "title": "Engineering Manager, Guest & Host",
+      "company": "airbnb",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-31T03:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airbnb/engineering-manager-guest-host-london-238520"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvbWF0Y2htYXRjaC9mb3VuZGluZy1yb2JvdGljcy1lbmdpbmVlci1uYXZpZ2F0aW9uLWF1dG9ub215LW11bmljaC0yMDU3Njd8Zm91bmRpbmcgcm9ib3RpY3MgZW5naW5lZXIgbmF2aWdhdGlvbiAmIGF1dG9ub215fG1hdGNobWF0Y2g",
+      "title": "Founding Robotics Engineer Navigation & Autonomy",
+      "company": "Matchmatch",
+      "location": "Munich",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-31T03:40:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/founding-robotics-engineer-navigation-autonomy-munich-205767"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tZWdhcG9ydC9uZXR3b3JrLWF1dG9tYXRpb24tZW5naW5lZXItZXUtdW5pdGVkLWtpbmdkb20tNjExNzR8bmV0d29yayBhdXRvbWF0aW9uIGVuZ2luZWVyIChldSl8bWVnYXBvcnQ",
+      "title": "Network Automation Engineer (EU)",
+      "company": "Megaport",
+      "location": "United Kingdom",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-31T03:07:23.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/megaport/network-automation-engineer-eu-united-kingdom-61174"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9tZWdhcG9ydC9hY2NvdW50LW1hbmFnZXItZnJhbmNlLTI3MjMzN3xhY2NvdW50IG1hbmFnZXJ8bWVnYXBvcnQ",
+      "title": "Account Manager",
+      "company": "Megaport",
+      "location": "France",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-31T03:07:22.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/megaport/account-manager-france-272337"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYXJ0ZW1pcy9yZW1vdGUtZmllbGQtbWFya2V0aW5nLW1hbmFnZXItNDk1MzE5fGZpZWxkIG1hcmtldGluZyBtYW5hZ2VyfGFydGVtaXM",
+      "title": "Field Marketing Manager",
+      "company": "Artemis",
+      "location": "Remote",
+      "workModel": "Remote",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-31T00:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-field-marketing-manager-495319"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYXJ0ZW1pcy9yZW1vdGUtdnAtb2YtZ2xvYmFsLWNoYW5uZWxzLTM3NTYyMnx2cCBvZiBnbG9iYWwgY2hhbm5lbHN8YXJ0ZW1pcw",
+      "title": "VP of Global Channels",
+      "company": "Artemis",
+      "location": "Remote",
+      "workModel": "Remote",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-31T00:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-vp-of-global-channels-375622"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9xdWFudHdhcmUvYnJhbmQtY29udGVudC1tYW5hZ2VyLWRlbGZ0LTQ2NDE1NnxicmFuZCAmIGNvbnRlbnQgbWFuYWdlcnxxdWFudHdhcmU",
       "title": "Brand & Content Manager",
@@ -866,32 +944,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/arthur/robotics-research-engineer-london-375581"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90cnVlbGF5ZXIvc2VuaW9yLXNlY3VyaXR5LWVuZ2luZWVyLWxvbmRvbi0zOTkwOHxzZW5pb3Igc2VjdXJpdHkgZW5naW5lZXJ8dHJ1ZWxheWVy",
-      "title": "Senior Security Engineer",
-      "company": "Truelayer",
-      "location": "United Kingdom",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T15:40:18.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/truelayer/senior-security-engineer-london-39908"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oaWdodG91Y2gtaW5jL2V4ZWN1dGl2ZS1hc3Npc3RhbnQtZW1lYS1sb25kb24tMTk1ODU0fGV4ZWN1dGl2ZSBhc3Npc3RhbnQsIGVtZWF8aGlnaHRvdWNoIGluYw",
-      "title": "Executive Assistant, EMEA",
-      "company": "Hightouch Inc",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T15:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hightouch-inc/executive-assistant-emea-london-195854"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9vbGl2ZXIvY2xpZW50LXNlcnZpY2UtZGlyZWN0b3ItYW1zdGVyZGFtLTMxMTczfGNsaWVudCBzZXJ2aWNlIGRpcmVjdG9yfG9saXZlcg",
       "title": "Client Service Director",
       "company": "OLIVER",
@@ -903,32 +955,6 @@
       "postedDate": "2026-12-29T12:55:19.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/oliver/client-service-director-amsterdam-31173"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9iZXlvbmR0cnVzdC92cC1zb2x1dGlvbnMtZW5naW5lZXJpbmctMTMyNDQwfHZwLCBzb2x1dGlvbnMgZW5naW5lZXJpbmd8YmV5b25kdHJ1c3Q",
-      "title": "VP, Solutions Engineering",
-      "company": "beyondtrust",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T12:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/beyondtrust/vp-solutions-engineering-132440"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL3N0YWZmLXBsYXRmb3JtLWVuZ2luZWVyLWxvbmRvbi0xNDUwNTV8c3RhZmYgcGxhdGZvcm0gZW5naW5lZXJ8aHlwZXJleHBvbmVudGlhbA",
-      "title": "Staff Platform Engineer",
-      "company": "hyperexponential",
-      "location": "London (hybrid)",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T12:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/staff-platform-engineer-london-145055"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9icmlkZ2VmdW5kL2RhdGEtc2NpZW50aXN0LWFtc3RlcmRhbS0xMDY0NTF8ZGF0YSBzY2llbnRpc3R8YnJpZGdlZnVuZA",
@@ -1152,45 +1178,6 @@
       "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-internship-masters-or-phd-paris-454966"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYXVndXN0dXMvc2VjdXJpdHktZW5naW5lZXItYmVybGluLTE0ODg3MXxzZWN1cml0eSBlbmdpbmVlcnxhdWd1c3R1cw",
-      "title": "Security Engineer",
-      "company": "Augustus",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-27T18:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/augustus/security-engineer-berlin-148871"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYXVndXN0dXMvZW5naW5lZXJpbmctZmVsbG93c2hpcC1iZXJsaW4tMTU0OTF8ZW5naW5lZXJpbmcgZmVsbG93c2hpcHxhdWd1c3R1cw",
-      "title": "Engineering Fellowship",
-      "company": "Augustus",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-27T18:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/augustus/engineering-fellowship-berlin-15491"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvc2FuaXR5L3JlbW90ZS1zZW5pb3Itc29sdXRpb24tYXJjaGl0ZWN0LWdlcm1hbi1zcGVha2luZy00MzQ5MHxzZW5pb3Igc29sdXRpb24gYXJjaGl0ZWN0IChnZXJtYW4gc3BlYWtpbmcpfHNhbml0eQ",
-      "title": "Senior Solution Architect (German speaking)",
-      "company": "Sanity",
-      "location": "Remote in Germany",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-27T15:40:12.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/sanity/remote-senior-solution-architect-german-speaking-43490"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9iZW5jaG1hcmsvc29mdHdhcmUtZW5naW5lZXJpbmctbWFuYWdlci1hbG1lbG8tMjM0Njl8c29mdHdhcmUgZW5naW5lZXJpbmcgbWFuYWdlcnxiZW5jaG1hcms",
       "title": "Software Engineering Manager",
       "company": "Benchmark",
@@ -1347,71 +1334,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9vcmFrbC1vbmNvbG9neS9oZWFkLW9mLXZwLWJpb2xvZ3ktcGFyaXMtNDg5MzR8aGVhZCBvZiAvIHZwIGJpb2xvZ3l8b3Jha2wgb25jb2xvZ3k",
-      "title": "Head of / VP Biology",
-      "company": "Orakl Oncology",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T12:40:26.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/orakl-oncology/head-of-vp-biology-paris-48934"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9zaWduYWwtcHJvY2Vzc2luZy1lbmdpbmVlci1yZi1wcm9jZXNzaW5nLWFuYWx5dGljcy9wcm9kdWN0LW1hbmFnZXItcGFyaXMtNjMwOTZ8cHJvZHVjdCBtYW5hZ2VyfHNpZ25hbCBwcm9jZXNzaW5nIGVuZ2luZWVyIChyZiBwcm9jZXNzaW5nICYgYW5hbHl0aWNzKQ",
-      "title": "Product Manager",
-      "company": "Signal Processing Engineer (RF Processing & Analytics)",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T12:40:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/product-manager-paris-63096"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9vd2tpbi9zZW5pb3Itc2NpZW50aXN0LWJpb21lZGljYWwtay1zb2x1dGlvbnMtcGxhdGZvcm0tb25jb2xvZ3ktcGFyaXMtMzIxOTUxfHNlbmlvciBzY2llbnRpc3QsIGJpb21lZGljYWwgKGsgc29sdXRpb25zICYgcGxhdGZvcm0pIOKAkyBvbmNvbG9neXxvd2tpbg",
-      "title": "Senior Scientist, Biomedical (K Solutions & Platform) – Oncology",
-      "company": "Owkin",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T12:40:20.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/owkin/senior-scientist-biomedical-k-solutions-platform-oncology-paris-321951"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9lY29sZS1uYXRpb25hbGUtc3VwZXJpZXVyZS1kZS10ZWNobmlxdWVzLWF2YW5jZWVzL3Jlc3BvbnNhYmxlLXNjaWVudGlmaXF1ZS1ldC10ZWNobmlxdWUtcG91ci1sZS1wcm9qZXQtZXVyb3BlZW4tYW1yaXQtYnJlc3QtMTYzMjc5fHJlc3BvbnNhYmxlIHNjaWVudGlmaXF1ZSBldCB0ZWNobmlxdWUgcG91ciBsZSBwcm9qZXQgZXVyb3DDqWVuIGFtcml0fGVjb2xlIG5hdGlvbmFsZSBzdXBlcmlldXJlIGRlIHRlY2huaXF1ZXMgYXZhbmNlZXM",
-      "title": "Responsable Scientifique et Technique pour le projet européen AMRIT",
-      "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES",
-      "location": "Brest, Bretagne, France",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T09:31:55.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/responsable-scientifique-et-technique-pour-le-projet-europeen-amrit-brest-163279"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9hbmFwbGFuL3N0cmF0ZWdpYy1hbGxpYW5jZXMtZGlyZWN0b3ItZnJhbmNlLXBhcmlzLTQ4MTc4NXxzdHJhdGVnaWMgYWxsaWFuY2VzIGRpcmVjdG9yLCBmcmFuY2V8YW5hcGxhbg",
-      "title": "Strategic Alliances Director, France",
-      "company": "Anaplan",
-      "location": "Paris",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T06:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.fr/jobs/companies/anaplan/strategic-alliances-director-france-paris-481785"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9vcHRvdHVuZS9yZC1tYXRlcmlhbHMtZW5naW5lZXItZGlldGlrb24tenVyaWNoLTE5MzQyMXxyJmQgbWF0ZXJpYWxzIGVuZ2luZWVyfG9wdG90dW5l",
       "title": "R&D Materials Engineer",
       "company": "Optotune",
@@ -1555,45 +1477,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/insify/founding-sales-lead-amsterdam-427641"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9wcnVkZW50aWEtc2NpZW5jZXMvc2NpZW50aWZpYy1kaXJlY3Rvci1iYXNlbC0xMTAyMjZ8c2NpZW50aWZpYyBkaXJlY3RvcnxwcnVkZW50aWEgc2NpZW5jZXM",
-      "title": "Scientific Director",
-      "company": "Prudentia Sciences",
-      "location": "Basel, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T03:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/prudentia-sciences/scientific-director-basel-110226"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9wcnVkZW50aWEtc2NpZW5jZXMvZGlyZWN0b3ItY3VzdG9tZXItc3VjY2Vzcy1iYXNlbC0yNTQ1ODB8ZGlyZWN0b3IsIGN1c3RvbWVyIHN1Y2Nlc3N8cHJ1ZGVudGlhIHNjaWVuY2Vz",
-      "title": "Director, Customer Success",
-      "company": "Prudentia Sciences",
-      "location": "Basel, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T03:40:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/prudentia-sciences/director-customer-success-basel-254580"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9zdW5yb2NrLWludmVzdG1lbnRzLWJ2L3dvcmtpbmctc3R1ZGVudC1lbnRlcnByaXNlLXJpc2stbWFuYWdlbWVudC1hbXN0ZXJkYW0tNDgwMDA2fHdvcmtpbmcgc3R1ZGVudCBlbnRlcnByaXNlIHJpc2sgbWFuYWdlbWVudHxzdW5yb2NrIGludmVzdG1lbnRzIGIudi4",
-      "title": "Working Student Enterprise Risk Management",
-      "company": "Sunrock Investments B.V.",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T03:31:38.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/sunrock-investments-bv/working-student-enterprise-risk-management-amsterdam-480006"
-    },
-    {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjQyODA2MDAzP2doX2ppZD04MjQyODA2MDAzfG1lY2hhbmljYWwgZW5naW5lZXIsIHBhdGhmaW5kaW5nfG5ldXJhbGluaw",
       "title": "Mechanical Engineer, Pathfinding",
       "company": "Neuralink",
@@ -1605,45 +1488,6 @@
       "postedDate": "2026-12-24T00:38:00.000Z",
       "applyBy": null,
       "url": "https://boards.greenhouse.io/neuralink/jobs/8242806003?gh_jid=8242806003"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9teS1qZXdlbGxlcnkvc2VuaW9yLWZpbmFuY2lhbC1vcGVyYXRpb25zLXNwZWNpYWxpc3Qtcy1oZXJ0b2dlbmJvc2NoLTQ1MzA2OXxzZW5pb3IgZmluYW5jaWFsIG9wZXJhdGlvbnMgc3BlY2lhbGlzdHxteSBqZXdlbGxlcnk",
-      "title": "Senior Financial Operations Specialist",
-      "company": "My Jewellery",
-      "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T00:31:28.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/senior-financial-operations-specialist-s-hertogenbosch-453069"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9teS1qZXdlbGxlcnkvc2VuaW9yLWZpbmFuY2lhbC1hY2NvdW50YW50LXMtaGVydG9nZW5ib3NjaC0xODE0Mjl8c2VuaW9yIGZpbmFuY2lhbCBhY2NvdW50YW50fG15IGpld2VsbGVyeQ",
-      "title": "Senior Financial Accountant",
-      "company": "My Jewellery",
-      "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T00:31:28.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/senior-financial-accountant-s-hertogenbosch-181429"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9jYWxsaXN0YS1ncm91cC1hZy9zZW5pb3ItaWN0LXNlY3VyaXR5LXNwZXppYWxpc3QtZGxwLXp1cmljaC0xODYxNjB8c2VuaW9yIGljdCBzZWN1cml0eSBzcGV6aWFsaXN0IGRscHxjYWxsaXN0YSBncm91cCBhZw",
-      "title": "Senior ICT Security Spezialist DLP",
-      "company": "Callista Group AG",
-      "location": "Zürich, Zürich, Switzerland",
-      "workModel": "On-site",
-      "opportunityType": "Experienced, freelance",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-24T00:31:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-ict-security-spezialist-dlp-zurich-186160"
     },
     {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjQwOTg5MDAzP2doX2ppZD04MjQwOTg5MDAzfGZpZWxkIGVuZ2luZWVyfG5ldXJhbGluaw",
