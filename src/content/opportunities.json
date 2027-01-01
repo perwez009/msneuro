@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:11:04.253Z",
+  "generatedAt": "2027-01-01T05:29:19.047Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,58 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tYXAvc2VuaW9yLWRhdGEtaW5zaWdodHMtY29uc3VsdGFudC1sb25kb24tMzE4MzU2fHNlbmlvciBkYXRhIGluc2lnaHRzIGNvbnN1bHRhbnR8bWFw",
+      "title": "Senior Data Insights Consultant",
+      "company": "Map",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T03:55:28.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-data-insights-consultant-london-318356"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tYXAvZGlyZWN0b3ItdGVjaC1zb2x1dGlvbi1jb25zdWx0aW5nLWFkb2JlLWxvbmRvbi00OTk5Mjd8ZGlyZWN0b3IsIHRlY2ggc29sdXRpb24gY29uc3VsdGluZyAoYWRvYmUpfG1hcA",
+      "title": "Director, Tech Solution Consulting (Adobe)",
+      "company": "Map",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T03:55:28.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/map/director-tech-solution-consulting-adobe-london-499927"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy91cHZlc3Qvc2lwcC1hZG1pbmlzdHJhdG9yLWxvbmRvbi0zMTkzNHxzaXBwIGFkbWluaXN0cmF0b3IgKGYvbS9kKXx1cHZlc3Q",
+      "title": "SIPP Administrator (f/m/d)",
+      "company": "Upvest",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T03:40:13.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/upvest/sipp-administrator-london-31934"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9zZWNjbC9qdW5pb3ItaXQtc3VwcG9ydC1hbmFseXN0LWVkaW5idXJnaC0zODA0NTR8anVuaW9yIGl0IHN1cHBvcnQgYW5hbHlzdHxzZWNjbA",
+      "title": "Junior IT support analyst",
+      "company": "Seccl",
+      "location": "Edinburgh",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T00:40:12.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/junior-it-support-analyst-edinburgh-380454"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9lbGVjdHJhYWVyby9zZW5pb3ItYWlyc3BhY2UtZW5naW5lZXItb2x0ZW4tc29sb3RodXJuLTQwNDE0N3xzZW5pb3IgYWlyc3BhY2UgZW5naW5lZXJ8ZWxlY3RyYWFlcm8",
       "title": "Senior Airspace Engineer",
@@ -177,19 +229,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/netholabs/neuroscientist-brighton-133886"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvZG9jdG9saWIvcHJpbmNpcGFsLW1hY2hpbmUtbGVhcm5pbmctZW5naW5lZXItYXBwbGllZC1haS1sbG1zLWJlcmxpbi0yNTQ2Mzh8cHJpbmNpcGFsIG1hY2hpbmUgbGVhcm5pbmcgZW5naW5lZXIgLSBhcHBsaWVkIGFpICYgbGxtcyAoeC9mL20pfGRvY3RvbGli",
-      "title": "Principal Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
-      "company": "Doctolib",
-      "location": "Berlin",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-31T18:40:13.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/principal-machine-learning-engineer-applied-ai-llms-berlin-254638"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9kb2N0b2xpYi9zZW5pb3ItYWdlbnRzLXBsYXRmb3JtLWVuZ2luZWVyLWxldmFsbG9pcy1wZXJyZXQtMjk1MzM1fHNlbmlvciBhZ2VudHMgcGxhdGZvcm0gZW5naW5lZXIgKHgvZi9tKXxkb2N0b2xpYg",
       "title": "Senior Agents Platform Engineer (x/f/m)",
       "company": "Doctolib",
@@ -227,6 +266,19 @@
       "postedDate": "2026-12-31T18:40:13.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-machine-learning-engineer-applied-ai-llms-levallois-perret-133050"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvZG9jdG9saWIvcHJpbmNpcGFsLW1hY2hpbmUtbGVhcm5pbmctZW5naW5lZXItYXBwbGllZC1haS1sbG1zLWJlcmxpbi0yNTQ2Mzh8cHJpbmNpcGFsIG1hY2hpbmUgbGVhcm5pbmcgZW5naW5lZXIgLSBhcHBsaWVkIGFpICYgbGxtcyAoeC9mL20pfGRvY3RvbGli",
+      "title": "Principal Machine Learning Engineer - Applied AI & LLMs (x/f/m)",
+      "company": "Doctolib",
+      "location": "Berlin",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-31T18:40:13.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/principal-machine-learning-engineer-applied-ai-llms-berlin-254638"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9oaWx0ZXJtYW5uLWxlYXNlLWJ2L3Nlbmlvci1tZWRld2Vya2VyLXNlcnZpY2VzLWNvbGxlY3Rpb25zLWhvb2ZkZG9ycC0zNzg2MDV8c2VuaW9yIG1lZGV3ZXJrZXIgc2VydmljZXMgJiBjb2xsZWN0aW9uc3xoaWx0ZXJtYW5uIGxlYXNlIGJ2",
@@ -786,136 +838,6 @@
       "postedDate": "2026-12-30T20:20:22.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/excelya/data-scientist-graph-machine-learning-h-f-saclay-201815"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jYXVzYWx5L3N0cmF0ZWd5LXNvbHV0aW9ucy1sZWFkLWxvbmRvbi0yMjIyOTR8c3RyYXRlZ3kgJiBzb2x1dGlvbnMgbGVhZHxjYXVzYWx5",
-      "title": "Strategy & Solutions Lead",
-      "company": "Causaly",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/causaly/strategy-solutions-lead-london-222294"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jYXVzYWx5L21hbmFnZXItZGVtYW5kLWdlbmVyYXRpb24tbG9uZG9uLTM1NjYwN3xtYW5hZ2VyLCBkZW1hbmQgZ2VuZXJhdGlvbnxjYXVzYWx5",
-      "title": "Manager, Demand Generation",
-      "company": "Causaly",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/causaly/manager-demand-generation-london-356607"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jYXVzYWx5L2RpcmVjdG9yLW9mLXBlb3BsZS1sb25kb24tMTUxNTg2fGRpcmVjdG9yIG9mIHBlb3BsZXxjYXVzYWx5",
-      "title": "Director of People",
-      "company": "Causaly",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/causaly/director-of-people-london-151586"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWxheS9wcmluY2lwYWwtZWNvbm9taXN0LWxvbmRvbi0zNDg4OTV8cHJpbmNpcGFsIGVjb25vbWlzdHxyZWxheQ",
-      "title": "Principal Economist",
-      "company": "Relay",
-      "location": "London - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/principal-economist-london-348895"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWxheS9vcHRpbWlzYXRpb24tZW5naW5lZXItcm91dGluZy1zY2hlZHVsaW5nLWxvbmRvbi03NzAxN3xvcHRpbWlzYXRpb24gZW5naW5lZXIsIHJvdXRpbmcgJiBzY2hlZHVsaW5nfHJlbGF5",
-      "title": "Optimisation Engineer, Routing & Scheduling",
-      "company": "Relay",
-      "location": "London - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/optimisation-engineer-routing-scheduling-london-77017"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWxheS9zdGFmZi1hcHBsaWVkLXNjaWVudGlzdC1vcHRpbWlzYXRpb24tbG9uZG9uLTQ3ODAwOHxzdGFmZiBhcHBsaWVkIHNjaWVudGlzdCwgb3B0aW1pc2F0aW9ufHJlbGF5",
-      "title": "Staff Applied Scientist, Optimisation",
-      "company": "Relay",
-      "location": "London - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/staff-applied-scientist-optimisation-london-478008"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWxheS9yZXNlYXJjaC1zY2llbnRpc3QtY2F1c2FsLWluZmVyZW5jZS1sb25kb24tMjY5Njd8cmVzZWFyY2ggc2NpZW50aXN0LCBjYXVzYWwgaW5mZXJlbmNlfHJlbGF5",
-      "title": "Research Scientist, Causal Inference",
-      "company": "Relay",
-      "location": "London - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/research-scientist-causal-inference-london-26967"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWxheS9zdGFmZi1hcHBsaWVkLXNjaWVudGlzdC1jYXVzYWwtaW5mZXJlbmNlLWxvbmRvbi00NjA0MnxzdGFmZiBhcHBsaWVkIHNjaWVudGlzdCwgY2F1c2FsIGluZmVyZW5jZXxyZWxheQ",
-      "title": "Staff Applied Scientist, Causal Inference",
-      "company": "Relay",
-      "location": "London - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/staff-applied-scientist-causal-inference-london-46042"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWxheS9zdGFmZi1tYWNoaW5lLWxlYXJuaW5nLXNjaWVudGlzdC1yZWNvbW1lbmRlci1zeXN0ZW1zLWxvbmRvbi0yOTE1NTF8c3RhZmYgbWFjaGluZSBsZWFybmluZyBzY2llbnRpc3QsIHJlY29tbWVuZGVyIHN5c3RlbXN8cmVsYXk",
-      "title": "Staff Machine Learning Scientist, Recommender Systems",
-      "company": "Relay",
-      "location": "London - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/staff-machine-learning-scientist-recommender-systems-london-291551"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWxheS9wcmluY2lwYWwtbWFjaGluZS1sZWFybmluZy1zY2llbnRpc3QtcmVjb21tZW5kZXItc3lzdGVtcy1sb25kb24tMzUxMzE5fHByaW5jaXBhbCBtYWNoaW5lIGxlYXJuaW5nIHNjaWVudGlzdCwgcmVjb21tZW5kZXIgc3lzdGVtc3xyZWxheQ",
-      "title": "Principal Machine Learning Scientist, Recommender Systems",
-      "company": "Relay",
-      "location": "London - Hybrid",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relay/principal-machine-learning-scientist-recommender-systems-london-351319"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9uZXVyYWxjb25jZXB0L2ZvcndhcmQtZGVwbG95ZWQtYWktZW5naW5lZXItZnJhbmNlLXBhcmlzLTQ1OTgyM3xmb3J3YXJkIGRlcGxveWVkIGFpIGVuZ2luZWVyIC0gZnJhbmNlfG5ldXJhbGNvbmNlcHQ",
@@ -1501,45 +1423,6 @@
       "postedDate": "2026-12-25T12:51:49.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9vcHRvdHVuZS9yZC1tYXRlcmlhbHMtZW5naW5lZXItZGlldGlrb24tenVyaWNoLTE5MzQyMXxyJmQgbWF0ZXJpYWxzIGVuZ2luZWVyfG9wdG90dW5l",
-      "title": "R&D Materials Engineer",
-      "company": "Optotune",
-      "location": "Dietikon, Zurich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T03:07:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/optotune/rd-materials-engineer-dietikon-zurich-193421"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9vcHRvdHVuZS9yZC1kZXZlbG9wbWVudC1lbmdpbmVlci1kaWV0aWtvbi16dXJpY2gtMTA2NDYyfHImZCBkZXZlbG9wbWVudCBlbmdpbmVlcnxvcHRvdHVuZQ",
-      "title": "R&D Development Engineer",
-      "company": "Optotune",
-      "location": "Dietikon, Zurich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T03:07:24.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/optotune/rd-development-engineer-dietikon-zurich-106462"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9hZGVzc28tbmV0aGVybGFuZHMvZGF0YS1haS1nb3Zlcm5hbmNlLWNvbnN1bHRhbnQtdXRyZWNodC01OTY5OHxkYXRhICYgYWkgZ292ZXJuYW5jZSBjb25zdWx0YW50fGFkZXNzbyBuZXRoZXJsYW5kcw",
-      "title": "Data & AI Governance Consultant",
-      "company": "adesso Netherlands",
-      "location": "Utrecht, Utrecht, Nederland",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T00:31:38.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/data-ai-governance-consultant-utrecht-59698"
     },
     {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjQyODA2MDAzP2doX2ppZD04MjQyODA2MDAzfG1lY2hhbmljYWwgZW5naW5lZXIsIHBhdGhmaW5kaW5nfG5ldXJhbGluaw",
