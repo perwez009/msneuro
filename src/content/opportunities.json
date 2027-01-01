@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:31:57.556Z",
+  "generatedAt": "2027-01-01T23:16:34.448Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,149 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9waHlzaWNzeC9zZW5pb3ItcmVzZWFyY2gtc2NpZW50aXN0LWxvbmRvbi03OTM0NXxzZW5pb3IgcmVzZWFyY2ggc2NpZW50aXN0fHBoeXNpY3N4",
+      "title": "Senior Research Scientist",
+      "company": "Physicsx",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T21:55:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/physicsx/senior-research-scientist-london-79345"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9uaWNlL3Nlbmlvci1hY2NvdW50LWV4ZWN1dGl2ZS11a2ktNDIwMDYxfHNlbmlvciBhY2NvdW50IGV4ZWN1dGl2ZSAtIHVrJml8bmljZQ",
+      "title": "Senior Account Executive - UK&I",
+      "company": "nice",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T21:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/senior-account-executive-uki-420061"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9yZWFsY2hlbWlzdHJ5L3Nlbmlvci1hY2NvdW50LWFzc29jaWF0ZS1wcm9tb3Rpb25hbC1tZWRpY2FsLWVkdWNhdGlvbi05NzExOXxzZW5pb3IgYWNjb3VudCBhc3NvY2lhdGUgLSBwcm9tb3Rpb25hbCBtZWRpY2FsIGVkdWNhdGlvbnxyZWFsY2hlbWlzdHJ5",
+      "title": "Senior Account Associate - Promotional Medical Education",
+      "company": "Realchemistry",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T21:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/realchemistry/senior-account-associate-promotional-medical-education-97119"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9jdXNwYWkvcHJvZHVjdC1tYXJrZXRpbmctbGVhZC1sb25kb24tNDI4MXxwcm9kdWN0IG1hcmtldGluZyBsZWFkfGN1c3BhaQ",
+      "title": "Product Marketing Lead",
+      "company": "Cuspai",
+      "location": "London, UK",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T21:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/cuspai/product-marketing-lead-london-4281"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9xdWFudHdhcmUvcXVhbnR1bS1wcm9jZXNzb3ItZGV2ZWxvcG1lbnQtbGVhZC1kZWxmdC0yMzA3MzV8cXVhbnR1bSBwcm9jZXNzb3IgZGV2ZWxvcG1lbnQgbGVhZHxxdWFudHdhcmU",
+      "title": "Quantum Processor Development Lead",
+      "company": "Quantware",
+      "location": "Delft",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T18:40:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/quantware/quantum-processor-development-lead-delft-230735"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9xdWFudHdhcmUvbW9kZWwtYmFzZWQtc3lzdGVtcy1lbmdpbmVlci1kZWxmdC00NzYyOTN8bW9kZWwtYmFzZWQgc3lzdGVtcyBlbmdpbmVlcnxxdWFudHdhcmU",
+      "title": "Model-Based Systems Engineer",
+      "company": "Quantware",
+      "location": "Delft",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T18:40:15.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/quantware/model-based-systems-engineer-delft-476293"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvbWVyY3VyYS9mb3VuZGVycy1hc3NvY2lhdGUtcHJvZHVjdC1tdW5pY2gtOTI5OXxmb3VuZGVyJ3MgYXNzb2NpYXRlIChwcm9kdWN0KXxtZXJjdXJh",
+      "title": "Founder's Associate (Product)",
+      "company": "Mercura",
+      "location": "Munich",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T18:40:11.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/mercura/founders-associate-product-munich-9299"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9zZW5pb3Itc3RhZmYtYmFja2VuZC1lbmdpbmVlci0xNzY3MjF8c2VuaW9yIHN0YWZmIGJhY2tlbmQgZW5naW5lZXJ8bW9uem8",
+      "title": "Senior Staff Backend Engineer",
+      "company": "Monzo",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T15:55:22.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/senior-staff-backend-engineer-176721"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9tb256by9iYWNrZW5kLWVuZ2luZWVyLWlpaS0xOTAyMTB8YmFja2VuZCBlbmdpbmVlciBpaWl8bW9uem8",
+      "title": "Backend Engineer III",
+      "company": "Monzo",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T15:55:22.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/monzo/backend-engineer-iii-190210"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hbG55bGFtcGhhcm1hY2V1dGljYWxzL3Nlbmlvci1kaXJlY3Rvci1jbGluaWNhbC1yZXNlYXJjaC1iZW5pZ24taGVtYXRvbG9neS1tYWlkZW5oZWFkLTQ0MTQ2N3xzZW5pb3IgZGlyZWN0b3IsIGNsaW5pY2FsIHJlc2VhcmNoLSBiZW5pZ24gaGVtYXRvbG9neXxhbG55bGFtcGhhcm1hY2V1dGljYWxz",
+      "title": "Senior Director, Clinical Research- Benign Hematology",
+      "company": "Alnylampharmaceuticals",
+      "location": "Maidenhead",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T15:55:22.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/alnylampharmaceuticals/senior-director-clinical-research-benign-hematology-maidenhead-441467"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy9rZXVuZS1oYWlyY29zbWV0aWNzLW1hbnVmYWN0dXJpbmctYnYvZGF0YS1vZmZpY2VyLXNvZXN0LTQ2MzgzOXxkYXRhIG9mZmljZXJ8a2V1bmUgaGFpcmNvc21ldGljcyBtYW51ZmFjdHVyaW5nIGIudi4",
+      "title": "Data Officer",
+      "company": "Keune Haircosmetics Manufacturing B.V.",
+      "location": "Soest, Utrecht, Nederland",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-01T15:51:45.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.nl/jobs/companies/keune-haircosmetics-manufacturing-bv/data-officer-soest-463839"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9xdWFudGV4YS9zci1jb250ZW50LW1hcmtldGluZy1tYW5hZ2VyLWxvbmRvbi03Njk5Nnxzci4gY29udGVudCBtYXJrZXRpbmcgbWFuYWdlcnxxdWFudGV4YQ",
       "title": "Sr. Content Marketing Manager",
@@ -593,19 +736,6 @@
       "url": "https://www.arbeitnow.com/jobs/companies/tide/vp-engineering-ongoing-monitoring-berlin-434957"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aWRlL3Nlbmlvci1zdGFmZi1wcm9kdWN0LWRlc2lnbmVyLTM2MzE3NnxzZW5pb3Igc3RhZmYgcHJvZHVjdCBkZXNpZ25lcnx0aWRl",
-      "title": "Senior Staff Product Designer",
-      "company": "tide",
-      "location": "Unspecified",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-31T06:55:21.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/senior-staff-product-designer-363176"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9wcmVjaXNpb25tZWRpY2luZWdyb3VwL3JlbW90ZS1zZW5pb3ItY2xpbmljYWwtcmVzZWFyY2gtYXNzb2NpYXRlLTMwMzAzM3xzZW5pb3IgY2xpbmljYWwgcmVzZWFyY2ggYXNzb2NpYXRlfHByZWNpc2lvbm1lZGljaW5lZ3JvdXA",
       "title": "Senior Clinical Research Associate",
       "company": "Precisionmedicinegroup",
@@ -617,32 +747,6 @@
       "postedDate": "2026-12-31T06:55:17.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-303033"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wcmVjaXNpb25tZWRpY2luZWdyb3VwL3Nlbmlvci1yZXNlYXJjaC1zY2llbnRpc3QtaGVhbHRoLWVjb25vbWljLW1vZGVsbGluZy1sb25kb24tZ3JlYXRlci1sb25kb24tNDA2MTg4fHNlbmlvciByZXNlYXJjaCBzY2llbnRpc3QsIGhlYWx0aCBlY29ub21pYyBtb2RlbGxpbmd8cHJlY2lzaW9ubWVkaWNpbmVncm91cA",
-      "title": "Senior Research Scientist, Health Economic Modelling",
-      "company": "Precisionmedicinegroup",
-      "location": "London, Greater London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-31T06:55:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/senior-research-scientist-health-economic-modelling-london-greater-london-406188"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9wcmVjaXNpb25tZWRpY2luZWdyb3VwL3JlbW90ZS1zZW5pb3ItY2xpbmljYWwtcmVzZWFyY2gtYXNzb2NpYXRlLTI4MjY4MnxzZW5pb3IgY2xpbmljYWwgcmVzZWFyY2ggYXNzb2NpYXRlfHByZWNpc2lvbm1lZGljaW5lZ3JvdXA",
-      "title": "Senior Clinical Research Associate",
-      "company": "Precisionmedicinegroup",
-      "location": "Remote",
-      "workModel": "Remote",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-31T06:55:17.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-282682"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9vdml2YS9yZW1vdGUtZWlkLWFuZXJrYW5udGVyLXBzeWNob3RoZXJhcGV1dGluLWEtaHlicmlkLXJlZ2lvbi1zdC1nYWxsZW4td2lsLTQwLTEwMC0xNzc1NTl8ZWlkLiBhbmVya2FubnRlOnIgcHN5Y2hvdGhlcmFwZXV0OmluIChhKSAtIGh5YnJpZCAvIHJlZ2lvbiBzdC4gZ2FsbGVuIC8gd2lsICg0MC0xMDAlKXxvdml2YQ",
@@ -866,19 +970,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/upfront/logistiek-teamleider-parttime-bleiswijk-4041"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvMzYwbGVhcm5pbmcvcmVtb3RlLWhlYWQtb2YtZ3RtLXN5c3RlbXMtYWktMTc1NTA3fGhlYWQgb2YgZ3RtIHN5c3RlbXMgJiBhaSAobS9mL2QpfDM2MGxlYXJuaW5n",
-      "title": "Head of GTM Systems & AI (m/f/d)",
-      "company": "360Learning",
-      "location": "Berlin, Remote",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T21:07:39.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/360learning/remote-head-of-gtm-systems-ai-175507"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy8zNjBsZWFybmluZy9yZW1vdGUtc29sdXRpb24tZXhwZXJ0LTEwOTgyNnxzb2x1dGlvbiBleHBlcnR8MzYwbGVhcm5pbmc",
       "title": "Solution Expert",
       "company": "360Learning",
@@ -916,6 +1007,19 @@
       "postedDate": "2026-12-30T21:07:39.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-head-of-gtm-systems-ai-280001"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvMzYwbGVhcm5pbmcvcmVtb3RlLWhlYWQtb2YtZ3RtLXN5c3RlbXMtYWktMTc1NTA3fGhlYWQgb2YgZ3RtIHN5c3RlbXMgJiBhaSAobS9mL2QpfDM2MGxlYXJuaW5n",
+      "title": "Head of GTM Systems & AI (m/f/d)",
+      "company": "360Learning",
+      "location": "Berlin, Remote",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2026-12-30T21:07:39.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/360learning/remote-head-of-gtm-systems-ai-175507"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9leGNlbHlhL2RhdGEtc2NpZW50aXN0LWdyYXBoLW1hY2hpbmUtbGVhcm5pbmctaC1mLXNhY2xheS0yMDE4MTV8ZGF0YSBzY2llbnRpc3QgLSBncmFwaCBtYWNoaW5lIGxlYXJuaW5nIGgvZnxleGNlbHlh",
@@ -1191,32 +1295,6 @@
       "url": "https://www.arbeitnow.nl/jobs/companies/oliver/client-service-director-amsterdam-219339"
     },
     {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYWRqb2UvaGVhZC1vZi1jb250ZW50LXByLWhhbWJ1cmctMTc4MDI0fGhlYWQgb2YgY29udGVudCAmIHByfGFkam9l",
-      "title": "Head of Content & PR",
-      "company": "adjoe",
-      "location": "Hamburg",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T18:40:14.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/adjoe/head-of-content-pr-hamburg-178024"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvYm9keWZva3VzLWdtYmgvcGVyZm9ybWFuY2UtbWFya2V0aW5nLW1hbmFnZXItYmVybGluLTIyOTI4OHxwZXJmb3JtYW5jZSBtYXJrZXRpbmcgbWFuYWdlciAobS93L2QpfGJvZHlmb2t1cyBnbWJo",
-      "title": "Performance Marketing Manager (m/w/d)",
-      "company": "BodyFokus GmbH",
-      "location": "Berlin",
-      "workModel": "Remote",
-      "opportunityType": "Unbefristeter arbeitsvertrag, teamleitung",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-29T16:00:52.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/bodyfokus-gmbh/performance-marketing-manager-berlin-229288"
-    },
-    {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy90ZWFtcGljbmljL2NvbW1lcmNpYWwtd29ya2luZy1zdHVkZW50LXBhcmlzLXBhcmlzLTEyOTc4MXxjb21tZXJjaWFsIHdvcmtpbmcgc3R1ZGVudHx0ZWFtcGljbmlj",
       "title": "Commercial Working Student",
       "company": "Teampicnic",
@@ -1293,19 +1371,6 @@
       "postedDate": "2026-12-29T09:31:31.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/lefebvre-sdu/sales-development-representative-veiligheidssoftware-den-haag-53810"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9zY2hvbGFycm9jay9tYW5hZ2VyLXNlbmlvci1tYW5hZ2VyLW1lZGljYWwtaW5mb3JtYXRpb24tZW1lYS16dWctMTgzNjgwfG1hbmFnZXIvc2VuaW9yIG1hbmFnZXIsIG1lZGljYWwgaW5mb3JtYXRpb24sIGVtZWF8c2Nob2xhcnJvY2s",
-      "title": "Manager/Senior Manager, Medical Information, EMEA",
-      "company": "Scholarrock",
-      "location": "Zug",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-28T18:08:55.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/scholarrock/manager-senior-manager-medical-information-emea-zug-183680"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9zY2hvbGFycm9jay9kaXJlY3Rvci1zZW5pb3ItZGlyZWN0b3ItbWVkaWNhbC1hZmZhaXJzLWVtZWEtenVnLTM2MzYzN3xkaXJlY3Rvci9zZW5pb3IgZGlyZWN0b3IgbWVkaWNhbCBhZmZhaXJzIGVtZWF8c2Nob2xhcnJvY2s",
@@ -1462,19 +1527,6 @@
       "postedDate": "2026-12-26T12:07:26.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.ch/jobs/companies/grape-health/head-of-insurance-supply-zurich-389176"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy80MzMvc3RhZ2Utc29jaWFsLW1lZGlhLXJlZGFjdGllLXNlcHRlbWJlci0yMDI3LWFtc3RlcmRhbS00NjMzOTF8c3RhZ2UgLSBzb2NpYWwgbWVkaWEgcmVkYWN0aWUgKHNlcHRlbWJlciAyMDI3KXw0MzM",
-      "title": "Stage - Social Media Redactie (september 2027)",
-      "company": "433",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "workModel": "On-site",
-      "opportunityType": "Internship",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-25T15:31:25.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.nl/jobs/companies/433/stage-social-media-redactie-september-2027-amsterdam-463391"
     },
     {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjQyODA2MDAzP2doX2ppZD04MjQyODA2MDAzfG1lY2hhbmljYWwgZW5naW5lZXIsIHBhdGhmaW5kaW5nfG5ldXJhbGluaw",
@@ -1657,32 +1709,6 @@
       "postedDate": "2026-11-20T20:37:10.000Z",
       "applyBy": null,
       "url": "https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6265854004"
-    },
-    {
-      "id": "bmV1cm9wYWNlIGNhcmVlcnN8aHR0cHM6Ly93d3cubmV1cm9wYWNlLmNvbS9hYm91dC1uZXVyb3BhY2UvbmV1cm9wYWNlLWNhcmVlcnMvP2doX2ppZD02MjY1OTk1MDA0fGFzc29jaWF0ZSB0aGVyYXB5IGNvbnN1bHRhbnQgLSBiaXJtaW5naGFtfG5ldXJvcGFjZQ",
-      "title": "Associate Therapy Consultant - Birmingham",
-      "company": "NeuroPace",
-      "location": "Birmingham, AL",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "NeuroPace Careers",
-      "sourceUrl": "https://boards.greenhouse.io/neuropace",
-      "postedDate": "2026-11-20T06:14:07.000Z",
-      "applyBy": null,
-      "url": "https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6265995004"
-    },
-    {
-      "id": "bmV1cm9wYWNlIGNhcmVlcnN8aHR0cHM6Ly93d3cubmV1cm9wYWNlLmNvbS9hYm91dC1uZXVyb3BhY2UvbmV1cm9wYWNlLWNhcmVlcnMvP2doX2ppZD02MjU1ODYzMDA0fGFzc29jaWF0ZSB0aGVyYXB5IGNvbnN1bHRhbnQgLSBzYW4gZnJhbmNpc2NvIGJheSBhcmVhfG5ldXJvcGFjZQ",
-      "title": "Associate Therapy Consultant - San Francisco Bay Area",
-      "company": "NeuroPace",
-      "location": "San Francisco, CA",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "NeuroPace Careers",
-      "sourceUrl": "https://boards.greenhouse.io/neuropace",
-      "postedDate": "2026-11-19T06:38:19.000Z",
-      "applyBy": null,
-      "url": "https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6255863004"
     },
     {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjA4NDU3MDAzP2doX2ppZD04MjA4NDU3MDAzfGVxdWlwbWVudCBlbmdpbmVlcnxuZXVyYWxpbms",
