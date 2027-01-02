@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:16:34.448Z",
+  "generatedAt": "2027-01-02T04:56:13.003Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,84 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcHJlY2lzaW9ubWVkaWNpbmVncm91cC9yZW1vdGUtc2VuaW9yLWNsaW5pY2FsLXJlc2VhcmNoLWFzc29jaWF0ZS0xOTM4MDJ8c2VuaW9yIGNsaW5pY2FsIHJlc2VhcmNoIGFzc29jaWF0ZXxwcmVjaXNpb25tZWRpY2luZWdyb3Vw",
+      "title": "Senior Clinical Research Associate",
+      "company": "Precisionmedicinegroup",
+      "location": "Remote",
+      "workModel": "Remote",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T03:55:16.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/precisionmedicinegroup/remote-senior-clinical-research-associate-193802"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9haXJ3YWxsZXgvc2VuaW9yLWRhdGEtc2NpZW50aXN0LWFuYWx5dGljcy1yaXNrLXBheW1lbnRzLWxvbmRvbi0zNzUwNzN8c2VuaW9yIGRhdGEgc2NpZW50aXN0LCBhbmFseXRpY3MgKHJpc2sgJiBwYXltZW50cyl8YWlyd2FsbGV4",
+      "title": "Senior Data Scientist, Analytics (Risk & Payments)",
+      "company": "Airwallex",
+      "location": "UK - London",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T03:40:19.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-data-scientist-analytics-risk-payments-london-375073"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvdm9pemUvc2VuaW9yLXByb2R1Y3QtZGVzaWduZXItYWktaGVhbHRodGVjaC1iZXJsaW4tMzY0MDIyfHNlbmlvciBwcm9kdWN0IGRlc2lnbmVyIChtL2YvZCkgLSBhaSBoZWFsdGh0ZWNofHZvaXpl",
+      "title": "Senior Product Designer (m/f/d) - AI healthtech",
+      "company": "Voize",
+      "location": "Berlin",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T03:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-product-designer-ai-healthtech-berlin-364022"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9zaWduYWwtcHJvY2Vzc2luZy1lbmdpbmVlci1yZi1wcm9jZXNzaW5nLWFuYWx5dGljcy9uYXZpZ2F0aW9uLWVuZ2luZWVyLXByZWNpc2UtbmF2aWdhdGlvbi1wYXJpcy0zMTcxMTJ8bmF2aWdhdGlvbiBlbmdpbmVlciAocHJlY2lzZSBuYXZpZ2F0aW9uKXxzaWduYWwgcHJvY2Vzc2luZyBlbmdpbmVlciAocmYgcHJvY2Vzc2luZyAmIGFuYWx5dGljcyk",
+      "title": "Navigation Engineer (Precise Navigation)",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T00:40:22.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/navigation-engineer-precise-navigation-paris-317112"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9hcGhleC9jdXN0b21lci1zdWNjZXNzLWFzc29jaWF0ZS1sb25kb24tMjQwNzE5fGN1c3RvbWVyIHN1Y2Nlc3MgYXNzb2NpYXRlfGFwaGV4",
+      "title": "Customer Success Associate",
+      "company": "Aphex",
+      "location": "London Office",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T00:40:20.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/aphex/customer-success-associate-london-240719"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy9rYWx1emEvcHJvZHVjdC1tYW5hZ2VyLWFnZW50LWV4cGVyaWVuY2UtZnJhbmNhaXMtYW5nbGFpcy1wYXJpcy0zNzMyNjN8cHJvZHVjdCBtYW5hZ2VyIOKAkyBhZ2VudCBleHBlcmllbmNlICggZnJhbsOnYWlzLyBhbmdsYWlzKXxrYWx1emE",
+      "title": "Product Manager – Agent Experience ( Français/ Anglais)",
+      "company": "Kaluza",
+      "location": "Paris, France",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T00:40:20.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.fr/jobs/companies/kaluza/product-manager-agent-experience-francais-anglais-paris-373263"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9waHlzaWNzeC9zZW5pb3ItcmVzZWFyY2gtc2NpZW50aXN0LWxvbmRvbi03OTM0NXxzZW5pb3IgcmVzZWFyY2ggc2NpZW50aXN0fHBoeXNpY3N4",
       "title": "Senior Research Scientist",
@@ -1176,32 +1254,6 @@
       "postedDate": "2026-12-30T09:51:57.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/translink/senior-partnership-manager-payments-amersfoort-147410"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcm9ib21pbmRzLWdtYmgvcHJvamVjdC1tYW5hZ2VyLW11bmljaC0yNjM3OHxwcm9qZWN0IG1hbmFnZXIgKG0vdy9kKXxyb2JvbWluZHMgZ21iaA",
-      "title": "Project Manager (m/w/d)",
-      "company": "robominds GmbH",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T05:31:29.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/project-manager-munich-26378"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcm9ib21pbmRzLWdtYmgvaW5nZW5pZXVyLWluZ2VuaWV1cmluLWltLWZhY2hiZXJlaWNoLXJvYm90aWstdW5kLWFwcGxpa2F0aW9uZW4tbXVuaWNoLTE3NDA0NHxpbmdlbmlldXIvaW5nZW5pZXVyaW4gaW0gZmFjaGJlcmVpY2ggcm9ib3RpayB1bmQgYXBwbGlrYXRpb25lbiAobS93L2QpfHJvYm9taW5kcyBnbWJo",
-      "title": "Ingenieur/Ingenieurin im Fachbereich Robotik und Applikationen (m/w/d)",
-      "company": "robominds GmbH",
-      "location": "Munich",
-      "workModel": "On-site",
-      "opportunityType": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-30T05:31:28.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.com/jobs/companies/robominds-gmbh/ingenieur-ingenieurin-im-fachbereich-robotik-und-applikationen-munich-174044"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5ubC9qb2JzL2NvbXBhbmllcy90b210b20vc2VuaW9yLWFwcGxpZWQtc2NpZW50aXN0LWFtc3RlcmRhbS10aGUtbmV0aGVybGFuZHMtMTA5NjQzfHNlbmlvciBhcHBsaWVkIHNjaWVudGlzdHx0b210b20",
