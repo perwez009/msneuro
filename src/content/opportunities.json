@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:56:13.003Z",
+  "generatedAt": "2027-01-02T13:03:12.996Z",
   "sources": [
     "Remotive",
     "Neuralink Jobs",
@@ -7,6 +7,84 @@
     "Arbeitnow"
   ],
   "items": [
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9qYW5lc3RyZWV0L21hY2hpbmUtbGVhcm5pbmctZW5naW5lZXItbG9uZG9uLTQ5NDI1MHxtYWNoaW5lIGxlYXJuaW5nIGVuZ2luZWVyfGphbmVzdHJlZXQ",
+      "title": "Machine Learning Engineer",
+      "company": "Janestreet",
+      "location": "London",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T06:55:17.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-engineer-london-494250"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy90aWRlL3ZwLWVuZ2luZWVyaW5nLW9uZ29pbmctbW9uaXRvcmluZy0xMzQxNjd8dnAgZW5naW5lZXJpbmcsIG9uZ29pbmcgbW9uaXRvcmluZ3x0aWRl",
+      "title": "VP Engineering, Ongoing Monitoring",
+      "company": "tide",
+      "location": "Unspecified",
+      "workModel": "On-site",
+      "opportunityType": "Unspecified",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T06:55:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tide/vp-engineering-ongoing-monitoring-134167"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL2RlbGl2ZXJ5LWxlYWQtbG9uZG9uLTM3NjA2NnxkZWxpdmVyeSBsZWFkfGh5cGVyZXhwb25lbnRpYWw",
+      "title": "Delivery Lead",
+      "company": "hyperexponential",
+      "location": "London (hybrid)",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T06:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/delivery-lead-london-376066"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL2RlbGl2ZXJ5LWVuZ2luZWVyLWxvbmRvbi04Mjk0fGRlbGl2ZXJ5IGVuZ2luZWVyfGh5cGVyZXhwb25lbnRpYWw",
+      "title": "Delivery Engineer",
+      "company": "hyperexponential",
+      "location": "London (hybrid)",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T06:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/delivery-engineer-london-8294"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL2Fzc29jaWF0ZS1wcm9qZWN0LW1hbmFnZXItbG9uZG9uLTM0ODQwfGFzc29jaWF0ZSBwcm9qZWN0IG1hbmFnZXJ8aHlwZXJleHBvbmVudGlhbA",
+      "title": "Associate Project Manager",
+      "company": "hyperexponential",
+      "location": "London (hybrid)",
+      "workModel": "On-site",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T06:40:18.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/associate-project-manager-london-34840"
+    },
+    {
+      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcmlsbGV0L3JlbW90ZS1zb2x1dGlvbi1jb25zdWx0aW5nLW1hbmFnZXItMTc1MzM2fHNvbHV0aW9uIGNvbnN1bHRpbmcgbWFuYWdlcnxyaWxsZXQ",
+      "title": "Solution Consulting Manager",
+      "company": "Rillet",
+      "location": "Remote",
+      "workModel": "Remote",
+      "opportunityType": "Full-time",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com",
+      "postedDate": "2027-01-02T06:40:14.000Z",
+      "applyBy": null,
+      "url": "https://www.arbeitnow.com/jobs/companies/rillet/remote-solution-consulting-manager-175336"
+    },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvcHJlY2lzaW9ubWVkaWNpbmVncm91cC9yZW1vdGUtc2VuaW9yLWNsaW5pY2FsLXJlc2VhcmNoLWFzc29jaWF0ZS0xOTM4MDJ8c2VuaW9yIGNsaW5pY2FsIHJlc2VhcmNoIGFzc29jaWF0ZXxwcmVjaXNpb25tZWRpY2luZWdyb3Vw",
       "title": "Senior Clinical Research Associate",
@@ -318,19 +396,6 @@
       "postedDate": "2027-01-01T06:55:17.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/senior-medical-writer-london-180849"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9udW1hbi9zZW5pb3ItZ3Jvd3RoLXByb2R1Y3QtYW5hbHlzdC1sb25kb24tMjkzMzk2fHNlbmlvciBncm93dGggcHJvZHVjdCBhbmFseXN0fG51bWFu",
-      "title": "Senior Growth Product Analyst",
-      "company": "Numan",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Permanent",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2027-01-01T06:07:33.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/numan/senior-growth-product-analyst-london-293396"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5mci9qb2JzL2NvbXBhbmllcy8zNjBsZWFybmluZy9yZW1vdGUtc3RyYXRlZ2ljLWN1c3RvbWVyLXN1Y2Nlc3MtcGFydG5lci1jb2FjaC1mcmFuY2UtMjc1MjQ3fHN0cmF0ZWdpYyBjdXN0b21lciBzdWNjZXNzIHBhcnRuZXIgY29hY2ggLSBmcmFuY2V8MzYwbGVhcm5pbmc",
@@ -747,45 +812,6 @@
       "postedDate": "2026-12-31T12:40:14.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.co.uk/jobs/companies/rillet/strategic-partnerships-lead-uk-london-225915"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9qYW5lc3RyZWV0L21hY2hpbmUtbGVhcm5pbmctcmVzZWFyY2gtZW5naW5lZXItbG9uZG9uLTE2MzQ2NnxtYWNoaW5lIGxlYXJuaW5nIHJlc2VhcmNoIGVuZ2luZWVyfGphbmVzdHJlZXQ",
-      "title": "Machine Learning Research Engineer",
-      "company": "Janestreet",
-      "location": "London",
-      "workModel": "On-site",
-      "opportunityType": "Unspecified",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-31T09:55:16.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-research-engineer-london-163466"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL3Nlbmlvci1wcm9kdWN0LWVuZ2luZWVyLWxvbmRvbi00OTUzNzh8c2VuaW9yIHByb2R1Y3QgZW5naW5lZXJ8aHlwZXJleHBvbmVudGlhbA",
-      "title": "Senior Product Engineer",
-      "company": "hyperexponential",
-      "location": "London (hybrid)",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-31T09:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/senior-product-engineer-london-495378"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jby51ay9qb2JzL2NvbXBhbmllcy9oeXBlcmV4cG9uZW50aWFsL3Byb2R1Y3QtZW5naW5lZXItbG9uZG9uLTE4ODQ2NXxwcm9kdWN0IGVuZ2luZWVyfGh5cGVyZXhwb25lbnRpYWw",
-      "title": "Product Engineer",
-      "company": "hyperexponential",
-      "location": "London (hybrid)",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-31T09:40:15.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/product-engineer-london-188465"
     },
     {
       "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jb20vam9icy9jb21wYW5pZXMvam9iZ2V0aGVyL3Nlbmlvci1icmFuZC1zdHJhdGVnaXN0LWdlcm1hbnktMzE2MjI0fChzZW5pb3IpIGJyYW5kIHN0cmF0ZWdpc3QgKG0vdy9kKXxqb2JnZXRoZXI",
@@ -1566,19 +1592,6 @@
       "postedDate": "2026-12-26T21:31:52.000Z",
       "applyBy": null,
       "url": "https://www.arbeitnow.nl/jobs/companies/fastned/chief-financial-officer-amsterdam-479450"
-    },
-    {
-      "id": "YXJiZWl0bm93fGh0dHBzOi8vd3d3LmFyYmVpdG5vdy5jaC9qb2JzL2NvbXBhbmllcy9ncmFwZS1oZWFsdGgvaGVhZC1vZi1pbnN1cmFuY2Utc3VwcGx5LXp1cmljaC0zODkxNzZ8aGVhZCBvZiBpbnN1cmFuY2Ugc3VwcGx5fGdyYXBlIGhlYWx0aA",
-      "title": "Head of Insurance Supply",
-      "company": "Grape Health",
-      "location": "Zürich",
-      "workModel": "On-site",
-      "opportunityType": "Full-time",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com",
-      "postedDate": "2026-12-26T12:07:26.000Z",
-      "applyBy": null,
-      "url": "https://www.arbeitnow.ch/jobs/companies/grape-health/head-of-insurance-supply-zurich-389176"
     },
     {
       "id": "bmV1cmFsaW5rIGpvYnN8aHR0cHM6Ly9ib2FyZHMuZ3JlZW5ob3VzZS5pby9uZXVyYWxpbmsvam9icy84MjQyODA2MDAzP2doX2ppZD04MjQyODA2MDAzfG1lY2hhbmljYWwgZW5naW5lZXIsIHBhdGhmaW5kaW5nfG5ldXJhbGluaw",
